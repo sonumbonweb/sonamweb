@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bookstack · Sonam Bala</title>
+  <meta name="description" content="Books Sonam Bala has read, and why you might read them too."><link rel="canonical" href="https://sonambala.com/bookstack.html"><meta name="author" content="Sonam Bala"><meta name="theme-color" content="#faf9f5"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:site_name" content="Sonam Bala"><meta property="og:title" content="Bookstack · Sonam Bala"><meta property="og:description" content="Books Sonam Bala has read, and why you might read them too."><meta property="og:url" content="https://sonambala.com/bookstack.html"><meta property="og:image" content="https://sonambala.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Bookstack · Sonam Bala"><meta name="twitter:description" content="Books Sonam Bala has read, and why you might read them too."><meta name="twitter:image" content="https://sonambala.com/og.png">
+  <style>
+:root {
+  --bg: #faf9f5;
+  --ink: #232c28;
+  --ink-soft: #3a4640;
+  --muted: #505d55;
+  --green: #345b47;
+  --green-dark: #203c32;
+  --line: #b8c1b9;
+  --line-soft: #d7dcd7;
+  --card: #ffffff;
+  --land: #edf0ea;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.03rem/1.65 system-ui, sans-serif; }
+a { color: inherit; text-underline-offset: .23em; }
+a:focus-visible, button:focus-visible { outline: 3px solid #416c56; outline-offset: 4px; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; line-height: 1.1; }
+.skip { position: absolute; left: -100vw; }
+.skip:focus { left: 1rem; background: white; }
+
+/* header, footer */
+header, main, footer { width: min(1080px, 90%); margin: auto; }
+header, footer { display: flex; justify-content: space-between; align-items: center; padding: 1.35rem 0; }
+header { flex-wrap: wrap; gap: .5rem 2rem; border-bottom: 1px solid #afbab1; }
+header > a { font: 1.65rem Georgia, serif; text-decoration: none; }
+header nav { display: flex; flex-wrap: wrap; gap: .35rem 1.3rem; font-size: .95rem; }
+header nav a { text-decoration: none; color: var(--muted); }
+header nav a:hover { color: var(--ink); text-decoration: underline; }
+header nav a[aria-current] { color: var(--green); text-decoration: underline; text-decoration-thickness: 2px; }
+footer { border-top: 1px solid #afbab1; gap: 1rem; flex-wrap: wrap; }
+
+/* page intro */
+.hero { padding: clamp(3rem, 7vw, 6rem) 0 2.7rem; max-width: 810px; }
+.hero h1 { font-size: clamp(4.3rem, 10vw, 8rem); letter-spacing: -.07em; }
+.hero p { font-family: Georgia, serif; font-size: clamp(1.3rem, 3vw, 1.85rem); line-height: 1.45; max-width: 690px; margin-top: 1rem; }
+
+/* small labels */
+.date { color: var(--green); font-weight: 650; font-size: .9rem; }
+.place { color: var(--muted); font-size: .9rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* books */
+.books { padding-bottom: 3rem; }
+.book { display: grid; grid-template-columns: 120px 1fr; gap: clamp(1rem, 3vw, 2.2rem); border-top: 1px solid var(--line); padding: 1.7rem 0; }
+.book h2 { font-size: 1.55rem; letter-spacing: -.02em; margin: .2rem 0 .5rem; }
+.book p { max-width: 68ch; color: var(--ink-soft); }
+.book-meta { font-size: .9rem; }
+
+/* cover: a title card that the real cover image replaces once it loads */
+.cover { position: relative; aspect-ratio: 2 / 3; border-radius: 2px 5px 5px 2px; background: var(--c); color: #f3f1ea; padding: .75rem .65rem; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; box-shadow: inset 6px 0 0 rgba(0, 0, 0, .18), 0 1px 3px rgba(35, 44, 40, .18); }
+.cover-title { font: 1rem/1.15 Georgia, serif; }
+.cover-author { font-size: .68rem; line-height: 1.25; opacity: .85; }
+.cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #fff; }
+
+@media (max-width: 600px) {
+  .book { grid-template-columns: 78px 1fr; }
+  .cover-title { font-size: .75rem; }
+  .cover-author { display: none; }
+}
+  
+.stack-wrap{padding:0 0 3.5rem}
+.stack-hint{font-size:.9rem;color:var(--muted);margin:0 0 1rem}
+.stack{display:flex;flex-direction:row;align-items:flex-end;gap:3px;padding:2.2rem 12px 0;border-bottom:8px solid #cfc7b6;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+.spine{all:unset;flex:none;box-sizing:border-box;cursor:pointer;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between;width:var(--w);height:var(--h);padding:.9rem 0 .8rem;border-radius:3px 3px 1px 1px;background:var(--c);color:#f6f3ea;box-shadow:inset 3px 0 0 rgba(255,255,255,.12),inset -4px 0 0 rgba(0,0,0,.18),inset 0 10px 0 rgba(0,0,0,.12),0 1px 2px rgba(0,0,0,.18);transform-origin:bottom center;animation:drop .55s cubic-bezier(.2,.9,.3,1.15) both;animation-delay:calc(var(--d) * 45ms);transition:transform .25s ease,box-shadow .25s ease}
+.spine::after{content:"";position:absolute;left:22%;right:22%;bottom:10px;height:2px;background:rgba(255,255,255,.22);border-radius:2px}
+.spine .st,.spine .sa{writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap}
+.spine .st{font:.95rem/1.15 Georgia,serif;text-align:center}
+.spine .st.two{font-size:.82rem}
+.spine .sa{font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;opacity:.8;padding-top:.6rem}
+.spine:hover{transform:translateY(-10px)}
+.spine:focus-visible{outline:3px solid #416c56;outline-offset:2px}
+.spine[aria-pressed="true"]{transform:translateY(-24px);box-shadow:0 10px 18px rgba(35,44,40,.28),inset 0 10px 0 rgba(0,0,0,.12)}
+@keyframes drop{from{opacity:0;transform:translateX(-30px) rotate(-6deg)}to{opacity:1;transform:none}}
+.pick{margin-top:2rem;min-height:4rem}
+.pick-empty{color:var(--muted);font-family:Georgia,serif;font-size:1.2rem}
+.pick-card{display:grid;grid-template-columns:170px 1fr;gap:clamp(1.2rem,4vw,2.4rem);align-items:start;background:var(--card);border:1px solid var(--line-soft);border-radius:10px;padding:clamp(1.1rem,3vw,1.8rem);animation:rise .4s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.pick-card .cover{width:170px}
+.pick-card h2{font-size:clamp(1.6rem,3.5vw,2.2rem);letter-spacing:-.02em;margin:.25rem 0 .6rem}
+.pick-card p{color:var(--ink-soft);max-width:60ch}
+.pick-card blockquote{margin:1.3rem 0 0;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid var(--green);font:italic 1.35rem/1.4 Georgia,serif;color:var(--ink)}
+.pick-card blockquote cite{display:block;margin-top:.4rem;font:normal .8rem system-ui,sans-serif;color:var(--muted)}
+.book-meta a.buy{color:var(--green);text-decoration:underline;text-underline-offset:3px}.book-meta a.buy:hover{color:var(--ink)}
+@media(max-width:640px){.pick-card{grid-template-columns:1fr}.pick-card .cover{width:140px}}
+@media(prefers-reduced-motion:reduce){.spine,.pick-card{animation:none}}
+
+.rec{margin-top:4rem;border-top:1px solid var(--line-soft);padding-top:2.4rem;scroll-margin-top:1rem}
+.rec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem 3rem;align-items:end}
+.rec-head h2{font-size:clamp(2rem,4.5vw,3rem);letter-spacing:-.035em}
+.rec-head p{color:var(--muted);max-width:44ch}
+.rec-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem 1.6rem;margin-top:1.8rem;background:var(--card);border:1px solid var(--line-soft);border-radius:12px;padding:clamp(1.1rem,3vw,1.8rem)}
+.rec-form .f{display:grid;gap:.35rem;align-content:start}
+.rec-form .f.full{grid-column:1/-1}
+.rec-form label{font-weight:650;font-size:.93rem}
+.rec-form label small{font-weight:400;color:var(--muted)}
+.rec-form input,.rec-form select,.rec-form textarea{width:100%;font:inherit;color:inherit;background:#fff;border:1px solid #b8c1b9;border-radius:6px;padding:.62rem .8rem}
+.rec-form textarea{min-height:5.6rem;resize:vertical}
+.rec-form input:focus-visible,.rec-form select:focus-visible,.rec-form textarea:focus-visible,.rec-form button:focus-visible{outline:3px solid #416c56;outline-offset:2px}
+.rec-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.rec-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:1rem}
+.rec-actions button{font:600 1rem system-ui,sans-serif;color:#fff;background:#345b47;border:0;border-radius:999px;padding:.8rem 1.5rem;cursor:pointer}
+.rec-actions button:hover{background:#203c32}
+.rec-actions button:disabled{opacity:.55;cursor:progress}
+.rec-note{font-size:.88rem;color:var(--muted)}
+.rec-note.bad{color:#9a3b2e}
+.recs-h{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-top:2.8rem;flex-wrap:wrap}
+.recs-h h3{font:1.7rem Georgia,serif;letter-spacing:-.02em}
+.recs-filter{display:flex;flex-wrap:wrap;gap:.4rem}
+.recs-filter button{font:600 .82rem system-ui,sans-serif;color:#345b47;background:none;border:1px solid #c6d3c9;border-radius:999px;padding:.3rem .75rem;cursor:pointer}
+.recs-filter button[aria-pressed="true"]{background:#345b47;color:#fff;border-color:#345b47}
+.recs{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:1rem}
+.recs li{background:var(--card);border:1px solid var(--line-soft);border-left:4px solid var(--c,#345b47);border-radius:10px;padding:1.1rem 1.2rem;display:grid;gap:.45rem;align-content:start;animation:rise .4s ease both}
+.recs .cat{font-size:.72rem;font-weight:650;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.recs h4{font:1.3rem/1.2 Georgia,serif;margin:0}
+.recs h4 small{display:block;font:.9rem system-ui,sans-serif;color:var(--muted);margin-top:.25rem}
+.recs blockquote{margin:0;font:1rem/1.55 Georgia,serif;color:var(--ink-soft)}
+.recs .by{font-size:.86rem;color:var(--muted);display:flex;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
+.recs .by a{color:#345b47;font-weight:600}
+.recs .mine{font-size:.76rem;color:#8a5a2b}
+.recs .sfe{margin:0;font-size:.94rem;line-height:1.5;color:var(--ink-soft)}
+.recs .sfe b{display:inline-block;min-width:2.6rem;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.recs-empty{color:var(--muted);font-family:Georgia,serif;font-size:1.15rem;margin-top:1.2rem}
+@media(max-width:700px){.rec-head,.rec-form{grid-template-columns:1fr}}
+</style>
+<style id="hygiene">a{text-decoration-thickness:1px!important;text-underline-offset:.22em!important}a:hover{text-decoration-thickness:2px!important}:focus-visible{outline:2px solid #345b47;outline-offset:3px;border-radius:4px}img,svg,video{max-width:100%}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}</style></head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="top">
+    <a href="./" aria-label="Sonam Bala home">Sonam Bala</a>
+    <nav aria-label="Main"><a href="./">Work</a><a href="about.html">About</a><a href="bookstack.html" aria-current="page">Bookstack</a><a href="travelogues.html">Travelogues</a><a href="stumble.html">Stumble</a><a href="./#tools">Tools</a><a href="contact.html">Contact</a></nav>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <h1>Bookstack</h1>
+      <p>Books I’ve read, and what I kept.</p>
+    </div>
+    <section class="stack-wrap" aria-label="The stack"><p class="stack-hint">Pick a spine. The first book I read is on the left.</p><div class="stack"><button type="button" class="spine" aria-pressed="false" style="--c:#345b47;--w:41px;--h:265px;--d:0" data-img="img/covers/wings-of-fire.webp" data-quote="We are all born with a divine fire in us."><span class="st">Wings of Fire</span><span class="sa">Kalam</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#203c32;--w:51px;--h:265px;--d:1" data-img="img/covers/the-kalam-effect-my-years-with-the-presi.webp"><span class="st two">The Kalam Effect: My<br>Years with the President</span><span class="sa">Nair</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#5d6f52;--w:45px;--h:263px;--d:2" data-img="img/covers/the-emperor-of-all-maladies.webp"><span class="st two">The Emperor of<br>All Maladies</span><span class="sa">Mukherjee</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#4a5a63;--w:38px;--h:274px;--d:3" data-img="img/covers/invisible-cities.webp" data-quote="Cities, like dreams, are made of desires and fears."><span class="st">Invisible Cities</span><span class="sa">Calvino</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#7a6248;--w:38px;--h:296px;--d:4" data-img="img/covers/thinking-fast-and-slow.webp" data-quote="What you see is all there is."><span class="st">Thinking, Fast and Slow</span><span class="sa">Kahneman</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#345b47;--w:37px;--h:261px;--d:5" data-img="img/covers/pachinko.webp" data-quote="History has failed us, but no matter."><span class="st">Pachinko</span><span class="sa">Lee</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#203c32;--w:40px;--h:242px;--d:6" data-img="img/covers/the-periodic-table.webp"><span class="st">The Periodic Table</span><span class="sa">Levi</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#5d6f52;--w:47px;--h:245px;--d:7" data-img="img/covers/surely-you-re-joking-mr-feynman.webp"><span class="st two">Surely You&#39;re<br>Joking, Mr. Feynman!</span><span class="sa">Feynman</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#4a5a63;--w:37px;--h:272px;--d:8" data-img="img/covers/careless-people.webp"><span class="st">Careless People</span><span class="sa">Wynn-Williams</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#7a6248;--w:38px;--h:238px;--d:9" data-img="img/covers/creativity-inc.webp" data-quote="Early on, all of our movies suck."><span class="st">Creativity, Inc.</span><span class="sa">Catmull</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#345b47;--w:52px;--h:236px;--d:10" data-img="img/covers/neelesh-misra-ka-yaad-sheher.webp"><span class="st two">Neelesh Misra<br>ka Yaad Sheher</span><span class="sa">Misra</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#203c32;--w:40px;--h:268px;--d:11" data-img="img/covers/ruskin-bond-s-stories.webp"><span class="st">Ruskin Bond&#39;s stories</span><span class="sa">Bond</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#5d6f52;--w:36px;--h:284px;--d:12" data-img="img/covers/i-came-upon-a-lighthouse.webp"><span class="st">I Came Upon a Lighthouse</span><span class="sa">Naidu</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#4a5a63;--w:35px;--h:263px;--d:13" data-img="img/covers/the-book-of-clarity.webp"><span class="st">The Book of Clarity</span><span class="sa">Chopra</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#7a6248;--w:47px;--h:271px;--d:14" data-img="img/covers/28-jobs-28-weeks-28-states.webp"><span class="st two">28 Jobs, 28<br>Weeks, 28 States</span><span class="sa">Mishra</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#345b47;--w:40px;--h:268px;--d:15" data-img="img/covers/poor-economics.webp"><span class="st">Poor Economics</span><span class="sa">Banerjee</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#203c32;--w:40px;--h:288px;--d:16" data-img="img/covers/why-i-am-an-atheist.webp"><span class="st">Why I Am an Atheist</span><span class="sa">Singh</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#5d6f52;--w:37px;--h:287px;--d:17" data-img="img/covers/shoe-dog.webp" data-quote="The cowards never started and the weak died along the way."><span class="st">Shoe Dog</span><span class="sa">Knight</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#4a5a63;--w:44px;--h:250px;--d:18" data-img="img/covers/r-n-kao-gentleman-spymaster.webp"><span class="st two">R.N. Kao: Gentleman<br>Spymaster</span><span class="sa">Gokhale</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#7a6248;--w:51px;--h:239px;--d:19" data-img="img/covers/why-i-supported-the-emergency.webp"><span class="st two">Why I Supported<br>the Emergency</span><span class="sa">Singh</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#345b47;--w:36px;--h:311px;--d:20" data-img="img/covers/the-palace-of-illusions.webp"><span class="st">The Palace of Illusions</span><span class="sa">Divakaruni</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#203c32;--w:43px;--h:246px;--d:21" data-img="img/covers/steve-jobs.webp" data-quote="Real artists ship."><span class="st">Steve Jobs</span><span class="sa">Isaacson</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#5d6f52;--w:39px;--h:268px;--d:22" data-img="img/covers/six-easy-pieces.webp" data-quote="All things are made of atoms."><span class="st">Six Easy Pieces</span><span class="sa">Feynman</span></button><button type="button" class="spine" aria-pressed="false" style="--c:#4a5a63;--w:41px;--h:262px;--d:23" data-img="img/covers/zero-to-one.webp" data-quote="Every moment in business happens only once."><span class="st">Zero to One</span><span class="sa">Thiel</span></button></div><div class="pick" aria-live="polite"></div></section>
+    <div class="books" hidden>
+      <article class="book">
+        <div class="cover" style="--c: #345b47" data-title="Wings of Fire" data-author="A.P.J. Abdul Kalam">
+          <span class="cover-title">Wings of Fire</span>
+          <span class="cover-author">A.P.J. Abdul Kalam with Arun Tiwari</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=Wings+of+Fire+A.P.J.+Abdul+Kalam&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">A.P.J. Abdul Kalam with Arun Tiwari</span></p>
+          <h2>Wings of Fire</h2>
+          <p>My first book. Kalam on growing up in Rameswaram and building India’s rocket programme. Proof that patience, curiosity and a good teacher go a long way.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #203c32" data-title="The Kalam Effect: My Years with the President" data-author="P.M. Nair">
+          <span class="cover-title">The Kalam Effect: My Years with the President</span>
+          <span class="cover-author">P.M. Nair</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=The+Kalam+Effect%3A+My+Years+with+the+President+P.M.+Nair&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">P.M. Nair</span></p>
+          <h2>The Kalam Effect: My Years with the President</h2>
+          <p>His secretary on five years in Rashtrapati Bhavan. Kalam’s values, holding up once he had real power.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #5d6f52" data-title="The Emperor of All Maladies" data-author="Siddhartha Mukherjee">
+          <span class="cover-title">The Emperor of All Maladies</span>
+          <span class="cover-author">Siddhartha Mukherjee</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=The+Emperor+of+All+Maladies+Siddhartha+Mukherjee&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Siddhartha Mukherjee</span></p>
+          <h2>The Emperor of All Maladies</h2>
+          <p>A biography of cancer. Science moves in long, messy, human struggles, not clean leaps.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #4a5a63" data-title="Invisible Cities" data-author="Italo Calvino">
+          <span class="cover-title">Invisible Cities</span>
+          <span class="cover-author">Italo Calvino</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=Invisible+Cities+Italo+Calvino&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Italo Calvino</span></p>
+          <h2>Invisible Cities</h2>
+          <p>Marco Polo describes imaginary cities to Kublai Khan. Every one is Venice, and somewhere you’ve been.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #7a6248" data-title="Thinking, Fast and Slow" data-author="Daniel Kahneman">
+          <span class="cover-title">Thinking, Fast and Slow</span>
+          <span class="cover-author">Daniel Kahneman</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=Thinking%2C+Fast+and+Slow+Daniel+Kahneman&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Daniel Kahneman</span></p>
+          <h2>Thinking, Fast and Slow</h2>
+          <p>It taught me to distrust my instincts, usefully. Dense, but worth it.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #345b47" data-title="Pachinko" data-author="Min Jin Lee">
+          <span class="cover-title">Pachinko</span>
+          <span class="cover-author">Min Jin Lee</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=Pachinko+Min+Jin+Lee&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Min Jin Lee</span></p>
+          <h2>Pachinko</h2>
+          <p>Four generations of a Korean family in Japan. Identity, survival and what you inherit without asking. You’ll want to call someone.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #203c32" data-title="The Periodic Table" data-author="Primo Levi">
+          <span class="cover-title">The Periodic Table</span>
+          <span class="cover-author">Primo Levi</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=The+Periodic+Table+Primo+Levi&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Reading now ↗</a> <span class="place">Primo Levi</span></p>
+          <h2>The Periodic Table</h2>
+          <p>A chapter per element, a story per chapter, from a chemist who survived the Holocaust. Quiet, precise, devastating. Reading it slowly.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #5d6f52" data-title="Surely You’re Joking, Mr. Feynman!" data-author="Richard Feynman">
+          <span class="cover-title">Surely You&#8217;re Joking, Mr. Feynman!</span>
+          <span class="cover-author">Richard Feynman</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=Surely+You%E2%80%99re+Joking%2C+Mr.+Feynman%21+Richard+Feynman&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Richard Feynman</span></p>
+          <h2>Surely You&#8217;re Joking, Mr. Feynman!</h2>
+          <p>A physicist curious about everything, reverent about nothing. Made me want to be more interested in things.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #4a5a63" data-title="Careless People" data-author="Sarah Wynn-Williams">
+          <span class="cover-title">Careless People</span>
+          <span class="cover-author">Sarah Wynn-Williams</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=Careless+People+Sarah+Wynn-Williams&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Sarah Wynn-Williams</span></p>
+          <h2>Careless People</h2>
+          <p>A former Facebook policy director on how decisions that touch billions get made. Like Hooli, except it happened.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #7a6248" data-title="Creativity, Inc." data-author="Ed Catmull">
+          <span class="cover-title">Creativity, Inc.</span>
+          <span class="cover-author">Ed Catmull with Amy Wallace</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=Creativity%2C+Inc.+Ed+Catmull&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Ed Catmull with Amy Wallace</span></p>
+          <h2>Creativity, Inc.</h2>
+          <p>Pixar’s co-founder on keeping a growing creative team honest. Borrow the part on candid feedback.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #345b47" data-title="Neelesh Misra ka Yaad Sheher" data-author="Neelesh Misra" data-isbn="9382618376">
+          <span class="cover-title">Neelesh Misra ka Yaad Sheher</span>
+          <span class="cover-author">Neelesh Misra</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=Neelesh+Misra+ka+Yaad+Sheher+Neelesh+Misra&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Neelesh Misra</span></p>
+          <h2>Neelesh Misra ka Yaad Sheher</h2>
+          <p>Stories from the small town Neelesh Misra built on radio. Warm, unhurried Hindi. Best when you miss home.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #203c32" data-title="Ruskin Bond’s stories" data-author="Ruskin Bond">
+          <span class="cover-title">Ruskin Bond’s stories</span>
+          <span class="cover-author">Ruskin Bond</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=Ruskin+Bond%E2%80%99s+stories+Ruskin+Bond&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Ruskin Bond</span></p>
+          <h2>Ruskin Bond’s stories</h2>
+          <p>Stories and essays from the hills around Mussoorie. For when you need to slow down.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #5d6f52" data-title="I Came Upon a Lighthouse" data-author="Shantanu Naidu">
+          <span class="cover-title">I Came Upon a Lighthouse</span>
+          <span class="cover-author">Shantanu Naidu</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=I+Came+Upon+a+Lighthouse+Shantanu+Naidu&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Shantanu Naidu</span></p>
+          <h2>I Came Upon a Lighthouse</h2>
+          <p>A young engineer on his friendship with Ratan Tata, which began with saving stray dogs. A warm, everyday view of a very private man.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #4a5a63" data-title="The Book of Clarity" data-author="Paras Chopra" data-isbn="9789369898824">
+          <span class="cover-title">The Book of Clarity</span>
+          <span class="cover-author">Paras Chopra</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=The+Book+of+Clarity+Paras+Chopra&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Paras Chopra</span></p>
+          <h2>The Book of Clarity</h2>
+          <p>Wingify’s founder on building companies. Read it before you start, not after.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #7a6248" data-title="28 Jobs, 28 Weeks, 28 States" data-author="Jubanashwa Mishra">
+          <span class="cover-title">28 Jobs, 28 Weeks, 28 States</span>
+          <span class="cover-author">Jubanashwa Mishra</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=28+Jobs%2C+28+Weeks%2C+28+States+Jubanashwa+Mishra&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Jubanashwa Mishra</span></p>
+          <h2>28 Jobs, 28 Weeks, 28 States</h2>
+          <p>At 28, an engineer takes a new job each week in a new state. A ground-level view of how India works.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #345b47" data-title="Poor Economics" data-author="Abhijit V. Banerjee">
+          <span class="cover-title">Poor Economics</span>
+          <span class="cover-author">Abhijit V. Banerjee and Esther Duflo</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=Poor+Economics+Abhijit+V.+Banerjee&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Abhijit V. Banerjee and Esther Duflo</span></p>
+          <h2>Poor Economics</h2>
+          <p>Two Nobel-winning economists on how people in poverty actually decide. Evidence over assumptions.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #203c32" data-title="Why I Am an Atheist" data-author="Bhagat Singh">
+          <span class="cover-title">Why I Am an Atheist</span>
+          <span class="cover-author">Bhagat Singh</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=Why+I+Am+an+Atheist+Bhagat+Singh&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Bhagat Singh</span></p>
+          <h2>Why I Am an Atheist</h2>
+          <p>Written in jail in 1930, at 23. Read it for how carefully he reasons, whatever you believe.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #5d6f52" data-title="Shoe Dog" data-author="Phil Knight">
+          <span class="cover-title">Shoe Dog</span>
+          <span class="cover-author">Phil Knight</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=Shoe+Dog+Phil+Knight&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Phil Knight</span></p>
+          <h2>Shoe Dog</h2>
+          <p>Nike’s founder on the near-misses of the early years. Building a company is messier than the pitch deck.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #4a5a63" data-title="R.N. Kao: Gentleman Spymaster" data-author="Nitin A. Gokhale">
+          <span class="cover-title">R.N. Kao: Gentleman Spymaster</span>
+          <span class="cover-author">Nitin A. Gokhale</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=R.N.+Kao%3A+Gentleman+Spymaster+Nitin+A.+Gokhale&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Nitin A. Gokhale</span></p>
+          <h2>R.N. Kao: Gentleman Spymaster</h2>
+          <p>The man who set up R&amp;AW, India’s external intelligence agency. A rarely told side of Indian history.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #7a6248" data-title="Why I Supported the Emergency" data-author="Khushwant Singh" data-isbn="9780670083244">
+          <span class="cover-title">Why I Supported the Emergency</span>
+          <span class="cover-author">Khushwant Singh, edited by Sheela Reddy</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=Why+I+Supported+the+Emergency+Khushwant+Singh&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Khushwant Singh, edited by Sheela Reddy</span></p>
+          <h2>Why I Supported the Emergency</h2>
+          <p>Decades of Khushwant Singh’s essays, including a defence of his least popular stand. Sharp, funny, and easy to argue with.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #345b47" data-title="The Palace of Illusions" data-author="Chitra Banerjee Divakaruni">
+          <span class="cover-title">The Palace of Illusions</span>
+          <span class="cover-author">Chitra Banerjee Divakaruni</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=The+Palace+of+Illusions+Chitra+Banerjee+Divakaruni&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Chitra Banerjee Divakaruni</span></p>
+          <h2>The Palace of Illusions</h2>
+          <p>The Mahabharata, told by Draupadi. A story you thought you knew, from its centre.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #203c32" data-title="Steve Jobs" data-author="Walter Isaacson">
+          <span class="cover-title">Steve Jobs</span>
+          <span class="cover-author">Walter Isaacson</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=Steve+Jobs+Walter+Isaacson&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Walter Isaacson</span></p>
+          <h2>Steve Jobs</h2>
+          <p>The authorised biography. How taste, products and temper came together, flaws included.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #5d6f52" data-title="Six Easy Pieces" data-author="Richard P. Feynman">
+          <span class="cover-title">Six Easy Pieces</span>
+          <span class="cover-author">Richard P. Feynman</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=Six+Easy+Pieces+Richard+P.+Feynman&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Richard P. Feynman</span></p>
+          <h2>Six Easy Pieces</h2>
+          <p>Feynman’s six most approachable lectures. Atoms, energy and gravity, from someone who loved explaining them.</p>
+        </div>
+      </article>
+      <article class="book">
+        <div class="cover" style="--c: #4a5a63" data-title="Zero to One" data-author="Peter Thiel">
+          <span class="cover-title">Zero to One</span>
+          <span class="cover-author">Peter Thiel with Blake Masters</span>
+        </div>
+        <div>
+          <p class="book-meta"><a class="date buy" href="https://www.amazon.in/s?k=Zero+to+One+Peter+Thiel&amp;i=stripbooks" target="_blank" rel="noopener" title="Buy on Amazon">Read ↗</a> <span class="place">Peter Thiel with Blake Masters</span></p>
+          <h2>Zero to One</h2>
+          <p>One idea: build something new instead of copying what works. Required reading in Palo Alto, and fair enough.</p>
+        </div>
+      </article>
+    </div>
+  
+    <section class="rec" id="recommend" aria-labelledby="rec-h" hidden data-kind="books" data-endpoint="https://script.google.com/macros/s/AKfycbz5D8jRFRuRaVjNyj8ePMbQXSGLvIEmd7-1tO6MWzFl8KTL6BSfRsPmaYtN3tqsPYIM/exec">
+      <div class="rec-head"><h2 id="rec-h">Recommend me a book</h2><p>Read something I should? Tell me what stayed with you. It goes on the shelf below for everyone to see.</p></div>
+      <form class="rec-form" id="rec-form" novalidate>
+        <div class="f"><label for="rt">Book</label><input id="rt" name="title" maxlength="120" required placeholder="Title"></div><div class="f"><label for="ra">Author</label><input id="ra" name="author" maxlength="80" placeholder="Who wrote it"></div><div class="f"><label for="rc">Category</label><select id="rc" name="cat" required><option value="">Pick one</option><option>Business and startups</option><option>Memoir and biography</option><option>Fiction</option><option>Science</option><option>History and politics</option><option>India</option><option>Design and creativity</option><option>Mind and self</option><option>Poetry</option><option>Other</option></select></div><div class="f"><label for="rn">Your name</label><input id="rn" name="name" maxlength="40" required placeholder="So I know who to thank"></div><div class="f full"><label for="rl">What did you like about it?</label><textarea id="rl" name="liked" maxlength="400" required placeholder="The idea, the line or the chapter that stayed with you"></textarea></div><div class="f full"><label for="rw">Where to find it <small>A link, or where you got it</small></label><input id="rw" name="where" maxlength="200" placeholder="https://… or ‘any library’"></div>
+        <div class="hp" aria-hidden="true"><label for="rh">Leave this empty</label><input id="rh" name="website" tabindex="-1" autocomplete="off"></div>
+        <div class="rec-actions"><button type="submit">Add it to the shelf</button><span class="rec-note" id="rec-note" aria-live="polite"></span></div>
+      </form>
+      <div class="recs-h"><h3>What others recommend</h3><div class="recs-filter" id="recs-filter" role="group" aria-label="Filter"></div></div>
+      <ul class="recs" id="recs"></ul>
+      <p class="recs-empty" id="recs-empty" hidden>Nothing here yet. Be the first.</p>
+    </section>
+  </main>
+  <footer>
+    <a href="#recommend">Recommend me a book</a>
+    <a href="#top">Back to top</a>
+  </footer>
+<script>
+  // Covers come from Open Library (openlibrary.org): first by ISBN if we have one,
+  // then by searching title and author. If neither finds a cover, the title card stays.
+  function addImage(cover, src) {
+    return new Promise(done => {
+      const img = new Image();
+      img.alt = '';
+      img.onload = () => { if (img.naturalWidth > 10) { cover.appendChild(img); done(true); } else done(false); };
+      img.onerror = () => done(false);
+      img.src = src;
+    });
+  }
+
+  async function loadCover(cover) {
+    const { isbn, title, author } = cover.dataset;
+    if (isbn && await addImage(cover, `https://covers.openlibrary.org/b/isbn/${isbn}-M.jpg?default=false`)) return;
+    try {
+      const url = `https://openlibrary.org/search.json?limit=1&fields=cover_i&title=${encodeURIComponent(title)}&author=${encodeURIComponent(author)}`;
+      const result = await (await fetch(url)).json();
+      const id = result.docs?.[0]?.cover_i;
+      if (id) await addImage(cover, `https://covers.openlibrary.org/b/id/${id}-M.jpg`);
+    } catch (error) { /* offline or blocked: keep the title card */ }
+  }
+
+  document.querySelectorAll('.cover[data-lookup]').forEach(loadCover);
+</script>
+<script>
+(() => {
+  const books = [...document.querySelectorAll('.books .book')];
+  const pick = document.querySelector('.pick');
+  const spines = [...document.querySelectorAll('.spine')];
+  function open(i) {
+    spines.forEach((s, k) => s.setAttribute('aria-pressed', k === i ? 'true' : 'false'));
+    const b = books[i], s = spines[i];
+    const cover = b.querySelector('.cover').cloneNode(true);
+    cover.removeAttribute('data-lookup');
+    if (s.dataset.img) { cover.querySelectorAll('img').forEach(x => x.remove()); const im = new Image(); im.src = s.dataset.img; im.alt = ''; cover.appendChild(im); }
+    const q = s.dataset.quote ? `<blockquote>“${s.dataset.quote}”<cite>${b.querySelector('h2').innerHTML}</cite></blockquote>` : '';
+    pick.innerHTML = `<article class="pick-card"><div></div><div>${b.querySelector('.book-meta').outerHTML}<h2>${b.querySelector('h2').innerHTML}</h2><p>${b.querySelector('h2 + p').innerHTML}</p>${q}</div></article>`;
+    pick.querySelector('.pick-card > div').appendChild(cover);
+  }
+  spines.forEach((s, i) => s.addEventListener('click', () => { open(i); if (window.innerWidth < 900) pick.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }));
+})();
+</script>
+<script>
+(() => {
+  const sec = document.getElementById('recommend'); if (!sec) return;
+  const KIND = sec.dataset.kind, END = sec.dataset.endpoint, KEY = 'sb-recs-' + KIND, form = document.getElementById('rec-form');
+  const note = document.getElementById('rec-note'), list = document.getElementById('recs'), empty = document.getElementById('recs-empty'), filt = document.getElementById('recs-filter');
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const COL = ['#345b47', '#4a5a63', '#7a6248', '#5d6f52', '#203c32', '#c8582c'];
+  const col = s => COL[[...String(s)].reduce((a, c) => a + c.charCodeAt(0), 0) % COL.length];
+  const mine = () => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { return []; } };
+  const keep = r => { try { localStorage.setItem(KEY, JSON.stringify([r, ...mine()].slice(0, 20))); } catch {} };
+  const host = w => { try { return new URL(w).hostname.replace(/^www\./, ''); } catch { return 'the web'; } };
+  const link = (w, label) => /^https:\/\/[^\s"<>]+$/.test(w || '') ? '<a href="' + esc(w) + '" target="_blank" rel="nofollow ugc noopener">' + label(host(w)) + ' ↗</a>' : '';
+  const K = KIND === 'places' ? {
+    fields: ['title', 'region', 'days', 'see', 'feel', 'eat', 'name', 'where'],
+    need: d => !d.title ? ['rt', 'Add the place.'] : !(+d.days >= 1 && +d.days <= 90) ? ['rd', 'How many days, between 1 and 90?'] : !d.name ? ['rn', 'Add your name.'] : d.see.length < 10 ? ['rs', 'Tell me a little more about what to see.'] : null,
+    group: r => r.region,
+    card: r => '<span class="cat">' + esc(r.region || 'Somewhere') + ' · ' + esc(r.days) + (+r.days === 1 ? ' day' : ' days') + '</span><h4>' + esc(r.title) + '</h4>' +
+      [['See', r.see], ['Feel', r.feel], ['Eat', r.eat]].filter(x => x[1]).map(([k, v]) => '<p class="sfe"><b>' + k + '</b>' + esc(v) + '</p>').join('') +
+      '<p class="by"><span>From ' + esc(r.name) + '</span>' + link(r.where, () => 'Their itinerary') + '</p>'
+  } : {
+    fields: ['title', 'author', 'cat', 'liked', 'name', 'where'],
+    need: d => !d.title ? ['rt', 'Add the book.'] : !d.cat ? ['rc', 'Pick a category.'] : !d.name ? ['rn', 'Add your name.'] : d.liked.length < 10 ? ['rl', 'Tell me a little more about what you liked.'] : null,
+    group: r => r.cat,
+    card: r => '<span class="cat">' + esc(r.cat) + '</span><h4>' + esc(r.title) + (r.author ? '<small>' + esc(r.author) + '</small>' : '') + '</h4>' +
+      '<blockquote>' + esc(r.liked) + '</blockquote><p class="by"><span>From ' + esc(r.name) + '</span>' + (link(r.where, h => 'Find it on ' + esc(h)) || (r.where ? '<span>Find it: ' + esc(r.where) + '</span>' : '')) + '</p>'
+  };
+  let shared = [], cat = '';
+  function draw() {
+    const id = r => (r.title + '|' + r.name).toLowerCase(), seen = new Set(shared.map(id));
+    const all = [...mine().filter(r => !seen.has(id(r))).map(r => ({ ...r, own: true })), ...shared];
+    const cats = [...new Set(all.map(K.group).filter(Boolean))];
+    filt.innerHTML = cats.length > 1 ? ['', ...cats].map(c => '<button type="button" aria-pressed="' + (c === cat) + '" data-c="' + esc(c) + '">' + esc(c || 'All') + '</button>').join('') : '';
+    const rows = all.filter(r => !cat || K.group(r) === cat);
+    list.innerHTML = rows.map(r => '<li style="--c:' + col(K.group(r) || r.title) + '">' + K.card(r) +
+      (r.own ? '<span class="mine">' + (END ? 'Just added. Everyone sees it in a moment.' : 'Saved on this device.') + '</span>' : '') + '</li>').join('');
+    empty.hidden = rows.length > 0;
+  }
+  filt.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { cat = b.dataset.c; draw(); } });
+  async function load() {
+    if (END) try { const d = await (await fetch(END + '?kind=' + KIND, { cache: 'no-store' })).json(); shared = Array.isArray(d) ? d.filter(x => x && x.title) : []; } catch {}
+    draw();
+  }
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(form));
+    Object.keys(d).forEach(k => d[k] = String(d[k]).trim());
+    if (d.website) return; // bots fill hidden fields
+    const miss = K.need(d);
+    if (miss) { note.className = 'rec-note bad'; note.textContent = miss[1]; document.getElementById(miss[0]).focus(); return; }
+    const r = Object.fromEntries(K.fields.map(k => [k, d[k] || '']));
+    const btn = form.querySelector('button'); btn.disabled = true; note.className = 'rec-note'; note.textContent = 'Adding…';
+    try {
+      if (END) {
+        const out = await (await fetch(END, { method: 'POST', body: JSON.stringify({ kind: KIND, ...r }) })).json();
+        if (!out.ok) throw new Error(out.error || 'That didn’t go through.');
+      }
+      keep(r); form.reset(); note.textContent = 'Thank you. It’s up.'; cat = ''; draw();
+      list.firstElementChild?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    } catch (err) { note.className = 'rec-note bad'; note.textContent = err.message && !/fetch|JSON/i.test(err.message) ? err.message : 'That didn’t go through. Try again in a minute.'; }
+    finally { btn.disabled = false; }
+  });
+  // the section stays closed until someone follows a link to it
+  let opened = false;
+  function open(e) {
+    if (e) e.preventDefault();
+    sec.hidden = false;
+    if (!opened) { opened = true; load(); }
+    history.replaceState(null, '', '#recommend');
+    sec.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    setTimeout(() => form.querySelector('input,select,textarea').focus({ preventScroll: true }), 400);
+  }
+  document.querySelectorAll('a[href="#recommend"]').forEach(a => a.addEventListener('click', open));
+  if (location.hash === '#recommend') open();
+})();
+</script>
+</body>
+</html>
