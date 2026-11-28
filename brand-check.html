@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sonam Bala · Brand check</title>
-<meta name="description" content="Your product is your brand. Say your company’s name and get a cited report on how you and others talk about your product, with a score and what I’d do first.">
+<html lang="en" data-tool="brand-check"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brand check · Sonam Bala</title>
+<meta name="description" content="A free brand check. Name your company, open the searches I’ve lined up, mark what you find, and get a score and what I’d do first."><link rel="canonical" href="https://sonambala.com/brand-check.html"><meta name="author" content="Sonam Bala"><meta name="theme-color" content="#faf9f5"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:site_name" content="Sonam Bala"><meta property="og:title" content="Brand check · Sonam Bala"><meta property="og:description" content="A free brand check. Name your company, open the searches I’ve lined up, mark what you find, and get a score and what I’d do first."><meta property="og:url" content="https://sonambala.com/brand-check.html"><meta property="og:image" content="https://sonambala.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Brand check · Sonam Bala"><meta name="twitter:description" content="A free brand check. Name your company, open the searches I’ve lined up, mark what you find, and get a score and what I’d do first."><meta name="twitter:image" content="https://sonambala.com/og.png">
 <style>
 * { box-sizing: border-box }
 html { scroll-behavior: smooth; scroll-padding-top: 2rem }
@@ -105,67 +105,150 @@ td.pts { width: 7.5rem; white-space: nowrap }
   .handles { grid-template-columns: 1fr 1fr }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } .mic[aria-pressed="true"] { animation: none } }
-</style></head>
+.handles{grid-template-columns:repeat(4,minmax(0,1fr))}
+.report{scroll-margin-top:1rem;outline:0}
+.kit-head{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(1.5rem,5vw,4rem);align-items:end}
+.kicker{font-size:.8rem;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:#345b47}
+.kit-title{font-size:clamp(1.9rem,4vw,2.8rem);letter-spacing:-.03em;margin-top:.3rem;text-wrap:balance}
+.kit-how{color:#3a4640;margin-top:.6rem;max-width:52ch}
+.kit-score .score b{font-size:5rem}
+.kit-score .levels{height:44px}
+.marked{font-size:.88rem;color:#505d55;margin-top:.5rem}
+.signals{list-style:none;margin:2.2rem 0 0;padding:0;display:grid;gap:1rem}
+.sig{background:#fff;border:1px solid #dde3dc;border-radius:12px;padding:clamp(1rem,3vw,1.5rem);transition:border-color .2s}
+.sig.done{border-color:#9fb6a6}
+.sig-top{display:flex;align-items:baseline;gap:.8rem}
+.sig-n{flex:none;width:1.8rem;height:1.8rem;border-radius:50%;display:grid;place-items:center;background:#eef3ee;color:#345b47;font-weight:650;font-size:.9rem;transform:translateY(-.15rem)}
+.sig.done .sig-n{background:#345b47;color:#fff}
+.sig h3{font-size:1.45rem;letter-spacing:-.015em;flex:1}
+.sig-w{font-size:.82rem;color:#6b766f;white-space:nowrap}
+.look{color:#3a4640;margin:.6rem 0 .9rem;max-width:72ch}
+.links{display:flex;flex-wrap:wrap;gap:.5rem}
+.links a{font-size:.9rem;font-weight:600;color:#345b47;text-decoration:none;border:1px solid #c6d3c9;border-radius:999px;padding:.35rem .85rem;background:#f6f9f6}
+.links a:hover{background:#345b47;color:#fff;border-color:#345b47}
+.opts{border:0;margin:1.1rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem}
+.opts legend{font-size:.85rem;font-weight:650;color:#505d55;margin-bottom:.45rem;padding:0}
+.opt{position:relative;display:grid;gap:.2rem;align-content:start;padding:.7rem .8rem;border:1px solid #d6ddd5;border-radius:10px;cursor:pointer;font-size:.86rem;line-height:1.4;color:#3a4640;background:#fbfcfa}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt b{font-size:.92rem;color:#232c28}
+.opt:hover{border-color:#345b47}
+.opt:has(input:focus-visible){outline:3px solid #416c56;outline-offset:2px}
+.opt.s:has(input:checked){background:#345b47;border-color:#345b47;color:#e8f0ea}.opt.s:has(input:checked) b{color:#fff}
+.opt.f:has(input:checked){background:#e3ede5;border-color:#345b47}
+.opt.w:has(input:checked){background:#fbf3ea;border-color:#d2a77a}
+.opt.n:has(input:checked){background:#eceeeb;border-color:#98a39b}
+.pending{margin-top:1.6rem;color:#6b766f;font-family:Georgia,serif;font-size:1.15rem}
+.result{margin-top:2.6rem;border-top:1px solid #b8c1b9;padding-top:2rem}
+.result .verdict{align-items:start}
+.grade{font:clamp(2rem,4vw,2.8rem)/1.05 Georgia,serif;letter-spacing:-.03em;color:#345b47}
+.weak{background:#fff;border-left:3px solid #c8582c;padding:1rem 1.2rem}
+.weak-h{font-size:.82rem;font-weight:650;color:#505d55;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.4rem}
+.weak ul{list-style:none;margin:0;padding:0}
+.weak li{display:flex;justify-content:space-between;gap:1rem;padding:.4rem 0;border-bottom:1px solid #eef0ec}
+.weak li b{color:#9a3b2e;font-weight:650}
+.plan-h{font-size:clamp(1.6rem,3vw,2.1rem);letter-spacing:-.025em;margin-top:2.4rem}
+.plan-sub{color:#505d55;margin-top:.4rem}
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem;margin-top:1.2rem}
+.phase{background:#203c32;color:#eef3ee;border-radius:14px;padding:1.3rem 1.3rem 1.1rem}
+.phase .ph{font:2rem/1 Georgia,serif;color:#f2b38f}
+.phase h3{font-size:1.1rem;margin:.4rem 0 .9rem;color:#cfe0d4;font-family:system-ui,sans-serif;font-weight:600}
+.move{border-top:1px solid rgba(255,255,255,.14);padding:.8rem 0}
+.move b{font:1.12rem/1.3 Georgia,serif;font-weight:normal;color:#fff}
+.move p{font-size:.92rem;line-height:1.55;color:#d7e2da;margin-top:.3rem}
+.move small{display:block;margin-top:.5rem;font-size:.8rem;color:#f2b38f}
+.ai{margin-top:2.4rem;border-top:1px solid #c4ccc4}
+.ai summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.3rem 1rem;padding:1.1rem 0}
+.ai summary::-webkit-details-marker{display:none}
+.ai summary span{font:1.45rem Georgia,serif;letter-spacing:-.015em}
+.ai summary small{color:#505d55;font-size:.88rem}
+.ai summary:hover span{color:#345b47}
+.ai textarea{font:.85rem/1.5 ui-monospace,Menlo,monospace;min-height:12rem;margin-bottom:.8rem}
+.ai .hint{margin-top:.6rem}
+.talk-actions{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
+.ghost{font:600 1rem system-ui,sans-serif;color:#345b47;background:none;border:1px solid #345b47;border-radius:999px;padding:.75rem 1.3rem;cursor:pointer}
+.ghost:hover{background:#eef3ee}
+.also{margin-top:3rem;padding-top:1.4rem;border-top:1px solid #c4ccc4;color:#3a4640}
+@media(max-width:860px){.kit-head{grid-template-columns:1fr}.opts{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.opts{grid-template-columns:1fr}.sig-top{flex-wrap:wrap}}
+
+@media(max-width:760px){.handles{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a:hover{color:#232c28;text-decoration:underline}footer{font-size:inherit;color:inherit;margin-top:4rem}footer a{color:inherit}</style><style id="hygiene">a{text-decoration-thickness:1px!important;text-underline-offset:.22em!important}a:hover{text-decoration-thickness:2px!important}:focus-visible{outline:2px solid #345b47;outline-offset:3px;border-radius:4px}img,svg,video{max-width:100%}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}</style></head>
 <body>
-<header><a href="./" aria-label="Sonam Bala home">Sonam Bala</a><nav aria-label="Main"><a href="./">Work</a><a href="about.html">About</a><a href="bookstack.html">Bookstack</a><a href="travelogues.html">Travelogues</a><a href="stumble.html">Stumble</a><a href="brand-check.html" aria-current="page">Brand check</a><a href="contact.html">Contact</a></nav></header>
-<!-- Set data-endpoint to the deployed brand-check worker, e.g. https://brand-check.<your-subdomain>.workers.dev -->
-<main id="main" data-endpoint="">
+<header id="top"><a href="./" aria-label="Sonam Bala home">Sonam Bala</a><nav aria-label="Main"><a href="./">Work</a><a href="about.html">About</a><a href="bookstack.html">Bookstack</a><a href="travelogues.html">Travelogues</a><a href="stumble.html">Stumble</a><a href="./#tools" aria-current="page">Tools</a><a href="contact.html">Contact</a></nav></header>
+<main id="main">
   <section class="intro">
     <h1>Your product is your brand.</h1>
-    <p>Say your company’s name and see how clearly you, and everyone else, talk about what you’ve built. Every finding links to the page it came from, with a score and what I’d do first.</p>
+    <p>See how clearly you, and everyone else, talk about what you’ve built. Name your company, open the searches I’ve lined up, and mark what you find. You get a score, the weak spots and what I’d do first.</p>
   </section>
 
   <form class="check" id="check" novalidate>
     <div class="field">
       <label for="company">Company name</label>
-      <div class="say"><input id="company" name="company" autocomplete="organization" placeholder="Say it or type it" required>
-        <button type="button" class="mic" data-for="company" aria-pressed="false" aria-label="Say your company name"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button></div>
+      <div class="say"><input id="company" name="company" autocomplete="organization" maxlength="80" placeholder="Say it or type it" required>
+        <button type="button" class="mic" data-for="company" aria-pressed="false" aria-label="Say your company name"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button></div>
       <p class="mic-note" id="note-company" aria-live="polite"></p>
     </div>
     <div class="field">
       <label for="website">Website</label>
-      <input id="website" name="website" inputmode="url" placeholder="yourcompany.com">
-    </div>
-    <div class="field full">
-      <label for="about">What does the product do, and for whom? <small>Optional</small></label>
-      <div class="say"><textarea id="about" name="about" placeholder="For example: voice agents that call customers in their own language"></textarea>
-        <button type="button" class="mic" data-for="about" aria-pressed="false" aria-label="Say what your product does"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button></div>
-      <p class="mic-note" id="note-about" aria-live="polite"></p>
+      <input id="website" name="website" inputmode="url" maxlength="200" placeholder="yourcompany.com">
     </div>
     <div class="handles">
-      <div class="field"><label for="linkedin">LinkedIn</label><input id="linkedin" name="linkedin" placeholder="company page URL"></div>
-      <div class="field"><label for="x">X</label><input id="x" name="x" placeholder="@handle"></div>
-      <div class="field"><label for="instagram">Instagram</label><input id="instagram" name="instagram" placeholder="@handle"></div>
-      <div class="field"><label for="youtube">YouTube</label><input id="youtube" name="youtube" placeholder="@channel"></div>
+      <div class="field"><label for="linkedin">LinkedIn <small>Optional</small></label><input id="linkedin" name="linkedin" maxlength="200" placeholder="page link"></div>
+      <div class="field"><label for="x">X <small>Optional</small></label><input id="x" name="x" maxlength="60" placeholder="@handle"></div>
+      <div class="field"><label for="instagram">Instagram <small>Optional</small></label><input id="instagram" name="instagram" maxlength="60" placeholder="@handle"></div>
+      <div class="field"><label for="youtube">YouTube <small>Optional</small></label><input id="youtube" name="youtube" maxlength="60" placeholder="@channel"></div>
     </div>
     <div class="actions">
-      <button class="go" type="submit">Check my brand</button>
-      <span class="hint" id="hint">Takes about thirty seconds. Nothing you enter is stored.</span>
+      <button class="go" type="submit">Line up my check</button>
+      <span class="hint" id="hint">Free, about ten minutes. Runs in your browser, so nothing you enter is stored.</span>
     </div>
   </form>
 
-  <section class="status" id="status" aria-live="polite"><p>Reading what’s out there about <b id="who"></b>.</p>
-    <ol id="steps"><li>Reading your website</li><li>Searching the web, communities and channels</li><li>Weighing how much of it is about the product</li><li>Writing the report</li></ol></section>
-
-  <section class="report" id="report" aria-live="polite">
-    <div class="verdict">
-      <div><div class="score"><b id="score">0</b><span>out of 100</span></div><div class="levels" id="levels" aria-hidden="true"></div></div>
-      <div><p class="thesis">Your product is your brand.</p><p class="read" id="read"></p><p class="share" id="share"></p></div>
+  <section class="report" id="report" tabindex="-1">
+    <div class="kit-head">
+      <div>
+        <p class="kicker">Brand check</p>
+        <h2 class="kit-title" id="kit-title"></h2>
+        <p class="kit-how">Open each search, then mark what you saw.</p>
+      </div>
+      <div class="kit-score" aria-live="polite">
+        <div class="score"><b id="score">0</b><span>out of 100</span></div>
+        <div class="levels" id="levels" aria-hidden="true"></div>
+        <p class="marked" id="marked">0 of 6 marked</p>
+      </div>
     </div>
-    <div id="blocks"></div>
-    <div class="talk"><p>Want to talk the plan through?</p><a class="go" id="mail" href="mailto:mailsonamb@gmail.com">Email me about it</a></div>
-    <p class="method" id="method"></p>
-  </section>
-</main>
-<footer><span>Sonam Bala · Bengaluru</span><a href="mailto:mailsonamb@gmail.com">mailsonamb@gmail.com</a></footer>
 
+    <ol class="signals" id="signals"></ol>
+
+    <div class="result" id="result" hidden>
+      <div class="verdict">
+        <div><p class="grade" id="grade"></p><p class="read" id="read"></p></div>
+        <div class="weak" id="weak"></div>
+      </div>
+      <h2 class="plan-h">What I’d do first</h2>
+      <p class="plan-sub">Aimed at your weakest signals, in order.</p>
+      <div class="plan" id="plan"></div>
+    </div>
+    <p class="pending" id="pending">Mark all six to see your verdict and plan.</p>
+
+    <details class="ai">
+      <summary><span>Rather have your AI do the reading?</span><small>Copy a prompt for any assistant that can browse the web</small></summary>
+      <textarea id="prompt" readonly rows="10" aria-label="Prompt for your AI assistant"></textarea>
+      <button class="ghost" type="button" id="copy-prompt">Copy the prompt</button>
+      <p class="hint">It uses the same six signals and weights, and asks for a link behind every rating. Mark its answers above to get the plan.</p>
+    </details>
+
+    <div class="talk"><p>Want to talk the plan through?</p><div class="talk-actions"><button class="ghost" type="button" id="copy-link">Copy a link to this</button><a class="go" id="mail" href="#">Email me about it</a></div></div>
+    <p class="method">How it works: each signal gets searches built from your company name, site and handles. You judge what they show against a plain rubric, so the score is yours, not a model’s guess. Strong counts in full, fair for 60%, weak for 25%, not found for nothing. Product signals carry most of the weight. Your marks live in the page link, so you can share it or come back to it.</p>
+  </section>
+  <section class="also"><p>Know where it leaks after people find you? <a href="funnel.html">Try the funnel fixer</a>.</p></section>
+</main>
+
+<footer><a href="mailto:mailsonamb@gmail.com">Get in touch</a><a href="mailto:mailsonamb@gmail.com?subject=Bug%20report%3A%20Brand%20check&amp;body=Page%3A%20https%3A//sonambala.com/brand-check.html%0A%0AWhat%20happened%3A%0A%0AWhat%20you%20expected%3A%0A%0ASteps%20to%20repeat%20it%3A%0A%0ABrowser%20and%20device%3A%0A" class="bug" data-bug>Report a bug</a><a href="#top">Back to top</a></footer>
 <script>
 (function () {
   const $ = id => document.getElementById(id);
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  // evidence ids belong in the Sources column, never in the prose
-  const prose = t => String(t ?? '').replace(/\s*[\(\[]?\b(?:e\d+)(?:\s*(?:,|and)\s*e\d+)*[\)\]]?/g, '').replace(/\s+([.,;:])/g, '$1').trim();
-
   // ---------- speaking instead of typing ----------
   const Speech = window.SpeechRecognition || window.webkitSpeechRecognition;
   const inFrame = window.self !== window.top;
@@ -216,86 +299,244 @@ td.pts { width: 7.5rem; white-space: nowrap }
     try { rec.start(); } catch { note.className = 'mic-note bad'; note.textContent = 'Speech couldn’t start. Try again.'; active = null; }
   }));
 
-  // ---------- run the check ----------
-  const endpoint = document.querySelector('main').dataset.endpoint.replace(/\/$/, '');
+  // ---------- the six signals ----------
+  const RATE = [['s', 'Strong', 1], ['f', 'Fair', .6], ['w', 'Weak', .25], ['n', 'Not found', 0]];
+  const PROOF = {
+    symphony: '1,800+ people at Symphony, a voice AI summit built from scratch',
+    onboard: 'Sign-ups leaving without an agent cut from 51% to 41% after one onboarding change',
+    adopt: '3.5x feature adoption from launches, demos and onboarding',
+    launches: '8+ tech startup launches, with 95% of clients retained',
+    press: '+150% earned media quarter on quarter around India’s new drone rules',
+    social: '200,000+ followers for an e-commerce brand with a team of five'
+  };
+  const G = q => 'https://www.google.com/search?q=' + encodeURIComponent(q);
+  const N = q => 'https://www.google.com/search?tbm=nws&q=' + encodeURIComponent(q);
+  const SIGNALS = [
+    { key: 'site', name: 'Product clarity on its own site', weight: 25,
+      look: 'Open your homepage as a stranger would. Within ten seconds, can you say what it does, for whom, and see it working?',
+      links: d => [d.url && ['Your homepage', d.url], d.dom && ['Everything on your site', G('site:' + d.dom)], d.dom && ['Features, pricing and docs', G('site:' + d.dom + ' features OR pricing OR docs OR "how it works"')]],
+      rubric: ['The first screen says what it does, for whom, and shows the product.', 'It’s there, but you have to scroll or decode it.', 'Mostly slogans. The product hides behind them.', 'No site yet, or nothing on it about the product.'],
+      moves: [['Rewrite the first screen', 'One line on what it does and for whom, one on the outcome, and the product itself on screen. Test it on five strangers. They get ten seconds.', 'onboard'],
+              ['Let the product do the talking', 'Swap one stock image for a twenty-second clip of the product doing its main job. Add a “see it work” path before “book a demo”.', 'adopt']] },
+    { key: 'web', name: 'Product talk across the web', weight: 20,
+      look: 'Skim the first twenty results that aren’t yours. How many are about what the product does, rather than funding, hires or a company with the same name?',
+      links: d => [['The web, minus your site', G('"' + d.c + '"' + (d.dom ? ' -site:' + d.dom : ''))], ['How-tos and comparisons', G('"' + d.c + '" ("how to" OR tutorial OR alternative OR "vs")' + (d.dom ? ' -site:' + d.dom : ''))], ['Blogs and newsletters', G('"' + d.c + '" (blog OR newsletter OR substack)' + (d.dom ? ' -site:' + d.dom : ''))]],
+      rubric: ['More than half of it is about the product and how people use it.', 'About a third. The rest is company news.', 'A few mentions, mostly in passing.', 'Nothing, or it’s all someone else with your name.'],
+      moves: [['Publish the how-tos people search for', 'List the ten questions customers ask in week one. Answer each on its own page, titled the way people actually search it.', 'adopt'],
+              ['Give every launch a life off your site', 'Pair each release with a guest post, a newsletter feature or a partner write-up that explains the use, not the round.', 'launches']] },
+    { key: 'community', name: 'Reviews and communities', weight: 15,
+      look: 'Look for real users talking. Do they recommend it unprompted, and is any of it from the last six months?',
+      links: d => [['Reddit', 'https://www.reddit.com/search/?q=' + encodeURIComponent('"' + d.c + '"')], ['Hacker News', 'https://hn.algolia.com/?query=' + encodeURIComponent(d.c)], ['Review sites', G('"' + d.c + '" (site:g2.com OR site:capterra.com OR site:trustpilot.com OR site:producthunt.com)')], ['App stores', G('"' + d.c + '" (site:apps.apple.com OR site:play.google.com)')]],
+      rubric: ['Users recommend it unprompted, and recently.', 'Some threads and reviews, mixed or a bit old.', 'One or two old mentions.', 'Nothing yet.'],
+      moves: [['Ask happy users at the happy moment', 'Trigger the review ask right after a customer gets a win inside the product, not on day thirty by calendar.', 'launches'],
+              ['Show up where the questions are', 'Pick two communities where your buyers ask for help. Answer there every week as a person, not a logo. Link only when it’s the answer.', 'social']] },
+    { key: 'press', name: 'Press and third-party coverage', weight: 15,
+      look: 'Open the news results. Does the coverage explain the product and who uses it, or only the funding and the founders?',
+      links: d => [['News', N('"' + d.c + '"')], ['Interviews and podcasts', G('"' + d.c + '" (interview OR podcast OR "case study")' + (d.dom ? ' -site:' + d.dom : ''))]],
+      rubric: ['Coverage explains the product and shows it in use.', 'Coverage exists, mostly funding or people news.', 'Reprinted press releases and listings.', 'No coverage yet.'],
+      moves: [['Pitch the use, not the round', 'Bring journalists one customer story with a number in it. Funding news fades in a day. A good use case gets quoted for a year.', 'press'],
+              ['Build a room people want to be in', 'A meet-up, a summit, a live demo day. A room full of users makes press and posts that no release can.', 'symphony']] },
+    { key: 'channels', name: 'Channels that show the product', weight: 15,
+      look: 'Read your last ten posts on each channel. Ignore follower counts. How many show the product working: a demo, a customer, a how-to?',
+      links: d => [['LinkedIn', d.li || 'https://www.linkedin.com/search/results/companies/?keywords=' + encodeURIComponent(d.c)], ['X', d.x ? 'https://x.com/' + d.x : 'https://x.com/search?q=' + encodeURIComponent('"' + d.c + '"')], ['Instagram', d.ig ? 'https://www.instagram.com/' + d.ig + '/' : G('"' + d.c + '" site:instagram.com')], ['YouTube', d.yt ? 'https://www.youtube.com/@' + d.yt : 'https://www.youtube.com/results?search_query=' + encodeURIComponent(d.c)]],
+      rubric: ['Most posts show the product in use.', 'Some do. The rest is hiring and announcements.', 'Rarely. Mostly quotes and celebrations.', 'No active channels.'],
+      moves: [['Make half your posts show the product working', 'Demo clips, customer screens, before and after. Count them at the end of each month and hold the line at half.', 'adopt'],
+              ['Turn customers into the channel', 'Repost and credit customers who show you in use. A clip from a user beats a clip from you every time.', 'social']] },
+    { key: 'story', name: 'One consistent story', weight: 10,
+      look: 'Put your homepage headline, LinkedIn tagline and X bio side by side with what reviewers say you do. Is it the same story?',
+      links: d => [d.url && ['Homepage headline', d.url], ['LinkedIn tagline', d.li || 'https://www.linkedin.com/search/results/companies/?keywords=' + encodeURIComponent(d.c)], ['X bio', d.x ? 'https://x.com/' + d.x : 'https://x.com/search?q=' + encodeURIComponent('"' + d.c + '"') + '&f=user'], ['How others describe you', G('"' + d.c + '" ("is a" OR "helps")' + (d.dom ? ' -site:' + d.dom : ''))]],
+      rubric: ['One clear line, everywhere, and others repeat it.', 'Close, but the wording drifts.', 'Different stories in different places.', 'Hard to tell what the story is.'],
+      moves: [['Write the one line, then paste it everywhere', 'Agree one sentence on what you do and for whom. Put it on the site, every bio, the deck and the email footer this week.', 'launches'],
+              ['Run a ten-minute story check each month', 'Read your headline, bios and last three reviews side by side. Fix whichever one drifts.', null]] }
+  ];
+  const GRADE = s => s >= 80 ? ['Loud and clear', 'People can tell what you’ve built, and they say so. Keep feeding the signals that carry it.']
+    : s >= 60 ? ['Heard', 'The product comes through, but not everywhere. A couple of weak spots are costing you word of mouth.']
+    : s >= 40 ? ['Finding its voice', 'There’s a product story, but the web mostly tells a different one. Fix the weakest signals first.']
+    : ['Still quiet', 'Right now the product barely speaks for itself. Good news: the first moves are cheap and quick.'];
+
+  // ---------- state lives in the link ----------
+  const F = ['company', 'website', 'linkedin', 'x', 'instagram', 'youtube'], P = ['c', 'w', 'li', 'x', 'ig', 'yt'];
+  let d = null, marks = '------';
+  const handle = v => String(v || '').trim().replace(/^https?:\/\/(www\.)?(x|twitter|instagram|youtube)\.com\//i, '').replace(/^@/, '').replace(/[/?#].*$/, '').slice(0, 60);
+  function build(form) {
+    const c = form.company.trim().slice(0, 80);
+    let url = form.website.trim();
+    if (url && !/^https?:\/\//i.test(url)) url = 'https://' + url;
+    let dom = '';
+    try { if (url) { const u = new URL(url); if (!/\./.test(u.hostname)) throw 0; dom = u.hostname.replace(/^www\./, ''); url = u.origin + u.pathname; } } catch { url = ''; }
+    let li = form.linkedin.trim();
+    if (li && !/^https:\/\/([a-z]+\.)?linkedin\.com\//i.test(li)) li = /^[\w-]+$/.test(li) ? 'https://www.linkedin.com/company/' + li : '';
+    return { c, url, dom, li, x: handle(form.x), ig: handle(form.instagram), yt: handle(form.youtube) };
+  }
+  function save() {
+    const q = new URLSearchParams();
+    P.forEach((k, i) => { const v = $(F[i]).value.trim(); if (v) q.set(k, v); });
+    if (/[sfwn]/.test(marks)) q.set('r', marks);
+    history.replaceState(null, '', '?' + q.toString());
+  }
+
+  // ---------- render the kit ----------
   const levels = $('levels');
   for (let i = 0; i < 20; i++) { const b = document.createElement('i'); b.style.height = (30 + i * 3.5) + '%'; levels.appendChild(b); }
-  let stepTimer;
-  function steps(on) {
-    const li = [...$('steps').children]; let k = 0; clearInterval(stepTimer);
-    li.forEach(l => l.className = '');
-    if (!on) return;
-    li[0].className = 'now';
-    stepTimer = setInterval(() => { if (k < li.length - 1) { li[k].className = 'done'; li[++k].className = 'now'; } }, 7000);
+  function kit() {
+    $('kit-title').textContent = 'How clearly ' + d.c + ' comes through';
+    $('signals').innerHTML = SIGNALS.map((s, i) => {
+      const links = s.links(d).filter(Boolean).map(([t, u]) => '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(t) + '<span aria-hidden="true"> ↗</span></a>').join('');
+      const opts = RATE.map(([v, label], k) => '<label class="opt ' + v + '"><input type="radio" name="sig-' + i + '" value="' + v + '"' + (marks[i] === v ? ' checked' : '') + '><b>' + label + '</b><span>' + esc(s.rubric[k]) + '</span></label>').join('');
+      return '<li class="sig" id="sig-' + s.key + '"><div class="sig-top"><span class="sig-n">' + (i + 1) + '</span><h3>' + esc(s.name) + '</h3><span class="sig-w">' + s.weight + ' points</span></div>' +
+        '<p class="look">' + esc(s.look) + '</p><div class="links">' + links + '</div>' +
+        '<fieldset class="opts"><legend>What did you see?</legend>' + opts + '</fieldset></li>';
+    }).join('');
+    $('signals').querySelectorAll('input[type=radio]').forEach(r => r.addEventListener('change', () => {
+      const i = +r.name.slice(4); marks = marks.slice(0, i) + r.value + marks.slice(i + 1); save(); score();
+    }));
+    $('prompt').value = prompt();
+    score();
+  }
+  function pts(i) { const r = RATE.find(x => x[0] === marks[i]); return r ? Math.round(SIGNALS[i].weight * r[2]) : 0; }
+  function score() {
+    const n = (marks.match(/[sfwn]/g) || []).length, total = SIGNALS.reduce((a, s, i) => a + pts(i), 0);
+    $('score').textContent = total;
+    [...levels.children].forEach((b, i) => b.classList.toggle('on', i < Math.round(total / 5)));
+    $('marked').textContent = n + ' of 6 marked';
+    SIGNALS.forEach((s, i) => $('sig-' + s.key).classList.toggle('done', marks[i] !== '-'));
+    const done = n === 6;
+    $('result').hidden = !done; $('pending').hidden = done;
+    if (done) verdict(total);
+    mail(total, done);
+  }
+  function verdict(total) {
+    const [g, line] = GRADE(total);
+    $('grade').textContent = g; $('read').textContent = line;
+    // weakest first: most points lost, heavier signals break ties
+    const order = SIGNALS.map((s, i) => ({ s, i, lost: s.weight - pts(i) })).filter(x => x.lost > 0).sort((a, b) => b.lost - a.lost || b.s.weight - a.s.weight);
+    $('weak').innerHTML = '<p class="weak-h">Where you’re losing points</p>' + (order.length ? '<ul>' + order.slice(0, 3).map(x => '<li><span>' + esc(x.s.name) + '</span><b>−' + x.lost + '</b></li>').join('') + '</ul>' : '<p>Nowhere. Full marks.</p>');
+    const phases = ['First', 'Next', 'Then'];
+    $('plan').innerHTML = order.length ? order.slice(0, 3).map((x, k) => '<article class="phase"><p class="ph">' + phases[k] + '</p><h3>' + esc(x.s.name) + '</h3>' +
+      x.s.moves.map(([t, b, p]) => '<div class="move"><b>' + esc(t) + '</b><p>' + esc(b) + '</p>' + (p ? '<small>Done before: ' + esc(PROOF[p]) + '</small>' : '') + '</div>').join('') + '</article>').join('')
+      : '<p class="read">Every signal is strong. Keep the story consistent as you ship, and run this again after each big launch.</p>';
+  }
+  function prompt() {
+    return 'Browse the web and check how clearly ' + d.c + (d.url ? ' (' + d.url + ')' : '') + ' and everyone else describe its product.' +
+      (d.li || d.x || d.ig || d.yt ? '\nIts channels: ' + [d.li, d.x && 'X @' + d.x, d.ig && 'Instagram @' + d.ig, d.yt && 'YouTube @' + d.yt].filter(Boolean).join(', ') + '.' : '') +
+      '\n\nRate each of these six signals as Strong, Fair, Weak or Not found, with one line on why and the links you used. Only count pages that clearly name this company. If you find nothing, say Not found. Never guess.\n\n' +
+      SIGNALS.map((s, i) => (i + 1) + '. ' + s.name + ' (' + s.weight + ' points). ' + s.look + '\n   Strong: ' + s.rubric[0] + ' Fair: ' + s.rubric[1] + ' Weak: ' + s.rubric[2] + ' Not found: ' + s.rubric[3]).join('\n') +
+      '\n\nEnd with a table: signal, rating, why, links.';
+  }
+  const ME = (document.querySelector('a[href^="mailto:"]') || {}).href || '';
+  function mail(total, done) {
+    const to = ME.split('?')[0];
+    $('mail').href = to + '?subject=' + encodeURIComponent('Brand check: ' + d.c + (done ? ' scored ' + total : '')) + '&body=' + encodeURIComponent('Hi Sonam,\n\nI ran ' + d.c + ' through your brand check' + (done ? ' and it scored ' + total + '.' : '.') + ' Here it is: ' + location.href + '\n\n');
   }
 
-  $('check').addEventListener('submit', async e => {
+  $('check').addEventListener('submit', e => {
     e.preventDefault();
-    const data = Object.fromEntries(new FormData(e.target));
-    data.company = (data.company || '').trim();
-    if (data.company.length < 2) { $('hint').innerHTML = '<span class="error">Add your company name to start.</span>'; $('company').focus(); return; }
-    if (!endpoint) { $('hint').innerHTML = '<span class="error">The report service isn’t connected yet, so no check can run. (Set data-endpoint on this page to the deployed worker.)</span>'; return; }
-    $('hint').textContent = 'Takes about thirty seconds. Nothing you enter is stored.';
-    const go = e.target.querySelector('.go'); go.disabled = true; go.textContent = 'Checking…';
-    $('who').textContent = data.company; $('report').classList.remove('on'); $('status').classList.add('on'); steps(true);
-    try {
-      const ctrl = new AbortController(); const t = setTimeout(() => ctrl.abort(), 90000);
-      const r = await fetch(endpoint + '/check', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data), signal: ctrl.signal });
-      clearTimeout(t);
-      const rep = await r.json();
-      if (!r.ok) throw new Error(rep.error || 'The check didn’t finish.');
-      render(rep);
-    } catch (err) {
-      $('hint').innerHTML = '<span class="error">' + esc(err.name === 'AbortError' ? 'The check took too long. Try again in a minute.' : err.message) + '</span>';
-    } finally {
-      steps(false); $('status').classList.remove('on'); go.disabled = false; go.textContent = 'Check again';
-    }
-  });
-
-  // ---------- the report: one composite, section by section ----------
-  const RATING = { strong: 'Strong', fair: 'Fair', weak: 'Weak', none: 'Not found' };
-  const GRADE = s => s >= 80 ? 'Loud and clear' : s >= 60 ? 'Heard' : s >= 40 ? 'Finding its voice' : 'Still quiet';
-
-  function render(rep) {
-    const ev = new Map((rep.evidence || []).map((e, i) => [e.id, { ...e, n: i + 1 }]));
-    // only show citations that point to a real, returned source
-    const cite = ids => {
-      const ok = (ids || []).filter(id => ev.has(id) && /^https:\/\//.test(ev.get(id).url));
-      return ok.length ? ok.map(id => '<a href="#src-' + id + '" title="' + esc(ev.get(id).title) + '">' + ev.get(id).n + '</a>').join('') : '<span class="none">No source</span>';
-    };
-    const score = Math.max(0, Math.min(100, Math.round(+rep.score || 0)));
-    $('score').textContent = score;
-    [...levels.children].forEach((b, i) => b.classList.toggle('on', i < Math.round(score / 5)));
-    $('read').textContent = GRADE(score) + '. ' + prose(rep.verdict || '');
-    $('share').innerHTML = rep.product_share ? 'About <b>' + rep.product_share.percent + '%</b> of what’s said about ' + esc(rep.company) + ' online is about the product. <span class="cites">' + cite((rep.product_share.basis.match(/e\d+/g) || [])) + '</span>' : '';
-
-    const blocks = [];
-    blocks.push(block('scorecard', 'Scorecard', 'Six weighted signals. Product signals carry most of the weight.', true,
-      '<table><thead><tr><th>Signal</th><th>Score</th><th>Why</th><th>Sources</th></tr></thead><tbody>' +
-      rep.parameters.map(p => '<tr><td class="sig">' + esc(p.name) + '</td><td class="pts">' + p.score + ' of ' + p.weight + '<div class="bar"><i style="width:' + Math.round(p.score / p.weight * 100) + '%"></i></div></td><td>' + esc(prose(p.why)) + '</td><td class="cites">' + cite(p.cite) + '</td></tr>').join('') +
-      '</tbody></table>'));
-    (rep.sections || []).forEach(s => blocks.push(block(s.key, s.title, s.summary, s.key === 'product',
-      '<table><thead><tr><th>Signal</th><th>What we found</th><th>Rating</th><th>Sources</th></tr></thead><tbody>' +
-      s.rows.map(r => '<tr><td class="sig">' + esc(r.signal) + '</td><td>' + esc(prose(r.finding)) + '</td><td class="rate"><span class="pill ' + r.rating + '">' + RATING[r.rating] + '</span></td><td class="cites">' + cite(r.cite) + '</td></tr>').join('') +
-      '</tbody></table>')));
-    blocks.push(block('plan', 'What I’d do in the first 90 days', 'Product-led advocacy and community engagement, aimed at the weakest signals first. Each move comes from a problem I’ve already solved.', false,
-      '<table><thead><tr><th>When</th><th>Move</th><th>How</th><th>Done before</th></tr></thead><tbody>' +
-      (rep.plan || []).flatMap(ph => (ph.moves || []).map((m, i) => '<tr><td class="sig">' + (i === 0 ? esc(ph.phase) + (ph.focus ? '<br><small style="font-weight:400;color:#6b766f">' + esc(ph.focus) + '</small>' : '') : '') + '</td><td><b>' + esc(m.title) + '</b></td><td>' + esc(prose(m.body)) + '</td><td>' + esc(m.proof) + '</td></tr>')).join('') +
-      '</tbody></table>'));
-    blocks.push(block('sources', 'Sources', 'Every page the report was allowed to use. Nothing else was cited.', false,
-      '<ol class="sources">' + [...ev.values()].map(e => '<li id="src-' + e.id + '"><a href="' + (/^https:\/\//.test(e.url) ? esc(e.url) : '#') + '" target="_blank" rel="noopener">' + esc(e.title || e.url) + '</a> <small>' + esc(e.kind) + (e.cited ? '' : ' · not cited') + '</small></li>').join('') + '</ol>'));
-    $('blocks').innerHTML = blocks.join('');
-    // a citation opens the Sources section before jumping to it
-    $('blocks').querySelectorAll('.cites a').forEach(a => a.addEventListener('click', () => { $('block-sources').open = true; }));
-    $('mail').href = 'mailto:mailsonamb@gmail.com?subject=' + encodeURIComponent('Brand check: ' + rep.company + ' scored ' + score) + '&body=' + encodeURIComponent('Hi Sonam,\n\nI ran ' + rep.company + ' through your brand check and it scored ' + score + '. I’d like to talk through the plan.\n\n');
-    $('method').textContent = 'How this works: the report reads your website, runs targeted web searches (the open web, product talk, reviews, communities, LinkedIn, X and YouTube), and keeps only pages that actually name the company. A model then writes the findings using those pages alone; any citation that doesn’t match a returned page is dropped. Follower counts aren’t visible to search, so channels are judged on what they say about the product, not on reach. Checked ' + new Date(rep.checked_at || Date.now()).toLocaleString() + '.';
-    $('report').classList.add('on');
+    const form = Object.fromEntries(new FormData(e.target));
+    if ((form.company || '').trim().length < 2) { $('hint').innerHTML = '<span class="error">Add your company name to start.</span>'; $('company').focus(); return; }
+    const next = build(form);
+    if (d && next.c !== d.c) marks = '------';
+    d = next; $('hint').textContent = 'Free, about ten minutes. Runs in your browser, so nothing you enter is stored.';
+    e.target.querySelector('.go').textContent = 'Update my check';
+    save(); kit(); $('report').classList.add('on');
+    $('report').focus({ preventScroll: true });
     $('report').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
-  }
-  function block(key, title, summary, open, table) {
-    return '<details class="block" id="block-' + key + '"' + (open ? ' open' : '') + '><summary><h2>' + esc(title) + '</h2><span></span></summary>' +
-      (summary ? '<p class="summary">' + esc(prose(summary)) + '</p>' : '') + '<div class="tablewrap">' + table + '</div></details>';
+  });
+  $('copy-prompt').addEventListener('click', async e => { try { await navigator.clipboard.writeText($('prompt').value); e.target.textContent = 'Copied'; } catch { $('prompt').select(); e.target.textContent = 'Press Ctrl+C to copy'; } setTimeout(() => e.target.textContent = 'Copy the prompt', 2200); });
+  $('copy-link').addEventListener('click', async e => { try { await navigator.clipboard.writeText(location.href); e.target.textContent = 'Link copied'; } catch { e.target.textContent = 'Copy it from the address bar'; } setTimeout(() => e.target.textContent = 'Copy a link to this', 2200); });
+
+  // a shared link opens the same check, marks and all
+  const q = new URLSearchParams(location.search);
+  if (q.get('c')) {
+    P.forEach((k, i) => { if (q.get(k)) $(F[i]).value = q.get(k).slice(0, 200); });
+    const r = (q.get('r') || '').toLowerCase();
+    if (/^[sfwn-]{6}$/.test(r)) marks = r;
+    d = build(Object.fromEntries(new FormData($('check'))));
+    if (d.c.length >= 2) { $('check').querySelector('.go').textContent = 'Update my check'; kit(); $('report').classList.add('on'); }
   }
 })();
 </script>
+
+<script>document.querySelectorAll('a[data-bug]').forEach(a=>a.addEventListener('click',()=>{a.href=a.href.replace(/Page%3A%20.*?(?=%0A)/,'Page%3A%20'+encodeURIComponent(location.href))}))</script>
+<style>
+.gate{position:fixed;inset:0;z-index:1000;background:rgba(24,36,30,.55);backdrop-filter:blur(3px);display:grid;place-items:center;padding:16px;overflow-y:auto}
+.gate[hidden]{display:none}
+.gate-card{background:#faf9f6;color:#1f2a24;border-radius:16px;max-width:440px;width:100%;padding:1.6rem 1.5rem 1.3rem;box-shadow:0 20px 60px rgba(0,0,0,.25);box-sizing:border-box}
+.gate-card h2{font:1.55rem/1.2 Georgia,serif;margin:0 0 .4rem}
+.gate-card>p{margin:0 0 1rem;color:#505d55;font-size:.95rem;line-height:1.5}
+.gate-card form{display:grid;gap:.6rem}
+.gate-card label{display:grid;gap:.2rem;font-size:.8rem;color:#505d55}
+.gate-card input,.gate-card textarea{font:inherit;font-size:1rem;color:#1f2a24;border:1px solid #c9d1ca;border-radius:9px;padding:.55rem .7rem;background:#fff;width:100%;box-sizing:border-box}
+.gate-card input:focus,.gate-card textarea:focus{outline:2px solid #345b47;outline-offset:1px;border-color:#345b47}
+.gate-card .row{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+@media(max-width:420px){.gate-card .row{grid-template-columns:1fr}}
+.gate-card .hp{position:absolute;left:-9999px}
+.gate-card button{font:600 1rem system-ui,sans-serif;background:#345b47;color:#fff;border:0;border-radius:999px;padding:.75rem 1rem;cursor:pointer;margin-top:.3rem}
+.gate-card button[disabled]{opacity:.6;cursor:wait}
+.gate-err{color:#a33b2b;font-size:.85rem;min-height:1em;margin:0}
+.gate-alt{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:space-between;margin-top:.9rem;font-size:.85rem}
+.gate-alt a{color:#345b47}
+.gate-fine{font-size:.75rem;color:#6b766f;margin:.7rem 0 0}
+html.gated,html.gated body{overflow:hidden}
+</style>
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-h" hidden>
+  <div class="gate-card">
+    <h2 id="gate-h">Before the next tool, a quick hello.</h2>
+    <p>You’ve already tried <b data-g="first"></b> today. Tell me who you are and every tool stays open. I read each one myself.</p>
+    <form novalidate>
+      <div class="row">
+        <label>Name<input name="name" autocomplete="name" required maxlength="60"></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="20" placeholder="+91"></label>
+      </div>
+      <div class="row">
+        <label>Email<input name="email" type="email" autocomplete="email" required maxlength="100"></label>
+        <label>Company<input name="company" autocomplete="organization" required maxlength="80"></label>
+      </div>
+      <label>What are you building?<textarea name="building" rows="2" required maxlength="400"></textarea></label>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="gate-err" role="alert"></p>
+      <button type="submit">Open the tools</button>
+    </form>
+    <div class="gate-alt"><a href="https://www.linkedin.com/in/sonam-bala/" target="_blank" rel="noopener">Or connect with me on LinkedIn ↗</a><a href="./#tools">Back to the site</a></div>
+    <p class="gate-fine">Only I see this. No newsletter.</p>
+  </div>
+</div>
+<script>
+(function(){
+  var TOOL = document.documentElement.getAttribute('data-tool'), END = 'https://script.google.com/macros/s/AKfycbz5D8jRFRuRaVjNyj8ePMbQXSGLvIEmd7-1tO6MWzFl8KTL6BSfRsPmaYtN3tqsPYIM/exec';
+  var NAMES = {"brand-check":"Brand check","on-call":"Sonam on call","identity":"Identity soundboard","funnel":"Funnel fixer"};
+  function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  if (get('sb_lead')) return;
+  var today = new Date().toISOString().slice(0,10), st;
+  try{st = JSON.parse(get('sb_tools')||'{}')}catch(e){st={}}
+  if (st.day !== today) st = {day: today, used: []};
+  if (!st.used.length || st.used.indexOf(TOOL) > -1) {
+    if (st.used.indexOf(TOOL) < 0) st.used.push(TOOL);
+    set('sb_tools', JSON.stringify(st)); return;
+  }
+  var g = document.getElementById('gate'), f = g.querySelector('form'), err = g.querySelector('.gate-err'), btn = f.querySelector('button');
+  g.querySelector('[data-g="first"]').textContent = NAMES[st.used[0]] || 'a tool';
+  document.documentElement.classList.add('gated');
+  var main = document.querySelector('main'); if (main) main.inert = true;
+  g.hidden = false; setTimeout(function(){f.elements.name.focus()}, 50);
+  function open(){
+    set('sb_lead', '1'); st.used.push(TOOL); set('sb_tools', JSON.stringify(st));
+    g.hidden = true; document.documentElement.classList.remove('gated'); if (main) main.inert = false;
+  }
+  f.addEventListener('submit', function(e){
+    e.preventDefault(); err.textContent = '';
+    var d = {kind:'leads', first: NAMES[st.used[0]] || '', unlock: NAMES[TOOL] || TOOL, page: location.href.slice(0,200)};
+    ['name','phone','email','company','building','website'].forEach(function(n){d[n] = f.elements[n].value.trim()});
+    if (!d.name || !d.phone || !d.email || !d.company || !d.building) { err.textContent = 'Please fill in every field.'; return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) { err.textContent = 'That email doesn’t look right.'; return; }
+    if (!/^\+?[0-9 ()-]{7,20}$/.test(d.phone)) { err.textContent = 'That number doesn’t look right.'; return; }
+    btn.disabled = true; btn.textContent = 'Sending…';
+    fetch(END, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(d)})
+      .then(function(r){return r.json()})
+      .then(function(r){ if (r.ok) open(); else { err.textContent = r.error || 'That didn’t go through. Try again?'; btn.disabled = false; btn.textContent = 'Open the tools'; } })
+      .catch(function(){ open(); });
+  });
+})();
+</script>
+
 </body></html>

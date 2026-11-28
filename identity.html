@@ -1,0 +1,1242 @@
+<!doctype html>
+<html lang="en" data-tool="identity"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Identity soundboard · Sonam Bala</title>
+<meta name="description" content="Get a brand identity rooted in what your product does, not stuck on from outside. Three directions with the reasoning, a moodboard, Pinterest searches and mockups."><link rel="canonical" href="https://sonambala.com/identity.html"><meta name="author" content="Sonam Bala"><meta name="theme-color" content="#faf9f5"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:site_name" content="Sonam Bala"><meta property="og:title" content="Identity soundboard · Sonam Bala"><meta property="og:description" content="Get a brand identity rooted in what your product does, not stuck on from outside. Three directions with the reasoning, a moodboard, Pinterest searches and mockups."><meta property="og:url" content="https://sonambala.com/identity.html"><meta property="og:image" content="https://sonambala.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Identity soundboard · Sonam Bala"><meta name="twitter:description" content="Get a brand identity rooted in what your product does, not stuck on from outside. Three directions with the reasoning, a moodboard, Pinterest searches and mockups."><meta name="twitter:image" content="https://sonambala.com/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Mono:wght@500&family=Instrument+Serif&family=Manrope:wght@500;700;800&family=Mrs+Saint+Delafield&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box }
+html { scroll-behavior: smooth; scroll-padding-top: 2rem }
+body { margin: 0; background: #faf9f5; color: #232c28; font: 1.03rem/1.65 system-ui, sans-serif }
+a { color: inherit; text-underline-offset: .23em }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 3px solid #416c56; outline-offset: 3px }
+header, main, footer { width: min(1080px, 90%); margin: auto }
+header, footer { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding: 1.35rem 0; border-bottom: 1px solid #afbab1 }
+header > a { font: 1.65rem Georgia, serif; text-decoration: none }
+nav { display: flex; gap: 1.35rem; flex-wrap: wrap }
+nav a { text-decoration: none; color: #505d55 }
+nav a[aria-current] { color: #345b47; text-decoration: underline; text-decoration-thickness: 2px }
+footer { border-top: 1px solid #afbab1; border-bottom: 0; margin-top: 4rem; font-size: .9rem; color: #505d55 }
+h1, h2, h3, p { margin: 0 }
+h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; line-height: 1.1 }
+
+.intro { padding: clamp(2.6rem, 6vw, 4.5rem) 0 2rem; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: end }
+.intro h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); letter-spacing: -.045em; text-wrap: balance }
+.intro p { font: 1.12rem/1.6 Georgia, serif; color: #3a4640; max-width: 46ch }
+
+.check { border-top: 1px solid #b8c1b9; padding-top: 2rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.4rem 2.4rem }
+.field { display: grid; gap: .35rem; align-content: start }
+.field.full { grid-column: 1 / -1 }
+.field label { font-weight: 650; font-size: .95rem }
+.field label small { font-weight: 400; color: #6b766f }
+.say { display: flex; gap: .5rem }
+input, textarea { width: 100%; font: inherit; color: inherit; background: #fff; border: 1px solid #b8c1b9; border-radius: 6px; padding: .65rem .8rem }
+textarea { min-height: 5.4rem; resize: vertical }
+input::placeholder, textarea::placeholder { color: #98a39b }
+.mic { flex: none; width: 46px; min-height: 46px; border: 1px solid #b8c1b9; background: #fff; border-radius: 6px; cursor: pointer; display: grid; place-items: center; color: #345b47 }
+.mic svg { width: 20px; height: 20px }
+.mic[aria-pressed="true"] { background: #345b47; color: #fff; border-color: #345b47; animation: listen 1.2s ease-in-out infinite }
+@keyframes listen { 50% { box-shadow: 0 0 0 6px rgba(52, 91, 71, .18) } }
+.mic-note { font-size: .84rem; color: #6b766f; min-height: 1.2em }
+.mic-note.bad { color: #9a3b2e }
+.no-speech .mic { display: none }
+.handles { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem }
+.actions { grid-column: 1 / -1; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap }
+.go { font: 600 1rem system-ui, sans-serif; color: #fff; background: #345b47; border: 0; border-radius: 999px; padding: .8rem 1.5rem; cursor: pointer; text-decoration: none; display: inline-block }
+.go:hover { background: #203c32 }
+.go:disabled { opacity: .55; cursor: progress }
+.hint { color: #6b766f; font-size: .88rem }
+.error { color: #9a3b2e }
+
+.status { margin-top: 2rem; display: none; font-size: .95rem; color: #3a4640 }
+.status.on { display: block }
+.status ol { margin: .5rem 0 0; padding-left: 1.2rem; color: #505d55 }
+.status li.now { color: #232c28; font-weight: 600 }
+.status li.done { color: #345b47 }
+
+/* report */
+.report { display: none; margin-top: 3rem; border-top: 1px solid #b8c1b9; padding-top: 2.2rem }
+.report.on { display: block }
+.verdict { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.3fr); gap: clamp(2rem, 5vw, 4rem); align-items: center }
+.score { display: flex; align-items: baseline; gap: .6rem }
+.score b { font: 6.5rem/0.9 Georgia, serif; letter-spacing: -.06em; font-weight: normal }
+.score span { font-size: 1.05rem; color: #505d55 }
+.levels { display: flex; align-items: flex-end; gap: 4px; height: 64px; margin-top: 1rem }
+.levels i { flex: 1; border-radius: 2px; background: #dfe4df }
+.levels i.on { background: #345b47 }
+.thesis { font: 2rem/1.15 Georgia, serif; letter-spacing: -.02em }
+.read { font: 1.08rem/1.6 Georgia, serif; color: #3a4640; margin-top: .6rem }
+.share { margin-top: 1rem; font-size: .95rem; color: #3a4640 }
+.share b { color: #345b47 }
+
+.block { margin-top: 1.4rem; border-top: 1px solid #c4ccc4 }
+.block > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 1rem; padding: 1.1rem 0 }
+.block > summary::-webkit-details-marker { display: none }
+.block > summary h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); letter-spacing: -.025em }
+.block > summary span { font-size: .88rem; color: #505d55; white-space: nowrap }
+.block > summary span::after { content: "Open"; margin-left: .6rem; color: #345b47; font-weight: 650 }
+.block[open] > summary span::after { content: "Close" }
+.block > summary:hover h2 { color: #345b47 }
+.block .summary { max-width: 70ch; color: #3a4640; margin: -.2rem 0 1rem }
+.tablewrap { overflow-x: auto; margin-bottom: 1.4rem }
+table { width: 100%; border-collapse: collapse; font-size: .93rem; min-width: 640px }
+th { text-align: left; font-weight: 650; font-size: .82rem; color: #505d55; padding: .55rem .7rem .55rem 0; border-bottom: 1px solid #b8c1b9 }
+td { vertical-align: top; padding: .7rem .7rem .7rem 0; border-bottom: 1px solid #e0e5df; line-height: 1.5 }
+td.sig { font-weight: 650; width: 18% }
+td.rate { width: 9rem }
+.pill { display: inline-block; font-size: .78rem; font-weight: 650; padding: .1rem .55rem; border-radius: 999px; border: 1px solid }
+.pill.strong { color: #fff; background: #345b47; border-color: #345b47 }
+.pill.fair { color: #345b47; border-color: #345b47 }
+.pill.weak { color: #8a5a2b; border-color: #d2a77a; background: #fbf3ea }
+.pill.none { color: #6b766f; border-color: #c9d1c8 }
+.cites a { display: inline-block; min-width: 1.6em; text-align: center; font-size: .78rem; font-weight: 650; color: #345b47; background: #eef3ee; border-radius: 4px; padding: 0 .3rem; margin: 0 .2rem .2rem 0; text-decoration: none }
+.cites a:hover { background: #345b47; color: #fff }
+.cites .none { color: #98a39b; font-size: .82rem }
+td.pts { width: 7.5rem; white-space: nowrap }
+.bar { height: 7px; border-radius: 6px; background: #e4e9e3; overflow: hidden; margin-top: .3rem }
+.bar i { display: block; height: 100%; background: #345b47 }
+.sources li { margin-bottom: .45rem; font-size: .9rem; line-height: 1.45 }
+.sources li small { color: #6b766f }
+.sources li:target { background: #eef3ee }
+.talk { margin-top: 2.4rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1.3rem 1.4rem; border-left: 3px solid #345b47; background: #fff }
+.talk p { font: 1.15rem Georgia, serif }
+.method { margin-top: 1.6rem; font-size: .85rem; color: #6b766f; max-width: 80ch }
+
+@media (max-width: 860px) {
+  .intro, .verdict, .check { grid-template-columns: 1fr }
+  .handles { grid-template-columns: 1fr 1fr }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } .mic[aria-pressed="true"] { animation: none } }
+
+.ghost{font:600 1rem system-ui,sans-serif;color:#345b47;background:none;border:1px solid #345b47;border-radius:999px;padding:.75rem 1.3rem;cursor:pointer}
+.ghost:hover{background:#eef3ee}
+input[aria-invalid="true"]{border-color:#9a3b2e}
+.grade{font:1.35rem Georgia,serif;margin-top:.8rem;color:#345b47}
+.readback{margin:.8rem 0 0;padding:1rem 1.2rem;background:#fff;border-left:3px solid #345b47;font:1.35rem/1.3 Georgia,serif}
+.readback span{display:block;font:1rem/1.55 system-ui,sans-serif;color:#505d55;margin-top:.5rem}
+.shape{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.8rem}
+.shape li{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:1rem;padding:.7rem 0;border-bottom:1px solid #e0e5df}
+.shape small{font-weight:650;color:#505d55;padding-top:.15rem}
+.shape p{font:1.15rem/1.5 Georgia,serif}
+.shape mark{background:#e3ede5;color:#203c32;padding:0 .2rem;border-radius:3px}
+.shape .ph{color:#8a5a2b;background:#fbf3ea;padding:0 .25rem;border-radius:3px;font-size:.95em}
+.talk-actions{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
+.also{margin-top:3rem;padding-top:1.4rem;border-top:1px solid #c4ccc4;color:#3a4640}
+@media(max-width:600px){.shape li{grid-template-columns:1fr;gap:.2rem}}
+
+select{width:100%;font:inherit;color:inherit;background:#fff;border:1px solid #b8c1b9;border-radius:6px;padding:.65rem .8rem}
+.modes{grid-column:1/-1;border:0;margin:0;padding:0;min-width:0}
+.modes legend{font-weight:650;font-size:.95rem;margin-bottom:.6rem;padding:0}
+.mode-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.mode{position:relative;cursor:pointer;display:block}
+.mode input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.mode>span{display:flex;flex-direction:column;gap:.3rem;height:100%;background:#fff;border:1px solid #c9d1c8;border-radius:8px;padding:1rem 1.1rem}
+.mode small{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:#6b766f;font-weight:600}
+.mode strong{font:1.3rem/1.15 Georgia,serif;font-weight:normal}
+.mode em{font-style:normal;font-size:.84rem;color:#345b47;font-weight:600}
+.mode span span{font-size:.9rem;line-height:1.45;color:#505d55}
+.mode:hover>span{border-color:#345b47}
+.mode input:checked+span{border:2px solid #345b47;background:#eef3ee;padding:calc(1rem - 1px) calc(1.1rem - 1px)}
+.mode input:focus-visible+span{outline:3px solid #416c56;outline-offset:3px}
+.mode-grid .mode:last-child{grid-column:1/-1}
+.mode-note{font-size:.85rem;color:#6b766f;margin-top:.7rem;max-width:90ch}
+.mode-tag{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:#345b47;font-weight:650;margin-bottom:.6rem}
+#line{max-width:28ch}
+#bet{max-width:70ch;margin-top:1rem}
+.plays h3{font:1.25rem/1.25 Georgia,serif;margin-bottom:.3rem}
+.plays p{font:1rem/1.6 system-ui,sans-serif;color:#3a4640}
+.big{font:1.35rem/1.35 Georgia,serif;max-width:50ch;margin-bottom:.8rem}
+.nots{margin:0 0 1.2rem;padding-left:1.2rem;line-height:1.7}
+textarea.agent{min-height:16rem;font:.86rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:#fbfbf8;margin-bottom:1rem}
+a.ghost{text-decoration:none;display:inline-block}
+.audit{grid-column:1/-1;border:0;margin:0;padding:0;min-width:0}
+.audit legend{font-weight:650;font-size:.95rem;margin-bottom:.6rem;padding:0}
+.audit-q{list-style:none;margin:0;padding:0;border-top:1px solid #d7dcd7}
+.audit-q li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6rem 1.5rem;align-items:center;padding:.75rem 0;border-bottom:1px solid #e0e5df}
+.audit-q p{line-height:1.45}
+.audit-q small{display:block;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:#6b766f;font-weight:650}
+.yn{display:flex;gap:.35rem}
+.yn label{position:relative;cursor:pointer}
+.yn input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.yn span{display:inline-block;font-size:.85rem;font-weight:600;padding:.35rem .8rem;border:1px solid #b8c1b9;border-radius:999px;background:#fff;color:#3a4640}
+.yn input:checked+span{background:#345b47;border-color:#345b47;color:#fff}
+.yn input:focus-visible+span{outline:3px solid #416c56;outline-offset:2px}
+.audit-verdict{margin-bottom:1rem}
+@media(max-width:600px){.audit-q li{grid-template-columns:1fr}}
+.persona{display:block;width:76px;height:76px;border-radius:50%;overflow:hidden;margin-bottom:.5rem;flex:none}
+.persona img,.persona svg{width:100%;height:100%;display:block;object-fit:cover}
+.persona.sm{display:inline-block;width:32px;height:32px;margin:0 .6rem 0 0;vertical-align:middle}
+.mode-tag{display:flex;align-items:center}
+@media(max-width:860px){.mode-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.mode-grid{grid-template-columns:1fr}}
+
+.feel{grid-column:1/-1;border:0;margin:0;padding:0;min-width:0}
+.feel legend{font-weight:650;font-size:.95rem;margin-bottom:.6rem;padding:0}
+.sliders{display:grid;grid-template-columns:1fr 1fr;gap:.8rem 2rem}
+.sliders label{display:grid;grid-template-columns:5.2rem minmax(0,1fr) 5.2rem;align-items:center;gap:.6rem;font-size:.88rem;color:#3a4640}
+.sliders label span:last-child{text-align:right}
+.sliders input{width:100%;accent-color:#345b47}
+@media(max-width:700px){.sliders{grid-template-columns:1fr}.sliders label{grid-template-columns:4.4rem minmax(0,1fr) 4.4rem}}
+.dirs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:.4rem 0 1.6rem}
+.dir{display:flex;gap:.8rem;align-items:flex-start;text-align:left;font:inherit;color:inherit;background:#fff;border:1px solid #c9d1c8;border-radius:10px;padding:.8rem;cursor:pointer}
+.dir .sw{flex:none;width:64px;height:64px;border-radius:8px;background-size:cover;border:1px solid rgba(0,0,0,.06)}
+.dir small{display:block;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:#6b766f;font-weight:650}
+.dir b{display:block;font:1.15rem/1.2 Georgia,serif;font-weight:normal;margin:.15rem 0}
+.dir em{display:block;font-style:normal;font-size:.84rem;line-height:1.4;color:#505d55}
+.dir:hover{border-color:#345b47}
+.dir[aria-selected="true"]{border:2px solid #345b47;background:#eef3ee;padding:calc(.8rem - 1px)}
+@media(max-width:860px){.dirs{grid-template-columns:1fr}}
+.principle{margin-bottom:1.4rem}
+.principle .field{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:#345b47;font-weight:650;margin-bottom:.3rem}
+.principle .read{max-width:62ch}
+.principle .rule{margin-top:.8rem;padding:.8rem 1rem;background:#fff;border-left:3px solid #345b47;max-width:62ch}
+.principle .rule b{font:1.1rem Georgia,serif;font-weight:normal}
+.sb li{grid-template-columns:10rem minmax(0,1fr)}
+@media(max-width:600px){.sb li{grid-template-columns:1fr}}
+.report .mode-tag.dirs-tag{display:block}
+.sb p{font:1rem/1.6 system-ui,sans-serif;color:#2f3a34}
+.mood{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:170px;gap:.6rem;margin:.4rem 0 1rem}
+.mood .t{position:relative;border-radius:10px;overflow:hidden;background:var(--paper);border:1px solid rgba(0,0,0,.06);background-size:cover;background-position:center;padding:1rem;display:flex;flex-direction:column;justify-content:center}
+.mood .t small{position:absolute;left:.7rem;bottom:.55rem;font:650 .64rem system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:var(--paper);padding:.2rem .4rem;border-radius:4px;opacity:.92}
+.mood .t-pat{grid-column:span 2;grid-row:span 2}
+.mood .t-zoom{background-size:320%;background-position:14% 50%}
+.mood .t-mark div,.mood .t-dark div{display:flex;justify-content:center}
+.mood .t-type b{font-size:clamp(1.2rem,4.5vw,2rem);line-height:1.05;color:var(--ink);overflow-wrap:anywhere}
+.mood .t-type p{font-size:.86rem;line-height:1.4;color:var(--ink);opacity:.75;margin-top:.5rem}
+.mood .t-pal{padding:0;flex-direction:row}
+.mood .t-pal span{flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding:.5rem .3rem;font:500 .6rem ui-monospace,monospace;writing-mode:vertical-rl;transform:rotate(180deg);align-items:flex-start}
+.mood .t-pal b{font:650 .62rem system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.3rem}
+.mood .t-words p{font:1rem/1.4 Georgia,serif;color:var(--ink);margin-bottom:.4rem}
+.mood .t-words{grid-column:span 2}
+.mood .t-photo p{font:1rem/1.4 Georgia,serif;color:var(--ink);max-width:28ch}
+
+@media(max-width:700px){.mood{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.mood .t-words{grid-column:span 2}}
+.pins{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center}
+.pins p{width:100%;font-size:.92rem;color:#3a4640;margin-bottom:.2rem}
+.pin{font-size:.86rem;font-weight:600;color:#9b1c2e;background:#fff;border:1px solid #e9c7cc;border-radius:999px;padding:.35rem .8rem;text-decoration:none}
+.pin::before{content:"";display:inline-block;width:.55rem;height:.55rem;border-radius:50%;background:#e60023;margin-right:.4rem}
+.pin:hover{border-color:#e60023}
+
+.browse{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin:-.6rem 0 1.6rem}
+.browse span{font-size:.85rem;color:#6b766f;margin-right:auto}
+.principle .src{font-size:.85rem;font-weight:600;color:#345b47;white-space:nowrap}
+.principle .whyline{margin-top:.8rem;font-size:.92rem;line-height:1.5;color:#3a4640;max-width:70ch}
+.sb .because{font-size:.84rem;color:#6b766f;margin-top:.3rem}
+.mocks{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1.1rem;margin-top:.6rem;font-family:var(--body)}
+.mk{margin:0;display:flex;flex-direction:column;min-width:0}
+.mk figcaption{font:600 .72rem system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#6b766f;margin-top:.55rem}
+.mk .stage{flex:1;min-height:250px;display:flex;align-items:center;justify-content:center;border-radius:12px;overflow:hidden;position:relative;background:radial-gradient(120% 90% at 50% 20%,#faf9f6 0%,#e9e6df 70%,#dedad2 100%)}
+.mk .stage.floor::after{content:"";position:absolute;left:18%;right:18%;bottom:10%;height:18px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.28),transparent);filter:blur(4px);z-index:0}
+.mk .stage>*{position:relative;z-index:1}
+.mk .stage>.bcard{position:absolute}
+.lock{display:inline-flex;align-items:center;gap:.4em;line-height:1}
+.lock svg{flex:none}
+.lock b{font-family:var(--disp);font-weight:700;letter-spacing:-.02em;color:inherit;white-space:nowrap}
+/* website */
+.mk-web{grid-column:span 4}
+.win{border-radius:12px;overflow:hidden;box-shadow:0 24px 50px -22px rgba(0,0,0,.45),0 0 0 1px rgba(0,0,0,.08)}
+.browser{display:flex;align-items:center;gap:7px;background:linear-gradient(#ecebe8,#dfddd8);padding:9px 12px;border-bottom:1px solid #cfccc5}
+.browser i{width:11px;height:11px;border-radius:50%}
+.browser span{flex:1;max-width:60%;margin:0 auto;text-align:center;font:500 .72rem system-ui;color:#5b5852;background:#fff;border-radius:6px;padding:3px 10px}
+.site{background:var(--paper);color:var(--ink)}
+.site nav{display:flex;align-items:center;gap:1.1rem;padding:.9rem 1.3rem;font-size:.78rem}
+.site nav .lock{margin-right:auto}
+.site nav>span:not(.lock){opacity:.75}
+.site nav em{font-style:normal;background:var(--ink);color:var(--paper);padding:.4rem .85rem;border-radius:var(--rad);font-weight:600}
+.site .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:1.4rem;padding:1.4rem 1.3rem 1.8rem;align-items:center}
+.site h3{font-family:var(--disp);font-size:clamp(1.3rem,2.5vw,2.2rem);line-height:1.04;letter-spacing:-.025em;margin:0 0 .7rem}
+.site .hero p{font-size:.84rem;line-height:1.5;opacity:.72;margin:0 0 1rem;max-width:36ch}
+.site .ctas{display:flex;align-items:center;gap:1rem;font-size:.8rem}
+.site .ctas em{font-style:normal;background:var(--ac);color:var(--paper);padding:.6rem 1.1rem;border-radius:var(--rad);font-weight:700;box-shadow:0 6px 14px -8px var(--ac)}
+.site .ctas u{text-decoration:none;font-weight:600;opacity:.8}
+.site .art{aspect-ratio:1.1;border-radius:calc(var(--rad) * 1.2);background-size:cover;background-position:center;box-shadow:0 18px 40px -24px rgba(0,0,0,.5)}
+/* phone */
+.mk-phone{grid-column:span 2}
+.phone{width:min(200px,100%);aspect-ratio:9/19.2;border-radius:34px;padding:9px;position:relative;background:linear-gradient(145deg,#4a4a4d,#1c1c1e 40%,#2b2b2e 70%,#5a5a5e);box-shadow:0 30px 50px -24px rgba(0,0,0,.55),inset 0 0 0 1.5px rgba(255,255,255,.12)}
+.phone .btn{position:absolute;width:3px;background:#3a3a3c;border-radius:2px}
+.phone .b1{left:-2px;top:22%;height:7%}.phone .b2{left:-2px;top:32%;height:11%}.phone .b3{right:-2px;top:28%;height:15%}
+.scr{height:100%;border-radius:26px;overflow:hidden;background:var(--paper);color:var(--ink);display:flex;flex-direction:column;position:relative}
+.scr::after{content:"";position:absolute;inset:0;background:linear-gradient(125deg,rgba(255,255,255,.18),transparent 35%);pointer-events:none}
+.status{display:flex;justify-content:space-between;align-items:center;padding:8px 14px 0;font:600 .58rem system-ui}
+.status .island{width:56px;height:16px;background:#000;border-radius:10px}
+.status .sig{font-size:.5rem;letter-spacing:-1px}
+.app{flex:1;padding:.7rem .75rem .5rem;display:flex;flex-direction:column;gap:.5rem}
+.app .top{display:flex;justify-content:space-between;align-items:center;font-size:.7rem}
+.app .top i{width:22px;height:22px;border-radius:50%;background:var(--soft)}
+.app .card{height:30%;border-radius:var(--rad);background-size:cover;background-position:center;display:flex;align-items:flex-end;padding:.4rem}
+.app .card span{font:600 .5rem system-ui;background:var(--paper);color:var(--ink);padding:.15rem .4rem;border-radius:999px}
+.app h4{font-family:var(--disp);font-size:.92rem;line-height:1.15;margin:.1rem 0 0}
+.app .row{display:flex;gap:.4rem}
+.app .row span{flex:1;border-radius:calc(var(--rad) * .7);background:var(--soft);padding:.45rem .5rem;display:flex;flex-direction:column;gap:.1rem}
+.app .row small{font-size:.48rem;opacity:.7}.app .row b{font:700 .74rem var(--disp)}
+.app em{font-style:normal;text-align:center;background:var(--ac);color:var(--paper);border-radius:var(--rad);padding:.5rem;font-weight:700;font-size:.72rem;margin-top:auto}
+.app .home{width:38%;height:4px;border-radius:3px;background:currentColor;opacity:.5;margin:.2rem auto 0}
+/* instagram */
+.mk-ig,.mk-story,.mk-li{grid-column:span 2}
+.igf{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(0,0,0,.45),0 0 0 1px rgba(0,0,0,.07);color:#111;font:400 .72rem system-ui}
+.igh{display:flex;align-items:center;gap:.5rem;padding:.5rem .6rem}
+.igh .av{width:26px;height:26px;border-radius:50%;background:var(--paper);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px #fff,0 0 0 3.5px #d62976}
+.igh b{font-size:.72rem}.igh .more{margin-left:auto;opacity:.6}
+.post{aspect-ratio:1;background-size:cover;background-position:center;display:flex;align-items:flex-end;padding:.8rem}
+.post .cap{background:var(--ink);color:var(--paper);padding:.75rem .8rem;border-radius:var(--rad);display:flex;flex-direction:column;gap:.3rem;width:100%;box-shadow:0 10px 24px -14px rgba(0,0,0,.6)}
+.post small{font-size:.56rem;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.post b{font-family:var(--disp);font-size:1.02rem;line-height:1.15}
+.igb{display:flex;justify-content:space-between;padding:.5rem .6rem 0;font-size:.95rem}
+.igf p{padding:.3rem .6rem .7rem;margin:0;line-height:1.4}
+/* story */
+.story{height:300px;aspect-ratio:9/16;background:var(--paper);color:var(--ink);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;padding:.6rem;gap:.55rem;box-shadow:0 24px 40px -22px rgba(0,0,0,.5),0 0 0 1px rgba(0,0,0,.08)}
+.story .bars{display:flex;gap:3px}.story .bars i{flex:1;height:2px;border-radius:2px;background:var(--ink);opacity:.25}.story .bars i:first-child{opacity:1}
+.story .sh{font-size:.6rem}
+.story .pat{flex:1;border-radius:var(--rad);background-size:cover;background-position:center}
+.story b{font-family:var(--disp);font-size:.95rem;line-height:1.15}
+.story em{font-style:normal;align-self:stretch;text-align:center;font-size:.66rem;font-weight:700;background:var(--ac);color:var(--paper);padding:.45rem;border-radius:999px}
+/* linkedin */
+.lip{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(0,0,0,.45),0 0 0 1px rgba(0,0,0,.07);color:#111}
+.banner{aspect-ratio:4/1;position:relative;background:var(--paper);color:var(--ink)}
+.banner .pat{position:absolute;inset:0 0 0 48%;background-size:cover;background-position:center}
+.banner .txt{position:relative;height:100%;display:flex;align-items:center;padding:0 1rem;max-width:50%}
+.banner .txt b{font-family:var(--disp);font-size:.8rem;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.avatar{width:64px;height:64px;border-radius:10px;background:var(--paper);border:3px solid #fff;margin:-30px 0 0 14px;position:relative;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.lin{display:flex;flex-direction:column;gap:.2rem;padding:.4rem .9rem .9rem;font:400 .7rem/1.35 system-ui}
+.lin b{font-size:.9rem}.lin span{color:#555}
+.lin em{font-style:normal;align-self:flex-start;margin-top:.35rem;font-weight:600;color:#0a66c2;border:1px solid #0a66c2;border-radius:999px;padding:.2rem .7rem}
+/* packaging */
+.mk-box,.mk-bottle,.mk-pouch{grid-column:span 2}
+.mk-box .stage{perspective:900px;min-height:290px}
+.box{width:150px;height:170px;position:relative;transform-style:preserve-3d;transform:rotateX(-16deg) rotateY(-32deg) translateY(-6px)}
+.box .f{position:absolute;box-sizing:border-box;overflow:hidden}
+.box .f::before{content:"";position:absolute;inset:0;background-image:var(--noise);opacity:.35;mix-blend-mode:multiply;pointer-events:none}
+.box .shade{position:absolute;inset:0;pointer-events:none}
+.box .front{width:150px;height:170px;background:var(--paper);color:var(--ink);transform:translateZ(50px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.3rem;padding:.6rem;text-align:center}
+.box .front .shade{background:linear-gradient(100deg,rgba(255,255,255,.25),transparent 40%,rgba(0,0,0,.06))}
+.box .front p{font-size:.52rem;line-height:1.3;opacity:.8;margin:0}
+.box .front small{font-size:.42rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6}
+.box .front .sig-ed{font:700 .46rem var(--disp);letter-spacing:.18em;opacity:1;color:var(--ac)}
+.box .front .sig{width:66%;height:auto;color:var(--ink);opacity:.85}
+.box .side{width:100px;height:170px;left:25px;transform:rotateY(90deg) translateZ(75px);background-size:cover}
+.box .side .shade{background:linear-gradient(90deg,rgba(0,0,0,.22),rgba(0,0,0,.34))}
+.box .top{width:150px;height:100px;top:35px;transform:rotateX(90deg) translateZ(85px);background:var(--ink);display:flex;align-items:center;justify-content:center}
+.box .top .shade{background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,0))}
+.bottle{display:flex;flex-direction:column;align-items:center}
+.bottle .cap{width:46px;height:28px;border-radius:6px 6px 2px 2px;background:linear-gradient(90deg,#000 0%,var(--ink) 30%,#555 50%,var(--ink) 70%,#000 100%)}
+.bottle .neck{width:36px;height:14px;background:linear-gradient(90deg,rgba(0,0,0,.25),var(--soft) 40%,var(--soft) 60%,rgba(0,0,0,.25))}
+.bottle .body{width:112px;height:176px;border-radius:24px 24px 16px 16px;display:flex;align-items:center;padding:0 7px;position:relative;background:linear-gradient(90deg,rgba(0,0,0,.25),rgba(0,0,0,0) 22%,rgba(255,255,255,.35) 34%,rgba(0,0,0,0) 48%,rgba(0,0,0,.28)),var(--soft)}
+.bottle .label{width:100%;background:var(--paper);color:var(--ink);border-radius:4px;padding:.45rem .35rem;display:flex;flex-direction:column;align-items:center;gap:.28rem;font-size:.6rem;box-shadow:inset 8px 0 10px -8px rgba(0,0,0,.35),inset -8px 0 10px -8px rgba(0,0,0,.35)}
+.bottle .gloss,.pouch .gloss{position:absolute;top:8%;bottom:8%;left:26%;width:10%;border-radius:20px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);pointer-events:none}
+.bottle .band,.pouch .band{width:100%;height:30px;border-radius:3px;background-size:cover;background-position:center}
+.bottle small,.pouch small{font-size:.45rem;opacity:.75;text-align:center;line-height:1.3}
+.pouch{width:142px;position:relative}
+.pouch .seal{height:16px;border-radius:8px 8px 0 0;background:repeating-linear-gradient(90deg,var(--ink) 0 3px,#000 3px 4px)}
+.pouch .face{height:186px;background:linear-gradient(90deg,rgba(0,0,0,.14),transparent 18%,transparent 82%,rgba(0,0,0,.16)),var(--paper);color:var(--ink);border-radius:0 0 22px 22px;display:flex;flex-direction:column;align-items:center;gap:.45rem;padding:.65rem;font-size:.6rem;position:relative}
+.pouch .face::before{content:"";position:absolute;inset:0;background-image:var(--noise);opacity:.25;mix-blend-mode:multiply;border-radius:inherit}
+/* merch */
+.mk-tote,.mk-tee,.mk-mug,.mk-stick,.mk-card{grid-column:span 2}
+.tote{display:flex;flex-direction:column;align-items:center;width:150px}
+.tote .handles{width:150px;height:62px;margin-bottom:-4px}
+.tote .bag{width:150px;height:160px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6rem;color:var(--ink);border-radius:3px;box-shadow:inset 10px 0 18px -12px rgba(0,0,0,.35),inset -12px 0 18px -12px rgba(0,0,0,.35),inset 0 -10px 18px -14px rgba(0,0,0,.3)}
+.tote .bag::before{content:"";position:absolute;inset:0;background-image:var(--noise);opacity:.55;mix-blend-mode:multiply;border-radius:inherit}
+.tote .print{width:90px;height:90px;border-radius:50%;background-size:cover;background-position:center;mix-blend-mode:multiply;opacity:.92;position:relative}
+.tote .tlock{position:relative;font-size:.7rem;mix-blend-mode:multiply}
+.teewrap{position:relative;width:200px;height:200px}
+.tee{width:200px;height:200px;filter:drop-shadow(0 10px 12px rgba(0,0,0,.18))}
+.teewrap::before{content:"";position:absolute;inset:8% 4% 6%;background-image:var(--noise);opacity:.25;mix-blend-mode:multiply;clip-path:polygon(35% 9%,19% 15%,4% 33%,17% 45%,24% 38%,24% 94%,76% 94%,76% 38%,83% 45%,96% 33%,81% 15%,65% 9%,50% 20%);z-index:1}
+.chest{position:absolute;top:34%;left:50%;transform:translateX(-50%);mix-blend-mode:multiply;opacity:.95;z-index:2}
+.mug{position:relative;width:170px;height:130px}
+.mug>svg{position:absolute;inset:0;width:100%;height:100%}
+.mug .decal{position:absolute;left:24.7%;width:32.4%;top:33%;height:44%;border-radius:4px;background-size:220%;background-position:center;display:flex;align-items:center;justify-content:center}
+.mug .mmark{background:var(--paper);border-radius:50%;padding:5px;display:flex}
+.sheet{width:178px;height:178px;background:#fff;border-radius:6px;position:relative;box-shadow:0 18px 30px -18px rgba(0,0,0,.45),0 0 0 1px rgba(0,0,0,.05);transform:rotate(-3deg)}
+.sheet::after{content:"";position:absolute;right:0;bottom:0;width:34px;height:34px;background:linear-gradient(135deg,#fff 48%,#e8e5df 52%);border-top-left-radius:6px;box-shadow:-2px -2px 4px rgba(0,0,0,.1)}
+.sheet span{position:absolute;display:flex;align-items:center;justify-content:center;border-radius:50%;box-shadow:0 0 0 4px #fff,0 0 0 5px rgba(0,0,0,.08),0 3px 6px rgba(0,0,0,.18)}
+.sheet .s1{left:12px;top:12px;width:78px;height:78px;background:var(--paper)}
+.sheet .s2{right:16px;top:24px;width:58px;height:58px;background-size:cover}
+.sheet .s3{left:18px;bottom:22px;padding:.3rem .7rem;border-radius:999px;background:var(--ac);color:var(--paper);font:700 .8rem var(--disp)}
+.sheet .s4{right:14px;top:92px;width:48px;height:48px;background:var(--ink)}
+.mk-card .stage{position:relative;perspective:700px}
+.bcard{position:absolute;left:50%;top:50%;margin:-50px 0 0 -84px;width:168px;height:100px;border-radius:5px;box-shadow:0 14px 22px -12px rgba(0,0,0,.45),0 1px 2px rgba(0,0,0,.2)}
+.bcard::before{content:"";position:absolute;inset:0;background-image:var(--noise);opacity:.3;mix-blend-mode:multiply;border-radius:inherit}
+.bcard.back{transform:rotateX(18deg) rotate(-9deg) translate(-26px,-22px);background-size:cover;background-position:center}
+.bcard.front{transform:rotateX(18deg) rotate(4deg) translate(18px,14px);background:var(--paper);color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;padding:.7rem;font-size:.58rem}
+.bcard p{margin:0;display:flex;flex-direction:column;gap:.1rem;position:relative}.bcard p b{font-family:var(--disp);font-size:.76rem}.bcard p span{opacity:.68}
+@media(max-width:960px){.mocks{grid-template-columns:repeat(2,minmax(0,1fr))}.mk-web{grid-column:1/-1}.mk-phone,.mk-ig,.mk-story,.mk-li,.mk-box,.mk-bottle,.mk-pouch,.mk-tote,.mk-tee,.mk-mug,.mk-stick,.mk-card{grid-column:span 1}}
+@media(max-width:560px){.mocks{grid-template-columns:1fr}.site .hero{grid-template-columns:1fr}.site nav>span:not(.lock){display:none}}
+.mk-mug .stage.floor::after{display:none}
+.mk.real .photo{border-radius:12px;overflow:hidden;background:#e9e7e2;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.mk.real .photo svg{display:block;width:100%;height:auto}
+.mk.real .ink{mix-blend-mode:multiply}
+
+.ident{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:2rem;align-items:start;margin-bottom:1.6rem}
+.ident .field{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:#345b47;font-weight:650;margin-bottom:.4rem}
+.ident .thesis{font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.15;letter-spacing:-.02em;max-width:24ch}
+.ident-what{margin-top:.8rem;max-width:62ch;color:#3a4640}
+.ident-root{margin-top:.9rem;padding:.8rem 1rem;background:#fff;border-left:3px solid #345b47;max-width:62ch;font-size:.95rem;line-height:1.5}
+.ident-root .src{font-size:.85rem;font-weight:600;color:#345b47;white-space:nowrap}
+.ident .whyline{margin-top:.8rem;font-size:.92rem;line-height:1.5;color:#3a4640;max-width:70ch}
+.ident-sheet{background:var(--paper);border:1px solid rgba(0,0,0,.08);border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.is-lock{display:flex;align-items:center;gap:.8rem;padding:1.2rem}
+.is-lock b{font-size:1.6rem;color:var(--ink);font-weight:700;letter-spacing:-.01em}
+.is-pat{height:110px;background-size:cover;background-position:center}
+.is-pal{display:flex;height:26px}.is-pal i{flex:1}
+.is-type{margin:0;padding:.6rem 1.2rem;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);opacity:.75}
+@media(max-width:860px){.ident{grid-template-columns:1fr}.ident-sheet{max-width:360px}}
+
+.case{margin:1.1rem 0 0;padding:1rem 1.1rem;border:1px solid var(--line,#e4e1d8);border-radius:12px;background:#fff}
+.case-h{margin:0 0 .6rem;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--accent,#345b47)}
+.case ol{margin:0;padding-left:1.2rem;display:grid;gap:.55rem}
+.case li{font-size:.95rem;line-height:1.55;color:var(--ink-soft,#3d3d3a)}
+.case li::marker{font-weight:700;color:var(--accent,#345b47)}
+.case li b{color:var(--ink,#1a1a18)}
+.case .src{font-size:.85rem;font-weight:600;color:#345b47;white-space:nowrap}
+header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a:hover{color:#232c28;text-decoration:underline}footer{font-size:inherit;color:inherit;margin-top:4rem}footer a{color:inherit}</style>
+<style id="hygiene">a{text-decoration-thickness:1px!important;text-underline-offset:.22em!important}a:hover{text-decoration-thickness:2px!important}:focus-visible{outline:2px solid #345b47;outline-offset:3px;border-radius:4px}img,svg,video{max-width:100%}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}</style></head>
+<body>
+<header id="top"><a href="./" aria-label="Sonam Bala home">Sonam Bala</a><nav aria-label="Main"><a href="./">Work</a><a href="about.html">About</a><a href="bookstack.html">Bookstack</a><a href="travelogues.html">Travelogues</a><a href="stumble.html">Stumble</a><a href="./#tools" aria-current="page">Tools</a><a href="contact.html">Contact</a></nav></header>
+<main id="main">
+  <section class="intro">
+    <h1>Find the identity your product already has.</h1>
+    <p>Identities that last grow out of what the product does. Describe yours. Get three identities rooted in it, with the reasoning, a moodboard and mockups.</p>
+  </section>
+
+  <form class="check" id="brief" novalidate>
+    <div class="field">
+      <label for="n">Brand name</label>
+      <input id="n" name="n" maxlength="40" placeholder="For example: Tidepool" required>
+    </div>
+    <div class="field">
+      <label for="c">What kind of brand</label>
+      <select id="c" name="c">
+        <option value="ai">AI or developer tool</option>
+        <option value="b2b">B2B or SaaS</option>
+        <option value="fin">Fintech or money</option>
+        <option value="d2c">D2C or consumer product</option>
+        <option value="food">Food and drink</option>
+        <option value="beauty">Beauty, fashion or personal care</option>
+        <option value="health">Health and wellness</option>
+        <option value="edu">Learning, kids or games</option>
+        <option value="mobility">Travel, mobility or logistics</option>
+        <option value="community">Community, creator or social</option>
+        <option value="media">Music, media or audio</option>
+        <option value="hardware">Hardware or devices</option>
+      </select>
+    </div>
+    <div class="field full">
+      <label for="w">What does it do, in a line?</label>
+      <input id="w" name="w" maxlength="140" placeholder="For example: helps small teams plan meals that grow with the season" required>
+    </div>
+    <div class="field full">
+      <label for="g">Your promise, in customer words <small>Optional</small></label>
+      <input id="g" name="g" maxlength="70" placeholder="For example: Seasonal dinners, planned in minutes">
+    </div>
+    <div class="field full">
+      <label for="o">Anything to keep in mind? <small>Optional</small></label>
+      <input id="o" name="o" maxlength="140" placeholder="For example: made in Kerala, nothing that looks corporate, our users are over 50">
+    </div>
+    <fieldset class="feel full">
+      <legend>How should it feel?</legend>
+      <div class="sliders">
+        <label><span>Calm</span><input type="range" id="e" min="0" max="100" value="50" aria-label="Calm to energetic"><span>Energetic</span></label>
+        <label><span>Cool</span><input type="range" id="t" min="0" max="100" value="50" aria-label="Cool to warm"><span>Warm</span></label>
+        <label><span>Organic</span><input type="range" id="f" min="0" max="100" value="50" aria-label="Organic to precise"><span>Precise</span></label>
+        <label><span>Playful</span><input type="range" id="r" min="0" max="100" value="50" aria-label="Playful to serious"><span>Serious</span></label>
+      </div>
+    </fieldset>
+    <div class="field">
+      <label for="s">Default surface</label>
+      <select id="s" name="s">
+        <option value="light">Light: ink on paper</option>
+        <option value="dark">Dark: paper on ink</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="p">Physical product</label>
+      <select id="p" name="p">
+        <option value="none">None, it’s digital</option>
+        <option value="box">Something in a box</option>
+        <option value="bottle">A bottle or jar</option>
+        <option value="pouch">A pouch or bag</option>
+      </select>
+    </div>
+    <div class="actions">
+      <button class="go" type="submit">Show me identities</button>
+      <button class="ghost" type="button" id="example">Try a made-up brand</button>
+      <span class="hint">Runs in your browser. Nothing is stored.</span>
+    </div>
+  </form>
+
+  <section class="report" id="report" aria-live="polite" tabindex="-1">
+    <p class="mode-tag dirs-tag">Three identities for <b id="bn"></b></p>
+    <div class="dirs" id="dirs" role="tablist" aria-label="Identities"></div>
+    <div class="browse"><span id="browse"></span><button class="ghost" type="button" id="more">Show three more</button><button class="ghost" type="button" id="surprise">New pairings</button></div>
+    <div id="out"></div>
+    <div class="talk"><p>Want a designer’s eye on it?</p><div class="talk-actions"><button class="ghost" type="button" id="copy">Copy a link to this</button><a class="go" id="mail" href="#">Email me about it</a></div></div>
+    <p class="method">How it works: your words, category and sliders match it to the idea it already works like, from more than 150 sourced ones: scientific principles, natural phenomena, artists, great works and stories. Each one is paired with a second source from a different world, and every run draws new pairings, so no two brands get the same identity. Patterns draw live. It’s a starting point to argue with, not a finished identity, so show a designer before you print anything. Or sign your name across a box. Product photos from Unsplash.</p>
+  </section>
+  <section class="also"><p>Need the plan next? <a href="on-call.html">Put me on your brand</a>.</p></section>
+</main>
+<footer><a href="mailto:mailsonamb@gmail.com">Get in touch</a><a href="mailto:mailsonamb@gmail.com?subject=Bug%20report%3A%20Identity%20soundboard&amp;body=Page%3A%20https%3A//sonambala.com/identity.html%0A%0AWhat%20happened%3A%0A%0AWhat%20you%20expected%3A%0A%0ASteps%20to%20repeat%20it%3A%0A%0ABrowser%20and%20device%3A%0A" class="bug" data-bug>Report a bug</a><a href="#top">Back to top</a></footer>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+  // ---------- colour helpers ----------
+  const hex2hsl = h => { let r = parseInt(h.slice(1, 3), 16) / 255, g = parseInt(h.slice(3, 5), 16) / 255, b = parseInt(h.slice(5, 7), 16) / 255;
+    const mx = Math.max(r, g, b), mn = Math.min(r, g, b); let H = 0, S = 0; const L = (mx + mn) / 2;
+    if (mx !== mn) { const d = mx - mn; S = L > .5 ? d / (2 - mx - mn) : d / (mx + mn);
+      H = mx === r ? (g - b) / d + (g < b ? 6 : 0) : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; H *= 60; }
+    return [H, S, L]; };
+  const hsl2hex = (H, S, L) => { H = ((H % 360) + 360) % 360; S = clamp(S, 0, 1); L = clamp(L, 0, 1);
+    const k = n => (n + H / 30) % 12, a = S * Math.min(L, 1 - L), f = n => L - a * Math.max(-1, Math.min(k(n) - 3, Math.min(9 - k(n), 1)));
+    return '#' + [f(0), f(8), f(4)].map(x => Math.round(x * 255).toString(16).padStart(2, '0')).join(''); };
+  const tune = (hex, dh, ds) => { const [h, s, l] = hex2hsl(hex); return hsl2hex(h + dh, s * ds, l); };
+
+  // seeded random, so a brand always gets the same pattern
+  const seeded = str => { let h = 1779033703 ^ str.length; for (let i = 0; i < str.length; i++) { h = Math.imul(h ^ str.charCodeAt(i), 3432918353); h = h << 13 | h >>> 19; }
+    return () => { h = Math.imul(h ^ h >>> 16, 2246822507); h = Math.imul(h ^ h >>> 13, 3266489909); return ((h ^= h >>> 16) >>> 0) / 4294967296; }; };
+
+  // ---------- the ten principles ----------
+  // vec: [energy 0 calm..1 energetic, warmth 0 cool..1 warm, form 0 organic..1 precise, tone 0 playful..1 serious]
+  const P = {
+    fourier: { name: 'The Fourier principle', field: 'Mathematics · signals',
+      law: 'Any complex signal, a voice included, is a few simple waves added together.',
+      rule: 'Everything is built from a few simple waves, layered.',
+      cats: ['ai', 'media', 'b2b', 'fin'], kw: ['voice', 'audio', 'sound', 'speech', 'call', 'signal', 'data', 'music', 'ai', 'agent', 'analytics', 'listen', 'talk', 'language'],
+      vec: [.5, .35, .8, .6], pal: ['#0E1116', '#F7F6F2', '#3B6CF6', '#FF8A3D', '#E6ECFF'], type: ['Space Grotesk', 'DM Sans'],
+      shape: 'Long, continuous strokes with round ends. No sharp corners on anything that moves.', motion: 'Things arrive as waves: staggered, eased, never a hard cut.',
+      photo: 'People mid-sentence, hands moving, shot with soft light and a shallow focus. Sound made visible.',
+      mark: 'wave', never: 'A literal audio waveform. Everyone in audio has used it; layer waves into something only you would draw.',
+      pins: ['sine wave graphic identity', 'layered line pattern branding', 'sound wave poster design swiss', 'gradient line art brand identity'] },
+    golden: { name: 'The golden angle', field: 'Biology · phyllotaxis',
+      law: 'Sunflowers place each new seed 137.5° from the last, so nothing shades anything else and the head can keep growing.',
+      rule: 'Every element turns a little from the last, so the whole keeps growing without crowding.',
+      cats: ['food', 'health', 'fin', 'd2c', 'edu'], kw: ['grow', 'growth', 'garden', 'plant', 'seed', 'wellness', 'invest', 'save', 'nutrition', 'kids', 'season', 'farm', 'organic', 'compound'],
+      vec: [.35, .8, .35, .45], pal: ['#1F2A1E', '#FBF7EE', '#E0A21B', '#5E8C3A', '#F3E7C6'], type: ['Fraunces', 'DM Sans'],
+      shape: 'Circles and seeds, arranged in spirals. Generous space around every group.', motion: 'Elements bloom outward from a centre, one after another.',
+      photo: 'Top-down, natural light, real textures: soil, grain, linen. Food and hands, never stock smiles.',
+      mark: 'seed', never: 'A generic leaf. If the mark could sit on any organic shampoo, it isn’t yours.',
+      pins: ['phyllotaxis pattern design', 'sunflower spiral graphic', 'golden ratio brand identity', 'organic dot pattern packaging'] },
+    fractal: { name: 'Self-similarity', field: 'Mathematics · fractals',
+      law: 'A fractal looks the same at every scale: the coastline, the fern, the branch and the twig share one shape.',
+      rule: 'The same shape works at every size, from favicon to billboard.',
+      cats: ['b2b', 'ai', 'hardware', 'fin'], kw: ['infra', 'infrastructure', 'cloud', 'platform', 'scale', 'api', 'build', 'architecture', 'developer', 'enterprise', 'system', 'stack', 'modular'],
+      vec: [.5, .4, .9, .7], pal: ['#111111', '#F2F0EB', '#E4572E', '#2E86AB', '#F4D35E'], type: ['Syne', 'Manrope'],
+      shape: 'A grid that subdivides. Rectangles inside rectangles, one rule for every split.', motion: 'Zoom: things open into smaller versions of themselves.',
+      photo: 'Architecture, aerial cities, macro textures. Repetition you notice only on the second look.',
+      mark: 'grid', never: 'A busy fractal for its own sake. Show the rule once, clearly, and let it repeat quietly.',
+      pins: ['modular grid brand identity', 'mondrian inspired graphic design', 'subdivided rectangle pattern', 'swiss grid poster bold color'] },
+    voronoi: { name: 'Voronoi cells', field: 'Geometry · networks',
+      law: 'Split a space so every point belongs to its nearest centre, and you get the cells of a giraffe’s coat, a dragonfly’s wing and a city’s delivery zones.',
+      rule: 'Every part belongs to the nearest centre. Local, connected, fair.',
+      cats: ['mobility', 'community', 'b2b', 'food'], kw: ['map', 'local', 'delivery', 'logistics', 'city', 'marketplace', 'network', 'neighbour', 'neighborhood', 'nearby', 'store', 'hyperlocal', 'route', 'zone'],
+      vec: [.5, .5, .6, .5], pal: ['#13202B', '#F5F7F4', '#1FA67A', '#F2C14E', '#DDEFE7'], type: ['Manrope', 'IBM Plex Mono'],
+      shape: 'Irregular polygons that tile perfectly. Thin borders, solid fills.', motion: 'Cells light up from a point outward, like a map filling in.',
+      photo: 'Streets from above, shopfronts, real neighbourhoods at golden hour.',
+      mark: 'cell', never: 'A map pin. It says location, not belonging.',
+      pins: ['voronoi pattern graphic design', 'cell pattern brand identity', 'map inspired branding', 'organic polygon pattern'] },
+    turing: { name: 'Turing patterns', field: 'Biology · morphogenesis',
+      law: 'Alan Turing showed that two chemicals spreading at different speeds draw the leopard’s spots and the zebrafish’s stripes on their own.',
+      rule: 'Two simple forces meet and draw a pattern nobody designed.',
+      cats: ['beauty', 'health', 'food', 'd2c'], kw: ['skin', 'bio', 'natural', 'fashion', 'textile', 'organic', 'gut', 'care', 'body', 'ferment', 'science', 'lab', 'formula', 'wear'],
+      vec: [.4, .7, .1, .4], pal: ['#2B1B17', '#F8F1EA', '#C8553D', '#588B8B', '#F2D7C9'], type: ['Instrument Serif', 'DM Sans'],
+      shape: 'Labyrinths and soft blobs. Edges that look grown, not drawn.', motion: 'Patterns spread slowly across a surface, like ink in water.',
+      photo: 'Macro skin, fabric and petals. Warm, close, tactile.',
+      mark: 'blob', never: 'Animal print. Use the maths, not the leopard.',
+      pins: ['reaction diffusion pattern', 'turing pattern design', 'organic labyrinth pattern packaging', 'biomorphic branding'] },
+    moire: { name: 'Interference', field: 'Physics · waves',
+      law: 'When two waves meet they add up or cancel out. Drop two stones in a pond and the ripples draw a third pattern neither made alone.',
+      rule: 'Two sides meet and make something new. The overlap is the brand.',
+      cats: ['fin', 'b2b', 'community', 'ai'], kw: ['payment', 'pay', 'match', 'connect', 'two', 'sync', 'collaborate', 'team', 'partner', 'exchange', 'bridge', 'transfer', 'meet', 'hire'],
+      vec: [.6, .3, .8, .6], pal: ['#0B132B', '#F4F6FB', '#5BC0BE', '#FF5A5F', '#DCE6F5'], type: ['Space Grotesk', 'IBM Plex Mono'],
+      shape: 'Concentric rings from two centres. Overlaps get the accent colour.', motion: 'Two shapes slide together and the overlap glows.',
+      photo: 'Two people, two hands, two screens. Always the moment they meet.',
+      mark: 'rings', never: 'Two interlocking circles. It is the oldest partnership logo there is.',
+      pins: ['interference pattern graphic', 'moire pattern branding', 'concentric circles brand identity', 'overlapping rings poster'] },
+    chladni: { name: 'Chladni figures', field: 'Physics · cymatics',
+      law: 'Scatter sand on a metal plate and play a note. The sand gathers where the plate stays still, and every note draws its own figure.',
+      rule: 'Sound becomes shape. Each tone draws its own figure.',
+      cats: ['media', 'health', 'beauty', 'd2c'], kw: ['music', 'sound', 'meditation', 'sleep', 'calm', 'craft', 'instrument', 'yoga', 'breath', 'mind', 'audio', 'podcast', 'studio', 'rhythm'],
+      vec: [.2, .6, .4, .5], pal: ['#1C1A17', '#EFEBE3', '#8C6A4F', '#2F4858', '#E2D9C9'], type: ['Instrument Serif', 'Manrope'],
+      shape: 'Symmetric figures made of fine grain. Quiet, centred, mirrored.', motion: 'Grain settles into shape, slowly, like sand finding the still lines.',
+      photo: 'Still lifes with grain and shadow. Stone, sand, ceramics, one object per frame.',
+      mark: 'figure', never: 'Mandalas. Keep the physics honest and the figure simple.',
+      pins: ['chladni pattern design', 'cymatics art poster', 'sand texture minimal branding', 'symmetric figure graphic design'] },
+    truchet: { name: 'Truchet tiles', field: 'Mathematics · tiling',
+      law: 'One square tile with two quarter-circles, turned at random, joins into endless paths that never break.',
+      rule: 'One simple piece, turned and repeated, makes endless paths.',
+      cats: ['edu', 'd2c', 'community', 'hardware'], kw: ['game', 'kids', 'learn', 'play', 'puzzle', 'craft', 'toy', 'school', 'build', 'maze', 'path', 'course', 'quiz', 'fun'],
+      vec: [.7, .6, .6, .2], pal: ['#1B1B3A', '#FFF8F0', '#FF6B35', '#2EC4B6', '#FFE8D6'], type: ['Syne', 'DM Sans'],
+      shape: 'Quarter circles on a square grid. Thick, friendly strokes.', motion: 'Tiles flip and the path redraws itself.',
+      photo: 'Hands building things, bright flat colour backdrops, playful props.',
+      mark: 'tile', never: 'Rainbow everything. Two colours on the tile make it feel designed, five make it a toy shop.',
+      pins: ['truchet tiles pattern', 'quarter circle pattern branding', 'geometric tile brand identity playful', 'bauhaus shapes branding'] },
+    orbital: { name: 'Orbital mechanics', field: 'Physics · gravity',
+      law: 'Kepler found that planets move in ellipses, sweeping equal areas in equal times. Gravity keeps everything in motion and in place.',
+      rule: 'Everything moves around a centre of gravity, on time.',
+      cats: ['mobility', 'community', 'fin', 'edu'], kw: ['travel', 'space', 'time', 'schedule', 'orbit', 'booking', 'flight', 'trip', 'commute', 'calendar', 'routine', 'planet', 'satellite', 'global'],
+      vec: [.4, .4, .7, .7], pal: ['#0A0F1F', '#F3F1EA', '#FFB000', '#6C63FF', '#E7E5F8'], type: ['Fraunces', 'Space Grotesk'],
+      shape: 'Ellipses and dots on paths. A strong centre, everything else in orbit.', motion: 'Slow, constant rotation. Nothing stops abruptly.',
+      photo: 'Wide horizons, night skies, long exposures, travellers in motion.',
+      mark: 'orbit', never: 'A rocket. It promises speed, not reliability.',
+      pins: ['orbit line graphic design', 'ellipse minimal branding', 'astronomy poster minimal', 'planetary system brand identity'] },
+    flow: { name: 'Flow fields', field: 'Physics · fluid dynamics',
+      law: 'Drop a thousand particles into a current and each follows a tiny local rule. Together they draw the shape of the water.',
+      rule: 'Many small movements, one current.',
+      cats: ['health', 'community', 'media', 'fin'], kw: ['flow', 'focus', 'money', 'water', 'energy', 'mindful', 'stream', 'wind', 'habit', 'routine', 'movement', 'creator', 'community', 'together'],
+      vec: [.3, .5, .3, .4], pal: ['#102A2C', '#F6F4EE', '#3D9970', '#E76F51', '#DCEBE4'], type: ['Fraunces', 'Manrope'],
+      shape: 'Fine parallel lines that bend together. Never a single hard edge.', motion: 'A constant drift, slow enough to calm and never loop visibly.',
+      photo: 'Water, wind in grass, crowds from above. Motion blur welcome.',
+      mark: 'stream', never: 'A literal water drop. Show the current, not the liquid.',
+      pins: ['flow field generative art', 'fluid line pattern branding', 'generative lines poster', 'wind lines graphic identity'] }
+  };
+  // ---------- pattern families: defaults every principle can borrow ----------
+  const FAM = {
+    fourier: { mark: 'wave', shape: 'Long, continuous strokes with round ends. No sharp corners on anything that moves.', motion: 'Things arrive as waves: staggered, eased, never a hard cut.', photo: 'People mid-sentence, hands moving, soft light, shallow focus.' },
+    golden: { mark: 'seed', shape: 'Circles and seeds, arranged in spirals. Generous space around every group.', motion: 'Elements bloom outward from a centre, one after another.', photo: 'Top-down, natural light, real textures: soil, grain, linen.' },
+    fractal: { mark: 'grid', shape: 'A grid that subdivides. Rectangles inside rectangles, one rule for every split.', motion: 'Zoom: things open into smaller versions of themselves.', photo: 'Architecture, aerial cities, macro textures. Repetition you notice on the second look.' },
+    voronoi: { mark: 'cell', shape: 'Irregular polygons that tile perfectly. Thin borders, solid fills.', motion: 'Cells light up from a point outward, like a map filling in.', photo: 'Streets from above, shopfronts, real places at golden hour.' },
+    turing: { mark: 'blob', shape: 'Labyrinths and soft blobs. Edges that look grown, not drawn.', motion: 'Patterns spread slowly across a surface, like ink in water.', photo: 'Macro skin, fabric and petals. Warm, close, tactile.' },
+    moire: { mark: 'rings', shape: 'Concentric rings from two centres. Overlaps get the accent colour.', motion: 'Two shapes slide together and the overlap glows.', photo: 'Two people, two hands, two screens. Always the moment they meet.' },
+    chladni: { mark: 'figure', shape: 'Symmetric figures made of fine grain. Quiet, centred, mirrored.', motion: 'Grain settles into shape, slowly.', photo: 'Still lifes with grain and shadow. One object per frame.' },
+    truchet: { mark: 'tile', shape: 'Quarter circles on a square grid. Thick, friendly strokes.', motion: 'Tiles flip and the path redraws itself.', photo: 'Hands making things against flat, bright backdrops.' },
+    orbital: { mark: 'orbit', shape: 'Ellipses and dots on paths. A strong centre, everything else in orbit.', motion: 'Slow, constant rotation. Nothing stops abruptly.', photo: 'Wide horizons, night skies, long exposures.' },
+    flow: { mark: 'stream', shape: 'Fine parallel lines that bend together. Never a single hard edge.', motion: 'A constant drift, slow enough to calm.', photo: 'Water, wind in grass, crowds from above. Motion blur welcome.' },
+    field: { mark: 'field', shape: 'Big soft-edged blocks of colour, stacked. Almost nothing else.', motion: 'Colours deepen slowly, like a room as your eyes adjust.', photo: 'Single objects in deep, even colour. Long shadows, lots of air.' },
+    stripes: { mark: 'stripes', shape: 'Parallel stripes that bend just enough to move the eye.', motion: 'Stripes ripple as you scroll, never faster than a breath.', photo: 'Graphic, high-contrast, shot straight on. Pattern in clothes and architecture.' },
+    kintsugi: { mark: 'crack', shape: 'Clean surfaces with one deliberate golden seam.', motion: 'A line traces itself across the surface, like a repair being made.', photo: 'Hands, worn tools, mended things. Texture over polish.' },
+    enso: { mark: 'enso', shape: 'One open circle, drawn in a single gesture. Space does the rest.', motion: 'One stroke, drawn once, then stillness.', photo: 'Minimal still lifes, paper, ink, morning light.' },
+    dots: { mark: 'dots', shape: 'Dots in rhythm: one size per row, or one accent dot in a field of many.', motion: 'Dots pop in on a beat, left to right.', photo: 'Bold colour, repetition, people inside patterns.' }
+  };
+  const GROUP = { s: 'Science', p: 'Natural phenomena', a: 'Artists and design', w: 'Great works', l: 'Stories and lore' };
+  // [key, group, field, name, law, rule, cats, keywords, vec, palette, [display, text], family, never, wikipedia]
+  const MORE = [
+    ['doppler', 's', 'Physics · sound', 'The Doppler effect', 'A siren sounds higher as it races towards you and lower as it leaves. The waves bunch up ahead of anything moving fast.', 'The closer you get, the more energy you feel.', ['mobility', 'media', 'food'], ['speed', 'fast', 'arrive', 'delivery', 'instant', 'quick', 'approach', 'minutes'], [.8, .5, .7, .4], ['#101418', '#F6F4EF', '#FF4D2E', '#2B59C3', '#FFE3DA'], ['Space Grotesk', 'DM Sans'], 'moire', 'Speed lines. Show the bunching of energy, not a cartoon whoosh.', 'Doppler_effect'],
+    ['prism', 's', 'Physics · light', 'Newton’s prism', 'White light only looks simple. Pass it through a prism and every colour it was hiding spreads out in order.', 'One clear source, split into every colour of what you do.', ['ai', 'community', 'media', 'beauty'], ['every', 'all', 'range', 'diverse', 'spectrum', 'many', 'inclusive', 'colour', 'color', 'creative'], [.6, .5, .8, .5], ['#121212', '#FAFAF7', '#7B61FF', '#FF9F1C', '#EEE9FF'], ['Syne', 'Manrope'], 'stripes', 'A rainbow gradient on everything. Split the light once, on purpose.', 'Prism_(optics)'],
+    ['lissajous', 's', 'Mathematics · harmonics', 'Lissajous figures', 'Make two simple vibrations at right angles and they draw a figure set only by the ratio between them. Old oscilloscopes made music visible this way.', 'Two rhythms, one signature.', ['media', 'ai', 'hardware'], ['rhythm', 'harmony', 'two', 'sync', 'audio', 'signal', 'device', 'beat'], [.5, .3, .9, .6], ['#0D1B1E', '#F2F5F3', '#00B48A', '#F25F5C', '#D8F2EA'], ['Space Grotesk', 'IBM Plex Mono'], 'fourier', 'A sine wave clip-art. Let the ratio be yours: pick it from something true about the brand.', 'Lissajous_curve'],
+    ['brownian', 's', 'Physics · statistics', 'Brownian motion', 'Pollen jitters in water because invisible molecules keep bumping it. Einstein used the jitter to prove atoms exist.', 'Small invisible forces, made visible.', ['fin', 'ai', 'health'], ['invisible', 'background', 'automatic', 'small', 'micro', 'tiny', 'daily', 'everyday'], [.4, .4, .5, .6], ['#16161D', '#F5F3EE', '#2F80ED', '#F2994A', '#E3ECFA'], ['Manrope', 'IBM Plex Mono'], 'flow', 'Chaos for its own sake. The point is the hidden order behind the jitter.', 'Brownian_motion'],
+    ['helix', 's', 'Biology · genetics', 'The double helix', 'Two strands twist around each other. Each is the exact key to the other, and together they carry the whole recipe.', 'Two strands that complete each other.', ['health', 'beauty', 'b2b', 'food'], ['personal', 'personalised', 'personalized', 'dna', 'gene', 'match', 'unique', 'custom', 'biology', 'science'], [.4, .5, .7, .6], ['#13293D', '#F7F7F2', '#E94F37', '#3F88C5', '#FCE3DE'], ['Fraunces', 'DM Sans'], 'fourier', 'Ladder clip-art. Show the twist and the pairing, not a textbook diagram.', 'Nucleic_acid_double_helix'],
+    ['penrose', 's', 'Mathematics · tiling', 'Penrose tiling', 'Two shapes cover a floor forever without ever repeating. Order without monotony, proved in 1974.', 'Always ordered, never repeating.', ['ai', 'b2b', 'edu', 'hardware'], ['generate', 'generative', 'unique', 'infinite', 'custom', 'variety', 'never', 'design'], [.5, .4, .9, .6], ['#1D1A2F', '#F6F2EA', '#F4A259', '#5B8E7D', '#F9E3C9'], ['Syne', 'Manrope'], 'truchet', 'A random mosaic. The rule must be visible even when no two areas match.', 'Penrose_tiling'],
+    ['mobius', 's', 'Mathematics · topology', 'The Möbius strip', 'Give a strip of paper one twist and join the ends: it now has one side and one edge. An ant can walk the whole of it without crossing an edge.', 'No inside and outside. One continuous experience.', ['community', 'fin', 'b2b', 'd2c'], ['loop', 'seamless', 'continuous', 'circular', 'recycle', 'reuse', 'end', 'omnichannel', 'one'], [.4, .4, .7, .6], ['#111827', '#F5F5F0', '#10B981', '#6366F1', '#DCF5EA'], ['Space Grotesk', 'DM Sans'], 'enso', 'The recycling symbol. One twist is enough.', 'Möbius_strip'],
+    ['noether', 's', 'Physics · symmetry', 'Noether’s theorem', 'Emmy Noether proved that every symmetry in nature hides something that is conserved. Time symmetry gives you conservation of energy.', 'What stays the same is the promise.', ['fin', 'b2b', 'hardware', 'health'], ['trust', 'reliable', 'secure', 'safe', 'consistent', 'always', 'promise', 'insurance', 'bank'], [.2, .3, .9, .9], ['#0F172A', '#F8F7F3', '#B08D57', '#1E3A5F', '#EFE7DA'], ['Fraunces', 'Manrope'], 'chladni', 'Perfect symmetry everywhere. Keep one thing still so the rest can move.', 'Noether%27s_theorem'],
+    ['murmuration', 's', 'Biology · flocking', 'Murmuration', 'Each starling only watches its seven nearest neighbours. From those three small rules, a whole sky moves as one.', 'Small local rules, one shared movement.', ['community', 'media', 'mobility'], ['community', 'together', 'crowd', 'members', 'social', 'collective', 'movement', 'fans', 'creator'], [.6, .4, .3, .4], ['#1C2321', '#F4F1EA', '#5E6472', '#E07A5F', '#E8E3D8'], ['Fraunces', 'Manrope'], 'flow', 'A bird logo. The brand is the flock, not one bird.', 'Flocking'],
+    ['mycelium', 's', 'Biology · fungi', 'Mycelium networks', 'Under a forest, fungal threads connect the roots of trees and move water and sugar between them. Old trees feed young ones.', 'Quiet threads that feed everything above.', ['community', 'food', 'health', 'b2b'], ['network', 'infrastructure', 'support', 'sustainable', 'climate', 'nature', 'ecosystem', 'connect', 'roots'], [.3, .7, .2, .5], ['#2D2A26', '#F3EEE4', '#C9A227', '#6B8F71', '#E9E2CF'], ['Instrument Serif', 'DM Sans'], 'flow', 'Mushroom clip-art. Show the threads, not the fruit.', 'Mycorrhizal_network'],
+    ['snowflake', 's', 'Chemistry · crystals', 'Snowflakes', 'Every snowflake follows the same six-fold rule of ice, yet the path through the cloud makes each one different.', 'One structure, never twice the same.', ['beauty', 'd2c', 'hardware', 'ai'], ['personal', 'custom', 'unique', 'made', 'bespoke', 'precise', 'crystal', 'pure', 'cold'], [.3, .1, .8, .6], ['#0B2545', '#F4F8FB', '#5DA9E9', '#E4B363', '#DDEBF7'], ['Instrument Serif', 'Manrope'], 'chladni', 'Christmas. Use the six-fold rule, not the season.', 'Snowflake'],
+    ['biolum', 's', 'Biology · light', 'Bioluminescence', 'Deep in the ocean, where sunlight never reaches, animals make their own light to find each other.', 'Light that comes from within.', ['health', 'media', 'ai', 'community'], ['night', 'dark', 'glow', 'deep', 'ocean', 'sleep', 'calm', 'discover', 'find'], [.3, .2, .3, .5], ['#04151F', '#E8F1F2', '#3FE0C5', '#7D5BA6', '#0E2A38'], ['Syne', 'DM Sans'], 'dots', 'Neon on everything. One glow per surface, in the dark.', 'Bioluminescence'],
+    ['tides', 's', 'Astronomy · gravity', 'The tides', 'The moon, 384,000 kilometres away, lifts every ocean on Earth twice a day. Something far away keeps a steady rhythm here.', 'A quiet pull that keeps the rhythm.', ['mobility', 'health', 'fin', 'media'], ['rhythm', 'routine', 'daily', 'schedule', 'habit', 'cycle', 'calm', 'ocean', 'sea'], [.3, .3, .4, .5], ['#102542', '#F7F3E9', '#F87060', '#B3A394', '#E6EEF2'], ['Fraunces', 'DM Sans'], 'orbital', 'A wave emoji. Show the pull and the rhythm.', 'Tide'],
+    ['entropy', 's', 'Physics · thermodynamics', 'Entropy', 'Left alone, everything drifts towards disorder. Order only lasts where someone keeps spending energy on it, which is why tidy things feel cared for.', 'Order is how care shows.', ['b2b', 'fin', 'ai', 'hardware'], ['organise', 'organize', 'clean', 'tidy', 'manage', 'simplify', 'order', 'admin', 'ops', 'automate'], [.3, .4, .9, .7], ['#1A1A1A', '#F4F2ED', '#3D5AFE', '#FF7043', '#E4E8FB'], ['Manrope', 'IBM Plex Mono'], 'fractal', 'Mess as decoration. Show the order winning.', 'Entropy'],
+    ['resonance', 's', 'Physics · vibration', 'Resonance', 'Push a swing at just the right moment and small pushes build a huge arc. The right frequency matters more than force.', 'Small pushes, at the right moment, build big motion.', ['community', 'media', 'd2c', 'edu'], ['viral', 'word', 'referral', 'share', 'amplify', 'creator', 'influence', 'grow', 'spread'], [.7, .6, .6, .4], ['#1B1B1E', '#FAF6F0', '#F0544F', '#4C9F70', '#FCE1DF'], ['Space Grotesk', 'DM Sans'], 'moire', 'Loudness. Resonance is timing, not volume.', 'Resonance'],
+    ['mandelbrot', 's', 'Mathematics · chaos', 'The Mandelbrot set', 'A one-line equation, repeated, draws a shape with endless detail on its edge. The closer you look, the more there is.', 'Simple at a glance, endless up close.', ['ai', 'b2b', 'edu'], ['depth', 'deep', 'explore', 'research', 'data', 'detail', 'learn', 'infinite', 'model'], [.5, .4, .8, .6], ['#0E0F19', '#F3F1EC', '#FF6B6B', '#4D96FF', '#E9EEFF'], ['Syne', 'IBM Plex Mono'], 'fractal', 'Psychedelic fractal art. Keep the surface simple and reward the zoom.', 'Mandelbrot_set'],
+    ['duality', 's', 'Physics · quantum', 'Wave–particle duality', 'Light behaves like a wave when you watch it spread and like a particle when you count it. Both are true; it depends on the question.', 'Two natures, both true.', ['ai', 'hardware', 'fin'], ['both', 'hybrid', 'flexible', 'two', 'online', 'offline', 'human', 'machine', 'adaptive'], [.5, .3, .8, .6], ['#111111', '#F5F4F0', '#00A6FB', '#FF5D8F', '#E2F4FE'], ['Space Grotesk', 'DM Sans'], 'dots', 'Atom icons. Show the two states side by side.', 'Wave%E2%80%93particle_duality'],
+    ['photosynthesis', 's', 'Biology · energy', 'Photosynthesis', 'A leaf turns sunlight, water and air into food, quietly, all day. Almost every meal on Earth starts there.', 'Turn what’s freely around you into energy.', ['food', 'health', 'community', 'd2c'], ['energy', 'solar', 'climate', 'green', 'sun', 'plant', 'sustainable', 'natural', 'fresh'], [.5, .8, .3, .4], ['#1E2D24', '#FBF8EF', '#F2B705', '#2E7D32', '#EAF2DA'], ['Fraunces', 'DM Sans'], 'golden', 'Green-washing. A leaf is not a plan.', 'Photosynthesis'],
+    ['butterfly', 's', 'Mathematics · chaos', 'The butterfly effect', 'Edward Lorenz found that a rounding error in the third decimal sent his weather model somewhere completely different. Tiny causes, huge outcomes.', 'Small inputs, big outcomes.', ['fin', 'edu', 'health', 'ai'], ['impact', 'small', 'habit', 'invest', 'save', 'change', 'compound', 'nudge', 'tiny'], [.5, .5, .4, .5], ['#1F1A24', '#F7F3EE', '#E36414', '#0F4C5C', '#F8E1D0'], ['Instrument Serif', 'Manrope'], 'flow', 'A butterfly. Show the divergence, not the insect.', 'Butterfly_effect'],
+    ['albers', 'a', 'Art · Josef Albers', 'Interaction of colour', 'Albers spent decades painting squares inside squares to prove that a colour is never seen alone. Its neighbour changes it.', 'Nothing stands alone. Every colour is judged by its neighbour.', ['edu', 'b2b', 'beauty', 'd2c'], ['context', 'compare', 'together', 'combination', 'pair', 'colour', 'color', 'design', 'teach'], [.4, .6, .8, .5], ['#232020', '#F4EFE6', '#E8A33D', '#C1502E', '#F2DDB8'], ['Syne', 'DM Sans'], 'field', 'More colours. Albers used two or three and let them work.', 'Josef_Albers'],
+    ['rothko', 'a', 'Art · Mark Rothko', 'Colour fields', 'Rothko painted huge soft-edged rectangles and asked people to stand close. He wanted colour to be felt, not read.', 'Make people feel it before they read it.', ['health', 'media', 'beauty', 'd2c'], ['feel', 'emotion', 'calm', 'mood', 'space', 'meditation', 'luxury', 'art', 'quiet'], [.2, .7, .1, .6], ['#2A1A1F', '#F2EBE3', '#B23A48', '#F28F3B', '#E9D2C0'], ['Instrument Serif', 'Manrope'], 'field', 'Text on top of the colour. Give the field room to work.', 'Mark_Rothko'],
+    ['destijl', 'a', 'Art · De Stijl', 'De Stijl', 'Mondrian and his friends cut art down to straight lines, right angles and three primary colours, believing order could be beautiful.', 'Only what’s essential, placed with intent.', ['b2b', 'edu', 'hardware', 'ai'], ['simple', 'essential', 'modular', 'structure', 'blocks', 'build', 'clear', 'system'], [.5, .5, 1, .6], ['#111111', '#F6F4EF', '#D62828', '#1D4ED8', '#FACC15'], ['Syne', 'Manrope'], 'fractal', 'A Mondrian pastiche. Borrow the discipline, choose your own colours.', 'De_Stijl'],
+    ['kandinsky', 'a', 'Art · Wassily Kandinsky', 'Point and line to plane', 'Kandinsky wrote that a point is silence and a line is a point set in motion. He treated shapes like notes in music.', 'Start with a point. Every line is that point, moving.', ['media', 'edu', 'ai', 'community'], ['start', 'begin', 'first', 'music', 'move', 'journey', 'step', 'progress'], [.6, .6, .6, .4], ['#1A1A2E', '#F8F4EC', '#E94560', '#F2A900', '#E8E3F5'], ['Syne', 'DM Sans'], 'orbital', 'Abstract clutter. One point, one line, one plane.', 'Point_and_Line_to_Plane'],
+    ['riley', 'a', 'Art · Bridget Riley', 'Op art', 'Bridget Riley painted black and white stripes that make the eye feel motion where there is none. The work happens in the viewer.', 'Make the eye do the moving.', ['media', 'beauty', 'd2c', 'community'], ['attention', 'bold', 'fashion', 'music', 'energy', 'motion', 'visual', 'eye'], [.8, .4, .7, .4], ['#0B0B0B', '#F7F7F2', '#FF3E6C', '#2EC4B6', '#FFE1E8'], ['Syne', 'Space Grotesk'], 'stripes', 'Vibration everywhere. One op-art moment per surface or people get seasick.', 'Bridget_Riley'],
+    ['kusama', 'a', 'Art · Yayoi Kusama', 'Infinity dots', 'Kusama repeats dots across rooms, bodies and pumpkins until the boundary between self and world dissolves.', 'Repeat one simple mark until it becomes a world.', ['beauty', 'd2c', 'community', 'media'], ['fun', 'joy', 'bold', 'playful', 'repeat', 'collect', 'fans', 'art', 'pop'], [.8, .7, .3, .2], ['#1B1B1B', '#FFF8EE', '#E8112D', '#FFD23F', '#FFE0E5'], ['Syne', 'DM Sans'], 'dots', 'Copying her dots on red. Find your own one mark to repeat.', 'Yayoi_Kusama'],
+    ['matisse', 'a', 'Art · Henri Matisse', 'The cut-outs', 'Too ill to stand at an easel, Matisse painted paper and cut shapes with scissors. He called it drawing straight into colour.', 'Cut straight into colour. Keep the hand visible.', ['beauty', 'food', 'd2c', 'edu'], ['handmade', 'craft', 'warm', 'joy', 'kids', 'simple', 'art', 'bright', 'fun'], [.6, .8, .1, .2], ['#1E2A3A', '#FBF5EA', '#F25C54', '#2A9D8F', '#FDE8D7'], ['Instrument Serif', 'DM Sans'], 'turing', 'Perfect vector curves. The charm is the scissor wobble.', 'Henri_Matisse'],
+    ['escher', 'a', 'Art · M. C. Escher', 'Tessellation', 'Escher drew birds that become fish that become birds, filling the plane with no gaps. Every shape defines its neighbour.', 'Every piece fits, nothing is wasted.', ['edu', 'b2b', 'fin', 'hardware'], ['fit', 'together', 'puzzle', 'efficient', 'match', 'integrate', 'combine', 'perfect'], [.5, .4, .8, .5], ['#14213D', '#F5F1E8', '#FCA311', '#2F6690', '#EADDC8'], ['Syne', 'DM Sans'], 'truchet', 'Optical-illusion stock art. Build the tile from your own symbol.', 'M._C._Escher'],
+    ['hokusai', 'a', 'Art · Hokusai', 'The Great Wave', 'In Hokusai’s print the wave towers over the boats and Mount Fuji sits tiny in the distance. Scale tells the story.', 'Use scale to tell the story: something huge, something human.', ['mobility', 'media', 'food', 'community'], ['big', 'scale', 'ocean', 'adventure', 'brave', 'travel', 'bold', 'wave'], [.7, .3, .4, .5], ['#14213D', '#F6EFE0', '#2A6F97', '#E76F51', '#DCE8F0'], ['Fraunces', 'Manrope'], 'flow', 'The wave itself. Everyone has used it; take the scale idea instead.', 'The_Great_Wave_off_Kanagawa'],
+    ['rams', 'a', 'Design · Dieter Rams', 'Less, but better', 'Rams wrote ten principles for good design at Braun. The last one sums them up: as little design as possible.', 'As little design as possible, and every bit of it earned.', ['hardware', 'b2b', 'ai', 'fin'], ['simple', 'minimal', 'device', 'tool', 'clean', 'useful', 'quality', 'honest', 'less'], [.2, .4, .9, .7], ['#1C1C1C', '#EEEDE9', '#F26A1B', '#6B7280', '#DADAD5'], ['Manrope', 'IBM Plex Mono'], 'field', 'Grey minimalism with no warmth. Rams always kept one orange switch.', 'Dieter_Rams'],
+    ['bauhaus', 'a', 'Design · Bauhaus', 'Form follows function', 'The Bauhaus taught that a chair, a lamp and a poster should be built from basic shapes and real use, then made for many.', 'Build from basic shapes, for real use, for everyone.', ['edu', 'd2c', 'hardware', 'b2b'], ['everyone', 'affordable', 'school', 'build', 'make', 'function', 'useful', 'simple', 'tools'], [.6, .6, .8, .4], ['#151515', '#F3EFE6', '#E63946', '#1D3557', '#F1C453'], ['Syne', 'DM Sans'], 'truchet', 'Retro Bauhaus posters. Use the method, not the 1920s look.', 'Bauhaus'],
+    ['swiss', 'a', 'Design · Swiss style', 'The grid', 'Josef Müller-Brockmann and the Swiss designers set everything on a strict grid with clean type, believing clarity was a public service.', 'Clarity is a service. Everything sits on the grid.', ['b2b', 'fin', 'ai', 'mobility'], ['clear', 'data', 'information', 'dashboard', 'transparent', 'report', 'travel', 'transit'], [.4, .3, 1, .8], ['#111111', '#F7F7F5', '#E30613', '#0A3D62', '#EDEDED'], ['Manrope', 'IBM Plex Mono'], 'fractal', 'Helvetica and red as a costume. The grid is the point.', 'International_Typographic_Style'],
+    ['gestalt', 'a', 'Psychology · perception', 'Gestalt closure', 'Show the mind three quarters of a circle and it sees a circle. People complete shapes, and they enjoy doing it.', 'Leave a gap. Let people complete it.', ['ai', 'edu', 'community', 'media'], ['imagine', 'create', 'complete', 'participate', 'user', 'build', 'yours', 'personal'], [.4, .5, .6, .5], ['#1E1E24', '#F6F3EE', '#FB5607', '#3A86FF', '#FFE5D4'], ['Space Grotesk', 'DM Sans'], 'enso', 'Too big a gap. It has to be easy to complete.', 'Gestalt_psychology'],
+    ['ma', 'a', 'Japanese aesthetics', 'Ma', 'Ma is the meaningful pause: the silence between notes, the space between pillars. In Japanese design the empty part is part of the work.', 'The space you leave is part of the design.', ['health', 'beauty', 'hardware', 'fin'], ['calm', 'space', 'pause', 'mindful', 'luxury', 'quiet', 'premium', 'rest', 'simple'], [.1, .5, .5, .7], ['#22201C', '#F3EFE7', '#A44A3F', '#5F6F52', '#E5DFD3'], ['Instrument Serif', 'Manrope'], 'field', 'Emptiness as laziness. Every gap must be chosen.', 'Ma_(negative_space)'],
+    ['wabisabi', 'a', 'Japanese aesthetics', 'Wabi-sabi', 'Wabi-sabi finds beauty in things that are imperfect, impermanent and incomplete: a cracked bowl, moss on stone, a frayed edge.', 'Honest, imperfect, alive.', ['food', 'beauty', 'health', 'd2c'], ['handmade', 'craft', 'natural', 'slow', 'artisan', 'real', 'honest', 'ceramic', 'organic'], [.2, .7, .1, .5], ['#2B2622', '#EFE9DF', '#9C6644', '#7F8B6E', '#E1D7C6'], ['Instrument Serif', 'DM Sans'], 'kintsugi', 'Distressed fonts. Imperfection must be real, not a filter.', 'Wabi-sabi'],
+    ['kintsugi', 'a', 'Japanese craft', 'Kintsugi', 'Broken pottery is mended with lacquer and gold, so the repair becomes the most beautiful part. The history is kept, not hidden.', 'The repair is the beauty.', ['beauty', 'd2c', 'health', 'community'], ['repair', 'second', 'refurbished', 'recover', 'care', 'resilience', 'heal', 'mend', 'restore'], [.3, .7, .3, .6], ['#1C1A1A', '#F2EEE8', '#C9A227', '#3B3B3B', '#E8E0D2'], ['Instrument Serif', 'Manrope'], 'kintsugi', 'Gold everywhere. One seam per surface.', 'Kintsugi'],
+    ['enso', 'a', 'Zen art', 'Ensō', 'Zen monks draw a circle in one breath with one brushstroke. Some leave it open: a sign that nothing is ever finished.', 'One gesture, done with intent, left open.', ['health', 'beauty', 'edu', 'ai'], ['focus', 'mindful', 'one', 'simple', 'meditation', 'calm', 'clarity', 'intent'], [.1, .5, .3, .7], ['#1A1A1A', '#F5F1EA', '#B22222', '#4A4A4A', '#E8E2D6'], ['Instrument Serif', 'Manrope'], 'enso', 'Brush effects on everything. One circle, once.', 'Ens%C5%8D'],
+    ['vermeer', 'a', 'Art · Johannes Vermeer', 'Window light', 'Vermeer painted the same room again and again, lit by one window on the left. Ordinary moments became luminous.', 'One light source, and ordinary moments glow.', ['food', 'beauty', 'd2c', 'community'], ['home', 'everyday', 'kitchen', 'family', 'daily', 'moment', 'ritual', 'warm', 'cosy', 'cozy'], [.2, .8, .4, .6], ['#2A2520', '#F6F0E4', '#2E5E8C', '#D9A441', '#EADFCB'], ['Fraunces', 'DM Sans'], 'field', 'Fake film grain. It’s about the direction of light.', 'Johannes_Vermeer'],
+    ['kolam', 'a', 'Indian folk art', 'Kolam', 'Every dawn across South India, kolams are drawn at the threshold in rice flour: a line loops around a grid of dots without ever breaking.', 'One unbroken line around a grid of dots.', ['food', 'd2c', 'community', 'edu'], ['india', 'indian', 'home', 'morning', 'daily', 'ritual', 'festive', 'welcome', 'tradition'], [.4, .8, .6, .4], ['#3A1F1D', '#FBF4E8', '#D1495B', '#00798C', '#F6E2C5'], ['Fraunces', 'DM Sans'], 'truchet', 'Festive clip-art. Keep the unbroken line and the dot grid honest.', 'Kolam'],
+    ['madhubani', 'a', 'Indian folk art', 'Madhubani', 'In Mithila, women painted walls and floors with double-line borders and every gap filled with pattern: fish, birds, suns, leaves.', 'Leave no space unloved.', ['food', 'beauty', 'd2c', 'community'], ['india', 'indian', 'craft', 'festive', 'story', 'heritage', 'rich', 'colourful', 'women'], [.6, .9, .3, .4], ['#2B1D14', '#FAF1E1', '#C0392B', '#1F6F8B', '#F5D7A1'], ['Fraunces', 'DM Sans'], 'dots', 'Borrowing motifs without credit. Work with Mithila artists if you go here.', 'Madhubani_art'],
+    ['modulor', 'a', 'Architecture · Le Corbusier', 'The Modulor', 'Le Corbusier built a scale of proportions from a human body with a raised arm, so buildings would fit the people in them.', 'Everything sized to a person.', ['hardware', 'mobility', 'b2b', 'health'], ['human', 'ergonomic', 'body', 'comfort', 'fit', 'space', 'home', 'design', 'build'], [.3, .5, .9, .6], ['#1F1F1F', '#F2EFE9', '#C8553D', '#28536B', '#E6DDD1'], ['Syne', 'Manrope'], 'fractal', 'Golden ratio for show. Scale to real people using it.', 'Modulor'],
+    ['powersoften', 'a', 'Film · Charles and Ray Eames', 'Powers of ten', 'The Eameses filmed a picnic, then zoomed out by ten every ten seconds to the edge of the universe, then into a single carbon atom.', 'Show the picnic and the universe in one move.', ['ai', 'edu', 'b2b', 'mobility'], ['zoom', 'scale', 'global', 'local', 'data', 'map', 'insight', 'overview', 'detail'], [.5, .5, .8, .6], ['#0E1116', '#F5F2EA', '#F28C28', '#2E86AB', '#E6EEF2'], ['Fraunces', 'Space Grotesk'], 'orbital', 'Space photos. The idea is the zoom, not the galaxy.', 'Powers_of_Ten_(film)'],
+    ['bass', 'a', 'Design · Saul Bass', 'One bold symbol', 'Saul Bass made film titles and logos where a single cut-paper shape told the whole story: an arm, a spiral, a broken body.', 'One bold symbol tells the whole story.', ['media', 'd2c', 'b2b', 'community'], ['story', 'bold', 'film', 'launch', 'iconic', 'memorable', 'simple', 'brand'], [.7, .6, .6, .5], ['#151515', '#F4ECDF', '#E4572E', '#29335C', '#F3D9C7'], ['Syne', 'DM Sans'], 'field', 'Many symbols. The discipline is choosing one.', 'Saul_Bass'],
+    ['fugue', 'a', 'Music · J. S. Bach', 'The fugue', 'In a Bach fugue one short theme enters in one voice, then another, then another, until it weaves with itself in counterpoint.', 'One theme, entering in many voices.', ['media', 'edu', 'b2b', 'community'], ['voice', 'voices', 'music', 'team', 'many', 'channels', 'harmony', 'language', 'multilingual'], [.5, .5, .8, .6], ['#1D1A16', '#F7F2E8', '#8E3B46', '#355070', '#EADDCF'], ['Instrument Serif', 'Manrope'], 'fourier', 'Musical notes. Show the theme repeating, not sheet music.', 'Fugue'],
+    ['girih', 'a', 'Islamic geometry', 'Girih', 'Craftsmen across the Islamic world built endless star patterns from five tile shapes, using only a compass and a straightedge.', 'Five simple pieces, an endless pattern.', ['fin', 'b2b', 'beauty', 'mobility'], ['craft', 'heritage', 'premium', 'precise', 'trust', 'pattern', 'finance', 'travel'], [.4, .5, .9, .7], ['#10243E', '#F6F1E7', '#C59B3A', '#1F7A8C', '#E8E0CF'], ['Fraunces', 'Manrope'], 'chladni', 'Borrowed sacred motifs as decoration. Learn the construction and make your own star.', 'Girih'],
+    ['ariadne', 'l', 'Lore · Greek myth', 'Ariadne’s thread', 'Ariadne gave Theseus a ball of thread so he could find his way out of the Minotaur’s labyrinth. One thread beat the whole maze.', 'One clear thread through the maze.', ['b2b', 'ai', 'fin', 'edu'], ['guide', 'navigate', 'simple', 'help', 'onboarding', 'compliance', 'complex', 'easy', 'find'], [.4, .5, .7, .6], ['#1A1F2B', '#F6F2EA', '#D7263D', '#1B998B', '#F3DCDC'], ['Fraunces', 'Manrope'], 'truchet', 'A literal labyrinth icon. The brand is the thread.', 'Ariadne'],
+    ['icarus', 'l', 'Lore · Greek myth', 'Icarus', 'Daedalus built wings and warned his son not to fly too high or too low. Icarus flew too close to the sun. Ambition needs a ceiling you respect.', 'Bold, with the limits stated plainly.', ['fin', 'mobility', 'health', 'ai'], ['risk', 'safe', 'limit', 'invest', 'ambition', 'fly', 'responsible', 'careful', 'high'], [.5, .7, .6, .7], ['#1B263B', '#F7F1E3', '#F4A261', '#415A77', '#FBE7CF'], ['Fraunces', 'DM Sans'], 'orbital', 'A falling man. Tell the warning, not the fall.', 'Icarus'],
+    ['prometheus', 'l', 'Lore · Greek myth', 'Prometheus', 'Prometheus stole fire from the gods and gave it to people. Tools once kept for the few became everyone’s.', 'Give everyone the fire.', ['ai', 'edu', 'b2b', 'fin'], ['everyone', 'democratise', 'democratize', 'access', 'open', 'free', 'affordable', 'tools', 'power'], [.7, .8, .6, .5], ['#1C1410', '#FBF3E6', '#FF6B1A', '#7A1E1E', '#FDE3CC'], ['Syne', 'DM Sans'], 'flow', 'Flames. Show the handing over, not the fire.', 'Prometheus'],
+    ['theseus', 'l', 'Lore · Greek philosophy', 'The ship of Theseus', 'Replace every plank of a ship, one by one. Is it still the same ship? Brands face the question every time they change.', 'Change every plank, keep the ship.', ['b2b', 'fin', 'd2c', 'community'], ['rebrand', 'evolve', 'legacy', 'heritage', 'change', 'new', 'old', 'refresh', 'renewed'], [.3, .5, .7, .7], ['#1E2A32', '#F4EFE6', '#C1666B', '#4F6D7A', '#E6DCCB'], ['Fraunces', 'Manrope'], 'fractal', 'Nostalgia. Keep the one thing people would miss, change the rest.', 'Ship_of_Theseus'],
+    ['ouroboros', 'l', 'Lore · ancient symbol', 'Ouroboros', 'The snake eating its own tail appears in Egypt, Greece and Norse myth: an end that feeds a beginning.', 'Every end feeds the next beginning.', ['d2c', 'fin', 'health', 'community'], ['cycle', 'subscription', 'recycle', 'renew', 'circular', 'repeat', 'refill', 'loop', 'reuse'], [.4, .6, .5, .6], ['#16221C', '#F3EFE3', '#B5893A', '#4E7D5B', '#E5E2CF'], ['Fraunces', 'DM Sans'], 'enso', 'A literal snake. Keep the loop.', 'Ouroboros'],
+    ['indra', 'l', 'Lore · Indian philosophy', 'Indra’s net', 'In Buddhist and Hindu thought, the god Indra’s net hangs a jewel at every knot. Each jewel reflects every other, without end.', 'Everyone reflects everyone.', ['community', 'ai', 'b2b', 'media'], ['network', 'connect', 'everyone', 'community', 'members', 'reviews', 'peers', 'social', 'together'], [.4, .5, .6, .5], ['#121826', '#F6F3EC', '#D4A017', '#3B6EA5', '#E8E3D3'], ['Fraunces', 'Manrope'], 'voronoi', 'A spiderweb. The jewels and their reflections are the idea.', 'Indra%27s_net'],
+    ['saraswati', 'l', 'Lore · Indian tradition', 'Saraswati’s veena', 'In Indian tradition Saraswati holds the veena and a book: speech, learning and music as one craft, practised daily.', 'Speech, learning and music as one craft.', ['edu', 'media', 'ai', 'community'], ['learn', 'voice', 'speech', 'knowledge', 'music', 'teach', 'language', 'school', 'study'], [.3, .7, .5, .6], ['#2B2118', '#FBF7EE', '#E0A100', '#4A7C59', '#F5EAD0'], ['Fraunces', 'DM Sans'], 'fourier', 'Religious imagery as decoration. Draw on the idea with respect, not the iconography.', 'Saraswati'],
+    ['hermes', 'l', 'Lore · Greek myth', 'Hermes', 'Hermes carried messages between gods and people, the fastest of them all, and guided travellers across every border.', 'The message gets there, whatever the border.', ['mobility', 'b2b', 'ai', 'fin'], ['message', 'deliver', 'fast', 'communicate', 'send', 'cross', 'border', 'translate', 'shipping'], [.7, .4, .7, .5], ['#13151A', '#F6F4EE', '#E85D04', '#3A506B', '#FCE5D2'], ['Space Grotesk', 'DM Sans'], 'flow', 'Winged shoes. Everyone in courier has used them.', 'Hermes'],
+    ['sisyphus', 'l', 'Lore · Camus', 'Happy Sisyphus', 'Sisyphus pushes his boulder uphill forever. Camus ended his essay saying we must imagine Sisyphus happy: meaning lives in the daily push.', 'Make the daily push feel good.', ['health', 'edu', 'b2b', 'fin'], ['habit', 'daily', 'routine', 'fitness', 'practice', 'streak', 'consistent', 'work', 'discipline'], [.5, .6, .5, .5], ['#1F1D1B', '#F6F1E9', '#E76F51', '#2A9D8F', '#F8DED5'], ['Syne', 'DM Sans'], 'orbital', 'Hustle culture. It’s about meaning, not grind.', 'The_Myth_of_Sisyphus'],
+    ['anansi', 'l', 'Lore · West African', 'Anansi', 'In Akan stories, Anansi the spider won every story in the world from the sky god and spread them everywhere. The storyteller who owns the stories.', 'Whoever tells the stories shapes the world.', ['media', 'community', 'edu', 'd2c'], ['story', 'stories', 'creator', 'content', 'podcast', 'publish', 'write', 'video', 'audience'], [.6, .7, .4, .4], ['#24160E', '#FAF1E4', '#E07A1F', '#3D6B4F', '#F6DEC4'], ['Fraunces', 'DM Sans'], 'voronoi', 'A spider. Tell the stories, skip the legs.', 'Anansi'],
+    ['redthread', 'l', 'Lore · East Asian', 'The red thread of fate', 'An invisible red thread ties together people who are meant to meet. It can stretch and tangle, but it never breaks.', 'An invisible thread to the people you’re meant to meet.', ['community', 'b2b', 'edu', 'mobility'], ['match', 'meet', 'dating', 'hire', 'hiring', 'connect', 'mentor', 'recruit', 'introductions'], [.4, .7, .4, .5], ['#1E1B1B', '#F7F2EC', '#C8102E', '#5C6B73', '#F3D9D9'], ['Instrument Serif', 'Manrope'], 'flow', 'Hearts. The thread is the idea.', 'Red_thread_of_fate'],
+    ['yggdrasil', 'l', 'Lore · Norse myth', 'Yggdrasil', 'In Norse myth a single ash tree holds the nine worlds in its branches and roots. Everything is connected through it.', 'One trunk that holds every world.', ['b2b', 'ai', 'community', 'fin'], ['platform', 'ecosystem', 'integrations', 'connect', 'hub', 'all', 'everything', 'apps', 'api'], [.4, .5, .6, .7], ['#18211D', '#F2EFE6', '#8FB339', '#4B3F72', '#E3E8D5'], ['Fraunces', 'Manrope'], 'fractal', 'A generic tree logo. Show the holding, the many worlds.', 'Yggdrasil'],
+    ['yinyang', 'l', 'Lore · Chinese philosophy', 'Yin and yang', 'Opposites that create each other: each half holds a seed of the other, and the balance keeps moving.', 'Opposites in balance, each holding a seed of the other.', ['health', 'fin', 'community', 'b2b'], ['balance', 'both', 'work', 'life', 'two', 'hybrid', 'complement', 'harmony'], [.3, .5, .5, .6], ['#121212', '#F4F1EA', '#C44536', '#197278', '#E6E1D6'], ['Instrument Serif', 'Manrope'], 'moire', 'The symbol itself. Use the seed-of-the-other idea.', 'Yin_and_yang'],
+    ['kalpavriksha', 'l', 'Lore · Indian myth', 'Kalpavriksha', 'In Indian myth the kalpavriksha is a wish-fulfilling tree that rose from the churning of the ocean. Whatever you need, it gives.', 'Whatever people need, it grows.', ['d2c', 'fin', 'food', 'community'], ['wish', 'everything', 'marketplace', 'abundance', 'need', 'grow', 'store', 'shop', 'gift'], [.5, .8, .3, .5], ['#20291F', '#FBF6EA', '#E8A317', '#3F7D20', '#F3E7C2'], ['Fraunces', 'DM Sans'], 'golden', 'Over-promising. A tree that gives everything has to actually deliver.', 'Kalpavriksha'],
+    ['phoenix', 'l', 'Lore · ancient myth', 'The phoenix', 'The phoenix burns and rises from its own ashes, renewed. In many cultures it means coming back stronger.', 'Come back stronger, from what you were.', ['fin', 'health', 'd2c', 'b2b'], ['comeback', 'relaunch', 'rebuild', 'recover', 'renew', 'second', 'again', 'rebrand', 'restart'], [.7, .9, .4, .5], ['#1F0F0A', '#FBF1E6', '#E4572E', '#F3A712', '#FCE2CE'], ['Syne', 'DM Sans'], 'flow', 'Fire and wings. Show the renewal.', 'Phoenix_(mythology)'],
+    ['babel', 'l', 'Lore · ancient myth', 'The tower of Babel', 'In the story, people building a tower to the sky were scattered into many languages and could no longer understand each other.', 'Undo Babel: let everyone be understood.', ['ai', 'edu', 'media', 'community'], ['language', 'languages', 'translate', 'multilingual', 'voice', 'understand', 'global', 'speech', 'local'], [.5, .5, .7, .5], ['#1A1D2E', '#F6F2EA', '#3587E8', '#FF8F36', '#E3ECFA'], ['Space Grotesk', 'DM Sans'], 'stripes', 'A tower. The idea is understanding, not architecture.', 'Tower_of_Babel']
+  ];
+  // ---------- the wider library: more science, natural phenomena, artists, great works and stories ----------
+  // [key, group, field, name, law, rule, cats, keywords, vec(energy, warmth, precision, seriousness), palette, [display, text], family, never, wikipedia]
+  const MORE2 = [
+    // science
+    ['pendulum', 's', 'Physics · motion', 'The pendulum', 'A pendulum’s swing takes almost the same time whether it travels far or near. Clocks kept time on that steadiness for three hundred years.', 'Steady rhythm, whatever the load.', ['fin', 'b2b', 'health'], ['steady', 'reliable', 'routine', 'habit', 'daily', 'rhythm', 'consistent', 'clock', 'time', 'schedule'], [.3, .4, .8, .7], ['#16181D', '#F5F3EE', '#2F5DA8', '#E0A12B', '#E4EAF5'], ['Fraunces', 'DM Sans'], 'orbital', 'A ticking clock icon. Show the swing, not the clock face.', 'Pendulum'],
+    ['catalysis', 's', 'Chemistry · reactions', 'The catalyst', 'A catalyst makes a reaction happen faster without being used up itself. It lowers the hill every molecule has to climb.', 'Make the hard part easy, and stay in the background.', ['b2b', 'ai', 'health', 'edu'], ['faster', 'enable', 'automate', 'workflow', 'speed', 'boost', 'accelerate', 'easier', 'tool', 'platform'], [.6, .5, .8, .6], ['#111417', '#F7F7F4', '#12A47A', '#FF6B3D', '#DDF3EA'], ['Space Grotesk', 'DM Sans'], 'moire', 'Bubbling beakers. The idea is the lowered hill, not the lab.', 'Catalysis'],
+    ['osmosis', 's', 'Biology · cells', 'Osmosis', 'Water moves quietly through a membrane towards where it is needed most, until both sides are in balance.', 'Flow towards need, quietly.', ['health', 'fin', 'community', 'food'], ['balance', 'need', 'flow', 'hydrate', 'distribute', 'share', 'access', 'fair', 'water'], [.3, .5, .5, .5], ['#10222A', '#F3F7F6', '#2AA7B8', '#F2B544', '#DAF1F3'], ['Fraunces', 'Manrope'], 'flow', 'Water droplets with faces. Show the membrane and the balance.', 'Osmosis'],
+    ['emergence', 's', 'Complex systems', 'Emergence', 'Simple parts following simple rules produce something none of them could alone: an ant colony, a city, a market.', 'Small rules, big behaviour.', ['community', 'ai', 'b2b', 'mobility'], ['network', 'community', 'together', 'collective', 'swarm', 'marketplace', 'crowd', 'scale', 'system', 'agents'], [.6, .5, .6, .5], ['#14161A', '#F6F5F0', '#FF7A1A', '#3A57E8', '#FFE6D4'], ['Syne', 'DM Sans'], 'voronoi', 'Network-of-dots stock art. Show one rule and what it grows into.', 'Emergence'],
+    ['symbiosis', 's', 'Biology · ecology', 'Symbiosis', 'Two species that live better together than apart: the clownfish and the anemone, the fig and its wasp.', 'Both sides better off, every time.', ['community', 'b2b', 'fin', 'd2c'], ['partner', 'together', 'both', 'mutual', 'marketplace', 'connect', 'match', 'collaborate', 'share', 'two'], [.5, .7, .4, .4], ['#18201B', '#F7F4EC', '#E2683C', '#2E8C6A', '#FBE5DA'], ['Fraunces', 'DM Sans'], 'moire', 'A handshake. Show two shapes that fit only together.', 'Symbiosis'],
+    ['photonics', 's', 'Physics · light', 'Total internal reflection', 'Light inside a glass fibre bounces off its walls and never escapes, carrying a signal across oceans.', 'Nothing leaks. It all arrives.', ['b2b', 'fin', 'hardware', 'ai'], ['secure', 'private', 'deliver', 'reliable', 'network', 'infrastructure', 'data', 'connect', 'fast', 'signal'], [.5, .3, .9, .8], ['#0B0F1A', '#F4F6FA', '#4F7CFF', '#00D1B2', '#E3E9FF'], ['Space Grotesk', 'IBM Plex Mono'], 'stripes', 'Glowing cables. Show the bounce that keeps the light in.', 'Total_internal_reflection'],
+    ['echolocation', 's', 'Biology · senses', 'Echolocation', 'Bats and dolphins send out a sound and read the world from what comes back.', 'Listen to what comes back.', ['ai', 'media', 'b2b', 'health'], ['listen', 'feedback', 'insight', 'sense', 'detect', 'voice', 'research', 'understand', 'signal', 'audio'], [.5, .3, .7, .6], ['#0E1420', '#F3F5F8', '#6C5CE7', '#00C2A8', '#E6E3FC'], ['Space Grotesk', 'DM Sans'], 'moire', 'A sonar screen from a submarine film. Show the echo returning.', 'Animal_echolocation'],
+    ['compounding', 's', 'Mathematics · growth', 'Compound growth', 'Growth that earns growth: small, steady gains added back in become a curve that bends upwards.', 'Small gains, kept and added back.', ['fin', 'edu', 'health', 'b2b'], ['save', 'invest', 'grow', 'growth', 'habit', 'learn', 'progress', 'wealth', 'daily', 'streak'], [.4, .6, .8, .7], ['#0F1C17', '#F6F4EC', '#1F9D61', '#E8A33D', '#DCF0E4'], ['Fraunces', 'Manrope'], 'golden', 'A rocket on a chart. Show the patient curve, not the moon.', 'Compound_interest'],
+    ['magnetism', 's', 'Physics · fields', 'Magnetic fields', 'Iron filings scattered near a magnet line up along invisible paths between its poles.', 'Make the invisible pull visible.', ['community', 'd2c', 'beauty', 'hardware'], ['attract', 'pull', 'draw', 'connect', 'love', 'fans', 'loyal', 'community', 'invisible'], [.6, .5, .7, .5], ['#121214', '#F7F5F1', '#D7263D', '#1B998B', '#F9DCE0'], ['Syne', 'DM Sans'], 'flow', 'A red horseshoe magnet. Show the field lines.', 'Magnetic_field'],
+    ['convection', 's', 'Physics · heat', 'Convection cells', 'Heat a pan of oil and it organises itself into neat cells, warm rising in the middle, cool sinking at the edges.', 'Warmth that organises itself.', ['food', 'community', 'health'], ['warm', 'cook', 'heat', 'kitchen', 'home', 'comfort', 'organise', 'circle', 'gather'], [.5, .9, .5, .4], ['#2A1A12', '#FBF5EC', '#E2572B', '#F2B33D', '#FCE4D2'], ['Fraunces', 'DM Sans'], 'voronoi', 'Flames. Show the tidy cells heat makes.', 'Rayleigh%E2%80%93B%C3%A9nard_convection'],
+    ['crystallography', 's', 'Chemistry · structure', 'Crystal lattices', 'A crystal is one small arrangement of atoms repeated perfectly in every direction. Its outside shape tells you its inside.', 'One unit, repeated perfectly.', ['b2b', 'fin', 'hardware', 'beauty'], ['structure', 'precise', 'quality', 'pure', 'clarity', 'clear', 'foundation', 'build', 'standard'], [.3, .3, .95, .8], ['#101317', '#F5F6F8', '#4B6BFB', '#C9A227', '#E3E8FE'], ['Space Grotesk', 'DM Sans'], 'fractal', 'Diamonds and sparkles. Show the repeat, not the bling.', 'Crystal_structure'],
+    ['circadian', 's', 'Biology · time', 'The circadian rhythm', 'Every cell in your body keeps a roughly 24-hour clock, set each morning by light.', 'Fit the day, not the other way round.', ['health', 'food', 'beauty', 'edu'], ['sleep', 'morning', 'night', 'routine', 'day', 'rest', 'energy', 'wellness', 'ritual', 'daily'], [.3, .7, .5, .5], ['#1B1A2E', '#F8F4EC', '#F29E4C', '#5C6BC0', '#FCE7D3'], ['Instrument Serif', 'Manrope'], 'orbital', 'A sun and moon icon set. Show the curve of light across a day.', 'Circadian_rhythm'],
+    ['diffraction', 's', 'Physics · waves', 'Diffraction', 'Waves bend around edges and spread through gaps, which is why you hear someone round a corner.', 'Reach round corners.', ['media', 'mobility', 'community', 'edu'], ['reach', 'everywhere', 'access', 'spread', 'rural', 'local', 'distribution', 'last', 'mile'], [.5, .5, .7, .5], ['#121A24', '#F4F6F6', '#00A6A6', '#F26430', '#D9F2F2'], ['Space Grotesk', 'Manrope'], 'moire', 'Rainbows. Show waves fanning through a gap.', 'Diffraction'],
+    ['buoyancy', 's', 'Physics · fluids', 'Archimedes’ principle', 'Anything in water is pushed up by the weight of the water it moves aside. Ships of steel float because of it.', 'Lift people by carrying the weight.', ['fin', 'health', 'community', 'mobility'], ['support', 'lift', 'help', 'carry', 'relief', 'insurance', 'safety', 'float', 'care'], [.3, .6, .6, .6], ['#0F2233', '#F4F7F8', '#2C8BD6', '#F5A623', '#DCEBF8'], ['Fraunces', 'DM Sans'], 'flow', 'A lifebuoy. Show the lift.', 'Archimedes%27_principle'],
+    ['spiderweb', 's', 'Biology · materials', 'Spider silk', 'Weight for weight, spider silk is stronger than steel, and a web shares every load across all its threads.', 'Light, strong, and shared.', ['b2b', 'fin', 'community', 'beauty'], ['strong', 'light', 'network', 'secure', 'safety', 'resilient', 'connect', 'fine', 'delicate'], [.4, .4, .85, .6], ['#111315', '#F6F6F3', '#9C7CF4', '#E9B44C', '#EEE8FD'], ['Instrument Serif', 'DM Sans'], 'orbital', 'Halloween cobwebs. Show the radial order.', 'Spider_silk'],
+    ['annealing', 's', 'Materials · metal', 'Annealing', 'Heat metal and cool it slowly and its crystals settle into a calmer order. It becomes tougher and easier to work.', 'Slow cooling makes strength.', ['b2b', 'hardware', 'health', 'edu'], ['craft', 'quality', 'patient', 'durable', 'strong', 'last', 'built', 'slow', 'made'], [.3, .7, .7, .7], ['#1A1614', '#F6F1EA', '#C4572B', '#3E6E8E', '#F6DFD3'], ['Fraunces', 'Manrope'], 'kintsugi', 'Sparks and anvils. Show the calm grain after the heat.', 'Annealing_(materials_science)'],
+    ['quorum', 's', 'Biology · bacteria', 'Quorum sensing', 'Bacteria release signals and only act together once enough of them are present. One glows only when the crowd does.', 'Act when the crowd is ready.', ['community', 'media', 'd2c', 'ai'], ['crowd', 'together', 'community', 'launch', 'group', 'collective', 'social', 'viral', 'movement'], [.7, .5, .5, .4], ['#0D1117', '#F5F6F2', '#3DDC97', '#FF5964', '#DDF8EB'], ['Syne', 'DM Sans'], 'dots', 'Germ cartoons. Show the moment the dots light together.', 'Quorum_sensing'],
+    ['capillary', 's', 'Physics · surfaces', 'Capillary action', 'Water climbs up a thin tube or a paper towel against gravity, pulled by its grip on the walls.', 'Small channels, big lift.', ['food', 'health', 'community', 'd2c'], ['grassroots', 'small', 'local', 'rise', 'absorb', 'natural', 'plant', 'farm', 'roots'], [.4, .6, .5, .4], ['#14241C', '#F6F4EC', '#3FA46A', '#E8B04B', '#DFF0E3'], ['Fraunces', 'DM Sans'], 'flow', 'Plant cartoons drinking. Show water climbing a thread.', 'Capillary_action'],
+    ['redshift', 's', 'Astronomy · light', 'Redshift', 'Light from galaxies racing away from us stretches towards red. It is how we learned the universe is growing.', 'Proof of growth, written in light.', ['ai', 'fin', 'media', 'b2b'], ['growth', 'scale', 'expand', 'future', 'space', 'vision', 'data', 'insight', 'big'], [.5, .5, .8, .7], ['#0A0B14', '#F4F2F0', '#E5484D', '#5B5BD6', '#FBE1E1'], ['Space Grotesk', 'DM Sans'], 'stripes', 'Starfields and rockets. Show the shift of colour, one band.', 'Redshift'],
+    ['homeostasis', 's', 'Biology · balance', 'Homeostasis', 'Your body keeps its temperature, salt and sugar inside a narrow band, adjusting all day so you don’t have to think about it.', 'Quietly keep things in balance.', ['health', 'fin', 'b2b', 'beauty'], ['balance', 'stable', 'automatic', 'monitor', 'health', 'care', 'calm', 'steady', 'track'], [.2, .5, .7, .6], ['#132022', '#F5F7F4', '#3E9C8F', '#E76F51', '#DCEFEC'], ['Instrument Serif', 'Manrope'], 'chladni', 'Heartbeat lines. Show the band it all stays inside.', 'Homeostasis'],
+    ['optics_lens', 's', 'Physics · light', 'The lens', 'A curved piece of glass gathers scattered light and brings it to one sharp point.', 'Gather the scatter into one sharp point.', ['ai', 'b2b', 'media', 'edu'], ['focus', 'clarity', 'insight', 'clear', 'search', 'find', 'sharp', 'analytics', 'summarise'], [.4, .4, .9, .7], ['#101216', '#F7F6F2', '#2D6CDF', '#F5B700', '#E1EAFB'], ['Space Grotesk', 'DM Sans'], 'orbital', 'A magnifying glass icon. Show the light converging.', 'Lens'],
+    ['tensegrity', 's', 'Engineering · structure', 'Tensegrity', 'Rods that never touch, held in place by cables pulling just right. The whole thing stands because every part pulls a little.', 'Everyone pulls a little, it all stands.', ['b2b', 'community', 'hardware', 'fin'], ['team', 'together', 'structure', 'balance', 'support', 'network', 'resilient', 'collaborate'], [.4, .4, .85, .6], ['#121416', '#F4F4F1', '#F25C05', '#2B4C7E', '#FCE2D2'], ['Space Grotesk', 'Manrope'], 'orbital', 'Tangled lines. Keep the geometry exact.', 'Tensegrity'],
+
+    // phenomena
+    ['aurora', 'p', 'Phenomenon · sky', 'The aurora', 'Particles from the sun hit our upper air and it glows in curtains of green and violet that ripple across the sky.', 'Invisible energy, made beautiful.', ['media', 'beauty', 'mobility', 'ai'], ['glow', 'night', 'magic', 'travel', 'beautiful', 'energy', 'light', 'wonder', 'experience'], [.6, .3, .3, .4], ['#0B1320', '#F2F5F7', '#3DDC97', '#9B5DE5', '#DDF7EB'], ['Instrument Serif', 'Manrope'], 'flow', 'Neon gradients everywhere. One curtain of colour, on dark.', 'Aurora'],
+    ['monsoon', 'p', 'Phenomenon · weather', 'The monsoon', 'Each summer the land heats faster than the sea and the wind turns. A whole subcontinent plans its year around its arrival.', 'Arrive on time, change everything.', ['food', 'mobility', 'community', 'd2c'], ['india', 'season', 'rain', 'farm', 'farmers', 'harvest', 'arrive', 'renewal', 'fresh', 'monsoon'], [.6, .6, .4, .4], ['#14232B', '#F4F3EE', '#2E7D6B', '#E0A030', '#DCEDE8'], ['Fraunces', 'DM Sans'], 'stripes', 'Umbrella clip-art. Show the rain line moving across the land.', 'Monsoon_of_South_Asia'],
+    ['rainbow', 'p', 'Phenomenon · light', 'The rainbow', 'Each raindrop bends sunlight and splits it, and every viewer sees their own rainbow, from their own angle.', 'Everyone gets their own view.', ['community', 'edu', 'media', 'd2c'], ['personal', 'every', 'inclusive', 'diverse', 'yours', 'custom', 'personalised', 'kids', 'colour'], [.7, .6, .4, .3], ['#161616', '#FBFAF6', '#FF6B6B', '#4D96FF', '#FFE8E8'], ['Syne', 'Manrope'], 'stripes', 'A full seven-colour rainbow on everything. Use the arc, ration the colours.', 'Rainbow'],
+    ['tidepools', 'p', 'Phenomenon · coast', 'Tide pools', 'When the sea pulls back it leaves small pools, each a complete world of crabs, anemones and weed until the water returns.', 'A whole world in a small place.', ['community', 'edu', 'food', 'beauty'], ['small', 'local', 'world', 'neighbourhood', 'niche', 'curated', 'ocean', 'coast', 'discover'], [.4, .6, .3, .3], ['#112227', '#F6F3EC', '#E86A33', '#2A9D8F', '#FCE3D6'], ['Fraunces', 'DM Sans'], 'turing', 'Shells and starfish clip-art. Show the pool as a frame.', 'Tide_pool'],
+    ['fireflies', 'p', 'Phenomenon · forest', 'Synchronous fireflies', 'In a few forests thousands of fireflies fall into step and flash together, with no leader keeping time.', 'In sync, without a conductor.', ['community', 'b2b', 'media', 'ai'], ['sync', 'together', 'team', 'collaborate', 'real', 'time', 'coordinate', 'community', 'night'], [.5, .6, .4, .4], ['#0D1410', '#F4F5EF', '#F7D154', '#5BBA6F', '#FBF3D0'], ['Instrument Serif', 'DM Sans'], 'dots', 'Fairy lights. Show the shared beat.', 'Photinus_carolinus'],
+    ['dunes', 'p', 'Phenomenon · desert', 'Singing dunes', 'Wind moves sand grain by grain into dunes that travel, keep their shape, and sometimes hum.', 'Keep your shape while you move.', ['mobility', 'd2c', 'beauty', 'fin'], ['move', 'travel', 'shape', 'consistent', 'logistics', 'shipping', 'desert', 'calm', 'warm'], [.3, .8, .5, .5], ['#2A1E16', '#FAF4EA', '#D98236', '#5C7A8A', '#F8E4CF'], ['Fraunces', 'Manrope'], 'stripes', 'Camel silhouettes. Show the ripple lines.', 'Singing_sand'],
+    ['eclipse', 'p', 'Phenomenon · sky', 'The total eclipse', 'For a few minutes the moon covers the sun exactly, the sky goes dark at noon, and the hidden corona appears.', 'When one thing moves, the hidden shows.', ['media', 'beauty', 'ai', 'fin'], ['reveal', 'hidden', 'launch', 'moment', 'event', 'rare', 'premium', 'exclusive', 'dark'], [.5, .4, .7, .7], ['#0A0A0C', '#F3F1EC', '#F4B740', '#7E7E8F', '#F8EBCB'], ['Instrument Serif', 'DM Sans'], 'orbital', 'A cartoon sun with sunglasses. One ring of light on black.', 'Solar_eclipse'],
+    ['geyser', 'p', 'Phenomenon · earth', 'The geyser', 'Water underground heats under pressure until it bursts out on a schedule regular enough to name.', 'Quiet build, reliable burst.', ['media', 'food', 'health', 'mobility'], ['launch', 'drop', 'release', 'burst', 'energy', 'reliable', 'schedule', 'hot', 'fresh'], [.8, .7, .5, .4], ['#1D1A18', '#F7F3EE', '#E24E1B', '#3D8EB9', '#FBDCCF'], ['Syne', 'DM Sans'], 'fourier', 'Exploding splashes. Show the build, then the one burst.', 'Geyser'],
+    ['coral', 'p', 'Phenomenon · reef', 'Coral reefs', 'Tiny animals, each building a little limestone around itself, together make structures you can see from space.', 'Tiny contributions, built to last.', ['community', 'fin', 'health', 'edu'], ['community', 'contribute', 'together', 'small', 'build', 'save', 'collective', 'ocean', 'sustainable'], [.5, .7, .4, .4], ['#152026', '#F8F3EC', '#F2765E', '#2BA6A6', '#FDE2DB'], ['Fraunces', 'DM Sans'], 'turing', 'Cartoon fish. Show the branching growth.', 'Coral_reef'],
+    ['fog', 'p', 'Phenomenon · weather', 'Morning fog', 'Fog hides the far and softens the near. As it lifts, the landscape arrives piece by piece.', 'Reveal gently, in order.', ['health', 'beauty', 'fin', 'media'], ['calm', 'gentle', 'privacy', 'soft', 'quiet', 'reveal', 'mindful', 'step', 'clarity'], [.2, .4, .3, .6], ['#1F2326', '#F2F2EF', '#8FA3AD', '#C98B6B', '#E7EBEC'], ['Instrument Serif', 'Manrope'], 'field', 'Grey everything. Keep one warm thing in the clearing.', 'Fog'],
+    ['lightning', 'p', 'Phenomenon · weather', 'Lightning', 'A spark finds the fastest path from cloud to ground, branching as it searches, then strikes along one line.', 'Search widely, strike once.', ['ai', 'b2b', 'mobility', 'fin'], ['fast', 'instant', 'search', 'speed', 'power', 'energy', 'quick', 'decide', 'route'], [.9, .4, .7, .5], ['#0C0E16', '#F5F5F2', '#FFD23F', '#5D5FEF', '#FFF4CC'], ['Syne', 'Space Grotesk'], 'fractal', 'A cartoon bolt icon. Show the branching search.', 'Lightning'],
+    ['bloom', 'p', 'Phenomenon · desert', 'The desert superbloom', 'Seeds wait in dry ground for years. One wet winter and the whole desert flowers at once.', 'Ready for the moment it rains.', ['beauty', 'food', 'd2c', 'community'], ['bloom', 'flower', 'season', 'launch', 'wait', 'patient', 'spring', 'fresh', 'grow'], [.6, .8, .3, .3], ['#2B1E26', '#FBF5EE', '#E8579A', '#F2A93B', '#FCE1EC'], ['Fraunces', 'DM Sans'], 'golden', 'A single stock rose. Show the field after rain.', 'Superbloom'],
+    ['migration', 'p', 'Phenomenon · animals', 'The great migration', 'Every year millions of wildebeest follow the rain in a loop across the Serengeti, and the herd always knows the way.', 'Follow what feeds you, together.', ['mobility', 'community', 'food', 'fin'], ['journey', 'travel', 'move', 'together', 'route', 'seasonal', 'logistics', 'herd', 'path'], [.7, .7, .5, .5], ['#2A2016', '#F7F1E6', '#C8702C', '#4F7A4C', '#F5E0CA'], ['Fraunces', 'Manrope'], 'flow', 'Safari jeep clichés. Show the moving line of the herd.', 'Serengeti'],
+    ['ripples', 'p', 'Phenomenon · water', 'Ripples on still water', 'Drop one stone and rings spread evenly outward, each one passing the energy on.', 'One act, spreading outward.', ['community', 'media', 'health', 'edu'], ['impact', 'spread', 'word', 'mouth', 'share', 'referral', 'influence', 'kind', 'calm'], [.3, .5, .6, .5], ['#13202A', '#F5F6F2', '#2F80ED', '#F2994A', '#DFEBFB'], ['Instrument Serif', 'DM Sans'], 'moire', 'Water splash photos. Show the even rings.', 'Capillary_wave'],
+    ['bioluminescent_bay', 'p', 'Phenomenon · sea', 'Glowing waves', 'In some bays plankton flash blue when disturbed, so every wave and every paddle stroke lights up.', 'It lights up when you touch it.', ['d2c', 'hardware', 'media', 'edu'], ['touch', 'interactive', 'feedback', 'respond', 'play', 'magic', 'tap', 'response', 'delight'], [.6, .3, .4, .3], ['#071420', '#F1F5F7', '#2EC4F1', '#F78C6B', '#D7F2FB'], ['Syne', 'Manrope'], 'flow', 'Neon sea photos. Show light where the touch was.', 'Dinoflagellate'],
+    ['seasons', 'p', 'Phenomenon · earth', 'The four seasons', 'The earth’s tilt, not its distance, gives us seasons. The same place gets a different light every three months.', 'Same place, new light every season.', ['food', 'd2c', 'beauty', 'media'], ['season', 'seasonal', 'collection', 'drop', 'menu', 'fresh', 'change', 'calendar', 'limited'], [.5, .7, .4, .4], ['#1D1D1B', '#F8F5EF', '#D9643A', '#5A8F5C', '#F8E2D6'], ['Fraunces', 'DM Sans'], 'field', 'Four clip-art trees. Change one colour per season.', 'Season'],
+    ['northstar', 'p', 'Phenomenon · sky', 'The pole star', 'While every other star wheels across the night, Polaris stays almost still. Travellers have steered by it for centuries.', 'Stay fixed so others can find their way.', ['mobility', 'fin', 'edu', 'b2b'], ['guide', 'direction', 'trust', 'navigate', 'map', 'reliable', 'advice', 'compass', 'way'], [.3, .4, .7, .7], ['#0C1222', '#F4F2EC', '#F2C14E', '#4C6EF5', '#FBF0D1'], ['Instrument Serif', 'DM Sans'], 'orbital', 'A compass rose. Show the still point and the turning sky.', 'Polaris'],
+    ['halo', 'p', 'Phenomenon · sky', 'The sun halo', 'Ice crystals high in thin cloud bend sunlight into a perfect ring around the sun.', 'A ring of light around what matters.', ['beauty', 'health', 'community', 'fin'], ['care', 'protect', 'circle', 'premium', 'glow', 'pure', 'halo', 'light', 'gentle'], [.3, .5, .6, .5], ['#151A22', '#F7F6F1', '#E9B949', '#7FA7D9', '#FBF0D5'], ['Instrument Serif', 'Manrope'], 'enso', 'Angel halos. Keep it optical, one thin ring.', '22%C2%B0_halo'],
+
+    // artists
+    ['mondrian', 'a', 'Art · Piet Mondrian', 'Broadway Boogie Woogie', 'Mondrian’s last finished painting turns the New York grid into blinking yellow, red and blue squares, a city as rhythm.', 'The grid, set to music.', ['mobility', 'media', 'b2b', 'ai'], ['city', 'grid', 'rhythm', 'traffic', 'urban', 'music', 'busy', 'map', 'route'], [.8, .6, .9, .4], ['#151515', '#F7F5EE', '#F2C200', '#D62D20', '#FFF4CC'], ['Syne', 'DM Sans'], 'fractal', 'Plain Mondrian squares on a mug. Let the small blocks move.', 'Broadway_Boogie_Woogie'],
+    ['okeeffe', 'a', 'Art · Georgia O’Keeffe', 'Up close', 'O’Keeffe painted flowers so large and close you see them as you never had, because nobody takes the time to see a flower.', 'Get close enough that people finally look.', ['beauty', 'food', 'health', 'd2c'], ['detail', 'close', 'natural', 'ingredient', 'flower', 'skin', 'craft', 'look', 'notice'], [.4, .8, .4, .4], ['#24181A', '#FBF4EF', '#D9486A', '#E8A13A', '#FBDDE4'], ['Fraunces', 'Manrope'], 'turing', 'Botanical clip-art. Crop so close it becomes abstract.', 'Georgia_O%27Keeffe'],
+    ['hockney', 'a', 'Art · David Hockney', 'A Bigger Splash', 'A still California afternoon, flat colour, sharp shadows, and one white splash that Hockney spent two weeks painting.', 'Calm all round, one burst of joy.', ['d2c', 'mobility', 'beauty', 'media'], ['summer', 'joy', 'holiday', 'travel', 'pool', 'bright', 'fun', 'sun', 'leisure'], [.6, .7, .5, .3], ['#14202A', '#F8F4EA', '#3AA0E0', '#F2B6A0', '#DDEFFB'], ['Syne', 'Manrope'], 'field', 'Stock pool photos. Keep the flat colour and the single splash.', 'A_Bigger_Splash'],
+    ['warhol', 'a', 'Art · Andy Warhol', 'The repeat', 'Warhol printed the same soup can and the same face again and again until repetition itself became the subject.', 'Say it again, louder each time.', ['d2c', 'food', 'media', 'beauty'], ['iconic', 'everyday', 'repeat', 'pop', 'bold', 'mass', 'product', 'shelf', 'fun'], [.8, .6, .6, .2], ['#161616', '#FAF7F0', '#FF3D7F', '#2EC4B6', '#FFE0EC'], ['Syne', 'DM Sans'], 'dots', 'A pop-art filter on a selfie. Repeat the product, not a face.', 'Campbell%27s_Soup_Cans'],
+    ['haring', 'a', 'Art · Keith Haring', 'Lines that dance', 'Haring drew fast, thick outlines of figures in motion, often in chalk on the subway, so anyone could read them in a second.', 'Readable in a second, by anyone.', ['community', 'edu', 'media', 'health'], ['everyone', 'simple', 'fun', 'kids', 'movement', 'public', 'community', 'energy', 'access'], [.9, .7, .4, .2], ['#111111', '#FFFDF7', '#FF4136', '#0074D9', '#FFE3E1'], ['Syne', 'Manrope'], 'truchet', 'Copied Haring figures. Borrow the energy and the line, draw your own.', 'Keith_Haring'],
+    ['mucha', 'a', 'Art · Alphonse Mucha', 'Art nouveau posters', 'Mucha framed his figures in flowing hair, halos and plant forms, and made advertising posters people stole off the walls.', 'Make the poster people want to keep.', ['beauty', 'food', 'd2c', 'media'], ['beautiful', 'ornate', 'elegant', 'natural', 'premium', 'craft', 'tea', 'perfume', 'gift'], [.4, .8, .5, .5], ['#2A211C', '#F7EFE2', '#B5654A', '#6E8B74', '#F3E1D6'], ['Instrument Serif', 'DM Sans'], 'golden', 'Lace frames on everything. Use one flowing curve as a frame.', 'Alphonse_Mucha'],
+    ['klee', 'a', 'Art · Paul Klee', 'Taking a line for a walk', 'Klee described drawing as taking a line for a walk: start with a dot, move, and let the line find its shape.', 'Start small and let it wander somewhere good.', ['edu', 'community', 'media', 'ai'], ['learn', 'explore', 'curious', 'kids', 'creative', 'play', 'journey', 'draw', 'discover'], [.5, .6, .3, .3], ['#1C1B19', '#FAF6EE', '#E07A3E', '#3E7CB1', '#FBE4D4'], ['Fraunces', 'Manrope'], 'flow', 'Childish scribbles. The line has intent.', 'Paul_Klee'],
+    ['hilma', 'a', 'Art · Hilma af Klint', 'The Ten Largest', 'Years before abstraction had a name, af Klint painted huge canvases of spirals, petals and soft geometry about the stages of a life.', 'Map a whole life in simple shapes.', ['health', 'edu', 'fin', 'community'], ['life', 'stages', 'journey', 'growth', 'age', 'family', 'care', 'plan', 'future'], [.4, .7, .5, .5], ['#2A2230', '#F6F0E6', '#E58FA4', '#E9B44C', '#F9E1E7'], ['Instrument Serif', 'Manrope'], 'golden', 'Mystic symbols. Keep the gentle geometry.', 'Hilma_af_Klint'],
+    ['ray', 'a', 'Film · Satyajit Ray', 'Ray’s posters and titles', 'Ray designed his own film posters and lettering, mixing Bengali calligraphy with a modern graphic hand.', 'Rooted script, modern hand.', ['media', 'food', 'community', 'd2c'], ['india', 'bengali', 'local', 'heritage', 'film', 'story', 'language', 'culture', 'regional'], [.5, .7, .5, .5], ['#1A1A1A', '#F6EEDF', '#C1442E', '#2B5F75', '#F4DACF'], ['Instrument Serif', 'DM Sans'], 'field', 'Retro Bollywood kitsch. Ray was spare and exact.', 'Satyajit_Ray'],
+    ['raza', 'a', 'Art · S. H. Raza', 'The Bindu', 'Raza spent decades painting the bindu, a black dot that is the seed and the centre, ringed by bands of earth colours.', 'Everything grows from one point.', ['health', 'beauty', 'fin', 'community'], ['centre', 'origin', 'focus', 'india', 'calm', 'seed', 'root', 'meditate', 'core'], [.4, .8, .7, .6], ['#141210', '#F6EEE0', '#C8442D', '#2F5D8A', '#F5D9CC'], ['Fraunces', 'Manrope'], 'enso', 'A bindi sticker. Raza’s dot is a world, ringed in colour.', 'S._H._Raza'],
+    ['gaitonde', 'a', 'Art · V. S. Gaitonde', 'Quiet fields', 'Gaitonde built luminous fields of one colour, layered with a roller and palette knife, where small marks float like memories.', 'One colour, many layers deep.', ['beauty', 'fin', 'health', 'media'], ['depth', 'premium', 'calm', 'layer', 'quiet', 'subtle', 'luxury', 'mindful', 'craft'], [.2, .6, .5, .7], ['#1E1B16', '#F3EDE2', '#C99A2E', '#5E7F8A', '#F2E5C6'], ['Instrument Serif', 'DM Sans'], 'field', 'Flat brand yellow. Build depth in layers.', 'V._S._Gaitonde'],
+    ['amrita', 'a', 'Art · Amrita Sher-Gil', 'Village scenes', 'Sher-Gil painted Indian women and villages with Paris training and deep warmth, bold flat shapes and earth reds.', 'Dignity, in earth colours.', ['community', 'fin', 'food', 'beauty'], ['women', 'rural', 'village', 'india', 'dignity', 'inclusion', 'craft', 'artisan', 'earth'], [.4, .9, .4, .6], ['#2A1A14', '#F7EDE0', '#B5452A', '#C98F2D', '#F3D8CB'], ['Fraunces', 'DM Sans'], 'field', 'Exotic-India stock. Paint people as Sher-Gil did, with dignity.', 'Amrita_Sher-Gil'],
+    ['calder', 'a', 'Art · Alexander Calder', 'The mobile', 'Calder hung shapes on wires so they balance and turn in the slightest air. Each move changes the whole.', 'Balanced, and always moving.', ['fin', 'hardware', 'edu', 'b2b'], ['balance', 'move', 'portfolio', 'parts', 'modular', 'play', 'kids', 'motion', 'smart'], [.5, .6, .7, .4], ['#151515', '#F8F6F0', '#E63A26', '#1D4E89', '#FADBD6'], ['Syne', 'DM Sans'], 'orbital', 'Hanging cot toys. Keep the balance exact.', 'Mobile_(sculpture)'],
+    ['sottsass', 'a', 'Design · Memphis Group', 'Memphis', 'In 1981 the Memphis group made furniture loud on purpose: clashing laminates, squiggles and terrazzo, to make design fun again.', 'Break the rules, cheerfully.', ['d2c', 'media', 'community', 'edu'], ['fun', 'bold', 'playful', 'young', 'loud', 'rebel', 'colour', 'quirky', 'gen'], [.9, .7, .4, .1], ['#141414', '#FFF9F0', '#FF5DA2', '#1DD3B0', '#FFE3F0'], ['Syne', 'Manrope'], 'truchet', 'Eighties nostalgia filters. Make it new rules, not old style.', 'Memphis_Group'],
+    ['morris', 'a', 'Design · William Morris', 'Pattern from nature', 'Morris drew vines, birds and fruit into repeating patterns for wallpaper and cloth, and wanted beauty in everyday objects.', 'Make the everyday beautiful.', ['d2c', 'food', 'beauty', 'community'], ['home', 'craft', 'handmade', 'natural', 'everyday', 'decor', 'textile', 'garden', 'heritage'], [.3, .8, .5, .5], ['#1F2620', '#F5EFE2', '#9C4A3A', '#4E7A5A', '#EFDCCF'], ['Fraunces', 'DM Sans'], 'golden', 'Busy floral wallpaper everywhere. One repeat, used sparingly.', 'William_Morris'],
+    ['nasa_worm', 'a', 'Design · Danne and Blackburn', 'The NASA worm', 'In 1975 a smooth, continuous wordmark replaced NASA’s busy seal and came to stand for modern spaceflight.', 'One clean line from end to end.', ['ai', 'hardware', 'mobility', 'b2b'], ['future', 'space', 'modern', 'clean', 'tech', 'engineering', 'mission', 'precise', 'simple'], [.5, .4, .9, .6], ['#121212', '#F7F7F5', '#E03C31', '#1F3A93', '#FBDAD7'], ['Space Grotesk', 'DM Sans'], 'stripes', 'Copying the worm. Find your own continuous letter.', 'NASA_insignia'],
+    ['pasolini_sutnar', 'a', 'Design · Ladislav Sutnar', 'Information design', 'Sutnar turned dense product catalogues into clear pages with arrows, numbers and colour codes, decades before the web.', 'Make complicated things easy to scan.', ['b2b', 'fin', 'ai', 'edu'], ['clear', 'simple', 'data', 'dashboard', 'information', 'complex', 'scan', 'docs', 'navigate'], [.5, .4, .9, .7], ['#111418', '#F6F5F1', '#E5502D', '#2D5BD8', '#FBDED6'], ['Space Grotesk', 'IBM Plex Mono'], 'fractal', 'Infographic clip-art. Use arrows and numbers with discipline.', 'Ladislav_Sutnar'],
+    ['tagore', 'a', 'Art · Rabindranath Tagore', 'Doodles that became paintings', 'Tagore began painting in his sixties from the crossings-out in his manuscripts, turning corrections into creatures and faces.', 'Turn the edits into the art.', ['edu', 'media', 'ai', 'community'], ['write', 'writing', 'edit', 'draft', 'create', 'notes', 'story', 'learn', 'journal'], [.4, .6, .3, .5], ['#1A1714', '#F5EFE2', '#A2412D', '#33546A', '#F0DCD4'], ['Instrument Serif', 'Manrope'], 'turing', 'Ink-splatter brushes. Keep the hand of the edit.', 'Rabindranath_Tagore'],
+
+    // great works
+    ['starrynight', 'w', 'Painting · Van Gogh, 1889', 'The Starry Night', 'From an asylum window Van Gogh painted a sky that swirls with energy over a quiet sleeping village.', 'Calm ground, a sky full of energy.', ['media', 'health', 'mobility', 'community'], ['night', 'dream', 'sleep', 'energy', 'imagination', 'creative', 'calm', 'village', 'stars'], [.7, .4, .3, .4], ['#0E1A33', '#F4F0E4', '#F2C14E', '#3C6FB5', '#FBEFCB'], ['Instrument Serif', 'DM Sans'], 'flow', 'The painting itself on a tote. Borrow the swirl, not the picture.', 'The_Starry_Night'],
+    ['nighthawks', 'w', 'Painting · Edward Hopper, 1942', 'Nighthawks', 'A lit diner on a dark corner, seen through glass. Strangers alone together, and a window that pulls you in.', 'A warm window on a dark street.', ['food', 'media', 'mobility', 'community'], ['night', 'late', 'cafe', 'diner', 'city', 'open', 'warm', 'delivery', 'stories'], [.3, .6, .6, .6], ['#13201E', '#F3EEE3', '#E8B04A', '#2F6E5E', '#F7E6C4'], ['Fraunces', 'DM Sans'], 'field', 'Lonely-city gloom. Keep the warmth of the window.', 'Nighthawks_(Hopper)'],
+    ['tajmahal', 'w', 'Architecture · 1631 to 1653', 'The Taj Mahal', 'Built as a tomb out of grief, the Taj is perfectly symmetric, so its reflection in the long pool completes it.', 'Perfect symmetry, finished by its reflection.', ['beauty', 'fin', 'd2c', 'mobility'], ['luxury', 'premium', 'wedding', 'love', 'gift', 'heritage', 'india', 'perfect', 'timeless'], [.3, .6, .9, .8], ['#1A1A1E', '#F8F5EE', '#C79A3B', '#4C7A8C', '#F4E9CF'], ['Instrument Serif', 'Manrope'], 'chladni', 'The postcard silhouette. Borrow the symmetry and the reflection.', 'Taj_Mahal'],
+    ['ajanta', 'w', 'Murals · 2nd century BCE to 5th century', 'The Ajanta murals', 'Painted inside rock caves by monks and artisans over centuries, the murals tell the Buddha’s past lives in flowing, crowded scenes.', 'Tell long stories one panel at a time.', ['media', 'edu', 'community', 'beauty'], ['story', 'stories', 'heritage', 'india', 'learn', 'series', 'chapter', 'history', 'culture'], [.4, .8, .4, .5], ['#2A1C15', '#F4EAD8', '#A9532E', '#4F7365', '#EFD8C8'], ['Fraunces', 'DM Sans'], 'turing', 'Ancient-India filters. Keep the flowing line and earth palette.', 'Ajanta_Caves'],
+    ['monalisa', 'w', 'Painting · Leonardo da Vinci', 'The Mona Lisa’s smile', 'Leonardo blurred the corners of her mouth and eyes, so the smile seems to appear and vanish as your eye moves.', 'Leave room for people to fill in.', ['beauty', 'media', 'ai', 'community'], ['mystery', 'curious', 'subtle', 'face', 'personal', 'intrigue', 'premium', 'portrait'], [.2, .6, .6, .7], ['#1E1E18', '#F2ECDD', '#7E6B3A', '#3F5E4E', '#E9E0C9'], ['Instrument Serif', 'Manrope'], 'field', 'The face itself, parodied. Borrow the soft edges.', 'Sfumato'],
+    ['guernica', 'w', 'Painting · Picasso, 1937', 'Guernica', 'Painted in black, white and grey only, Guernica made a bombing impossible to look away from.', 'Strip the colour and the truth gets louder.', ['media', 'community', 'fin', 'b2b'], ['truth', 'honest', 'news', 'serious', 'cause', 'impact', 'transparent', 'bold', 'stand'], [.7, .3, .5, .9], ['#121212', '#F2F1EC', '#6E6E6E', '#C0392B', '#E3E2DD'], ['Syne', 'IBM Plex Mono'], 'fractal', 'Using war imagery for sales. Borrow only the restraint in colour.', 'Guernica_(Picasso)'],
+    ['birthofvenus', 'w', 'Painting · Botticelli', 'The Birth of Venus', 'Botticelli shows beauty arriving: a figure blown ashore on a shell by the winds, a cloak held out to meet her.', 'Make the arrival the moment.', ['beauty', 'd2c', 'food', 'media'], ['beauty', 'arrive', 'launch', 'new', 'unbox', 'gift', 'fresh', 'skin', 'sea'], [.4, .7, .5, .5], ['#22201C', '#F7F0E6', '#D99383', '#6D9BA3', '#F8E1DB'], ['Instrument Serif', 'DM Sans'], 'flow', 'Seashell bikinis. Keep the soft arrival.', 'The_Birth_of_Venus'],
+    ['waterlilies', 'w', 'Painting · Claude Monet', 'Water Lilies', 'Monet painted his own pond some 250 times, in every light, until surface, sky and reflection melted together.', 'Return to one place, notice more each time.', ['health', 'beauty', 'food', 'media'], ['calm', 'mindful', 'garden', 'daily', 'ritual', 'notice', 'slow', 'peace', 'nature'], [.2, .5, .2, .4], ['#18241F', '#F4F3EC', '#7BA896', '#C98BB9', '#E2EEE8'], ['Instrument Serif', 'Manrope'], 'field', 'Blurry stock filters. Keep the many-layered calm.', 'Water_Lilies_(Monet_series)'],
+    ['creationofadam', 'w', 'Fresco · Michelangelo', 'The Creation of Adam', 'Two fingers almost touch across a small gap, and the whole ceiling seems to hang on that space.', 'The spark lives in the gap.', ['ai', 'community', 'edu', 'b2b'], ['connect', 'spark', 'human', 'ai', 'create', 'touch', 'meet', 'idea', 'together'], [.5, .6, .6, .6], ['#1D1A16', '#F4EEE3', '#C9733E', '#5B7FA3', '#F4DED0'], ['Fraunces', 'Manrope'], 'moire', 'The finger meme with a robot hand. Use the gap, not the parody.', 'The_Creation_of_Adam'],
+    ['kiss_klimt', 'w', 'Painting · Gustav Klimt', 'The Kiss', 'Klimt wrapped two lovers in a single gold cloak of squares and circles, so they become one pattern.', 'Two patterns, one gold cloak.', ['beauty', 'd2c', 'fin', 'community'], ['love', 'couple', 'gift', 'luxury', 'gold', 'premium', 'wedding', 'together', 'jewellery'], [.5, .8, .6, .5], ['#1B1712', '#F6EEDB', '#C9A227', '#5D7A4C', '#F2E5B9'], ['Instrument Serif', 'DM Sans'], 'dots', 'Gold foil on everything. Gold earns its place.', 'The_Kiss_(Klimt)'],
+    ['bauhaus_stairs', 'w', 'Painting · Oskar Schlemmer', 'Bauhaus Stairway', 'Students climb a sunlit stair in the Bauhaus building, every figure a simple form, everyone moving up.', 'Everyone moving up, in step.', ['edu', 'b2b', 'community', 'fin'], ['learn', 'grow', 'progress', 'career', 'team', 'school', 'level', 'up', 'skill'], [.5, .5, .8, .6], ['#1A1C20', '#F5F2EA', '#D2553A', '#3C6E91', '#F5DDD5'], ['Syne', 'DM Sans'], 'stripes', 'Generic staircase icons. Keep the human forms.', 'Bauhaus_Stairway'],
+    ['sunflowers', 'w', 'Paintings · Van Gogh', 'Sunflowers', 'Van Gogh painted sunflowers in a vase from bloom to wilt, in yellows on yellow, to brighten a friend’s room.', 'One colour, every mood of it.', ['food', 'd2c', 'beauty', 'health'], ['sunny', 'bright', 'happy', 'farm', 'fresh', 'yellow', 'welcome', 'home', 'cheer'], [.6, .9, .4, .3], ['#2A2114', '#FBF5E6', '#E9A81B', '#7A8F3A', '#FDEEC5'], ['Fraunces', 'Manrope'], 'golden', 'Sunflower clip-art. Use yellow on yellow.', 'Sunflowers_(Van_Gogh_series)'],
+    ['gita_govinda', 'w', 'Miniature painting · Kangra school', 'Kangra miniatures', 'Hill painters of the eighteenth century told love stories in tiny, jewel-bright pages, with every leaf drawn and lovers in gardens.', 'Small, precise, full of feeling.', ['beauty', 'food', 'd2c', 'media'], ['detail', 'craft', 'india', 'heritage', 'gift', 'love', 'garden', 'luxury', 'small'], [.4, .8, .7, .5], ['#221A16', '#F8EFDF', '#C2413A', '#3C7A5A', '#F5D8D3'], ['Instrument Serif', 'DM Sans'], 'golden', 'Ethnic borders on a template. Keep the tiny precision.', 'Kangra_painting'],
+    ['konark', 'w', 'Architecture · 13th century', 'The Konark wheels', 'The Sun Temple at Konark is built as a chariot with 24 carved stone wheels, and their spokes cast shadows that tell the time.', 'Beautiful, and it tells the time.', ['mobility', 'b2b', 'hardware', 'fin'], ['time', 'wheel', 'move', 'journey', 'heritage', 'india', 'engineering', 'useful', 'craft'], [.4, .7, .8, .6], ['#231B14', '#F6EEE2', '#B85C2E', '#3E5C76', '#F3DCCB'], ['Fraunces', 'Manrope'], 'orbital', 'Dharma-wheel clip-art. Use the spoke and the shadow.', 'Konark_Sun_Temple'],
+    ['hampi', 'w', 'Architecture · Vijayanagara', 'The Hampi stone chariot', 'Carved from granite as if it could roll, the Vittala temple chariot stands among boulders and the musical pillars that ring when tapped.', 'Solid as stone, still full of music.', ['media', 'mobility', 'hardware', 'b2b'], ['solid', 'durable', 'music', 'heritage', 'india', 'craft', 'strong', 'build', 'sound'], [.4, .8, .7, .6], ['#2A2018', '#F5EDE0', '#B5683A', '#5B6F7C', '#F1DCCB'], ['Fraunces', 'DM Sans'], 'chladni', 'Ruins as backdrop. Show the stone and the sound.', 'Hampi'],
+    ['fallingwater', 'w', 'Architecture · Frank Lloyd Wright', 'Fallingwater', 'Wright built a house over a waterfall instead of facing it, with terraces that echo the rock ledges beneath.', 'Build into the place, not in front of it.', ['mobility', 'd2c', 'health', 'beauty'], ['home', 'stay', 'nature', 'local', 'travel', 'property', 'space', 'retreat', 'design'], [.3, .6, .8, .6], ['#1D211D', '#F3F0E8', '#B85B32', '#5F7F68', '#F0DACE'], ['Fraunces', 'Manrope'], 'fractal', 'Cabin-in-the-woods stock. Keep the horizontal layers.', 'Fallingwater'],
+    ['dancer_nataraja', 'w', 'Bronze · Chola dynasty', 'The Nataraja bronze', 'Shiva dances inside a ring of fire, one foot raised, the whole cycle of making and unmaking caught in balance.', 'Balance in motion, in a ring of fire.', ['media', 'health', 'edu', 'community'], ['dance', 'energy', 'cycle', 'balance', 'renew', 'india', 'movement', 'fitness', 'rhythm'], [.8, .8, .6, .6], ['#1E1610', '#F6ECDD', '#D0712B', '#6B4E3D', '#F7DCC6'], ['Fraunces', 'DM Sans'], 'enso', 'Religious iconography as decoration. Borrow the ring and the pose, respectfully.', 'Nataraja'],
+    ['greatwave_print', 'w', 'Print · woodblock', 'The woodblock print', 'Ukiyo-e prints were cut in wood and printed in editions for ordinary buyers. Beautiful pictures, made to be sold cheaply and widely.', 'Beautiful, and made for everyone.', ['d2c', 'media', 'edu', 'food'], ['affordable', 'everyone', 'craft', 'edition', 'print', 'mass', 'access', 'design', 'collect'], [.5, .6, .7, .4], ['#18202A', '#F5EEDD', '#1F4E79', '#E4572E', '#DCE6F0'], ['Instrument Serif', 'Manrope'], 'stripes', 'Japanese wave stickers. Use the flat colour and the edition.', 'Ukiyo-e'],
+
+    // stories and lore
+    ['panchatantra', 'l', 'Story · Panchatantra', 'The Panchatantra', 'A teacher told animal fables, one inside another, to teach three dull princes how to run a kingdom.', 'Teach the hard thing with a good story.', ['edu', 'fin', 'b2b', 'media'], ['learn', 'teach', 'kids', 'story', 'stories', 'lesson', 'advice', 'wisdom', 'explain'], [.5, .8, .4, .4], ['#20201A', '#F7F1E3', '#D46A35', '#3F7A5B', '#F6DCCB'], ['Fraunces', 'DM Sans'], 'truchet', 'Cartoon animals in waistcoats. Keep the nested frames.', 'Panchatantra'],
+    ['arabian', 'l', 'Story · One Thousand and One Nights', 'Scheherazade', 'Each night Scheherazade stopped her story at the best moment, so the king had to keep her alive to hear the end.', 'Always leave them wanting the next one.', ['media', 'edu', 'community', 'd2c'], ['story', 'series', 'episode', 'subscribe', 'daily', 'habit', 'retention', 'binge', 'next'], [.6, .7, .5, .4], ['#1D1626', '#F6EEE2', '#C1502E', '#3E7C8C', '#F4DACF'], ['Instrument Serif', 'Manrope'], 'golden', 'Genie lamps. Use the cliffhanger, not the costume.', 'One_Thousand_and_One_Nights'],
+    ['ramsetu', 'l', 'Story · Ramayana', 'The bridge of stones', 'In the Ramayana an army of monkeys and bears builds a bridge to Lanka stone by stone, every creature carrying its part.', 'Every small hand carries a stone.', ['community', 'b2b', 'fin', 'mobility'], ['together', 'build', 'bridge', 'connect', 'community', 'team', 'india', 'contribute', 'crowd'], [.6, .8, .5, .5], ['#1F1A14', '#F6EEE1', '#C66A2C', '#3D6E7A', '#F5DECB'], ['Fraunces', 'DM Sans'], 'truchet', 'Religious kitsch. Borrow the idea of many hands.', 'Rama_Setu'],
+    ['ekalavya', 'l', 'Story · Mahabharata', 'Ekalavya', 'Turned away by the great teacher, Ekalavya made a clay statue of him and taught himself archery until he outshot the prince.', 'Learn anyway.', ['edu', 'community', 'media', 'ai'], ['learn', 'self', 'taught', 'skill', 'practice', 'course', 'access', 'student', 'master'], [.6, .6, .6, .6], ['#191C18', '#F4EFE3', '#B64B2B', '#3B6B57', '#F2D9CF'], ['Syne', 'DM Sans'], 'stripes', 'Bow-and-arrow icons. Show the practice.', 'Ekalavya'],
+    ['samudra', 'l', 'Story · Indian myth', 'The churning of the ocean', 'Gods and demons pulled a serpent wound round a mountain to churn the ocean, and out of the effort came treasures and the nectar of life.', 'Hard, shared work brings up the treasure.', ['b2b', 'fin', 'food', 'community'], ['effort', 'work', 'team', 'together', 'value', 'discover', 'churn', 'process', 'extract'], [.7, .7, .5, .5], ['#13202A', '#F5F0E6', '#D99A2B', '#2C6E8F', '#F7E7C6'], ['Fraunces', 'Manrope'], 'flow', 'Mythology cartoons. Use the push and pull.', 'Samudra_manthan'],
+    ['tortoisehare', 'l', 'Story · Aesop', 'The tortoise and the hare', 'The quick hare naps mid-race and the slow tortoise, never stopping, wins.', 'Steady beats flashy.', ['fin', 'health', 'edu', 'b2b'], ['steady', 'habit', 'consistent', 'save', 'long', 'term', 'patient', 'daily', 'slow'], [.3, .6, .6, .5], ['#1B1E18', '#F6F2E7', '#4F8A4B', '#D98B3A', '#E1EEDC'], ['Fraunces', 'DM Sans'], 'orbital', 'Cute mascots. Show the steady line, not the animals.', 'The_Tortoise_and_the_Hare'],
+    ['stonesoup', 'l', 'Story · European folk tale', 'Stone soup', 'Hungry travellers boil a stone in a village square, and one by one villagers add a carrot, a turnip, a little salt, until there’s a feast.', 'Start with almost nothing, let everyone add.', ['community', 'food', 'd2c', 'b2b'], ['community', 'together', 'share', 'contribute', 'marketplace', 'start', 'feast', 'kitchen', 'collaborate'], [.5, .9, .3, .3], ['#221A14', '#FAF3E6', '#D35F2D', '#6E8B3D', '#FADFCC'], ['Fraunces', 'Manrope'], 'voronoi', 'Cauldron clip-art. Show the bowl filling, ingredient by ingredient.', 'Stone_Soup'],
+    ['odyssey', 'l', 'Story · Homer', 'The Odyssey', 'Ten years getting home, through monsters and temptations, because home is worth it.', 'The long way home is the story.', ['mobility', 'media', 'fin', 'health'], ['journey', 'home', 'travel', 'long', 'adventure', 'return', 'route', 'goal', 'quest'], [.6, .6, .5, .6], ['#14202A', '#F5EFE3', '#C9643A', '#2E6A8E', '#F5DECF'], ['Instrument Serif', 'DM Sans'], 'flow', 'Greek-column clichés. Show the winding route.', 'Odyssey'],
+    ['pied_piper', 'l', 'Story · German folk tale', 'The piper of Hamelin', 'A stranger with a pipe plays a tune so compelling the whole town follows, and when he isn’t paid, it costs them dearly.', 'A tune so good people follow it, so pay the piper.', ['media', 'community', 'b2b', 'ai'], ['music', 'follow', 'audience', 'attract', 'compression', 'tune', 'viral', 'grow', 'pied'], [.7, .6, .5, .5], ['#1B2117', '#F5F0E2', '#3E8E41', '#E2A33B', '#DDEED9'], ['Syne', 'DM Sans'], 'fourier', 'A green logo that looks like anyone else’s. The tune has to be yours.', 'Pied_Piper_of_Hamelin'],
+    ['jataka_monkey', 'l', 'Story · Jataka tales', 'The monkey bridge', 'In one Jataka tale a monkey king stretches his own body across a river so his troop can cross to safety.', 'Be the bridge.', ['community', 'fin', 'mobility', 'health'], ['help', 'bridge', 'connect', 'access', 'support', 'care', 'safe', 'lead', 'serve'], [.5, .8, .4, .6], ['#1D1A14', '#F6EFE2', '#C7612C', '#4C7A5E', '#F4DCCB'], ['Fraunces', 'DM Sans'], 'stripes', 'Monkey mascots. Use the span.', 'Jataka_tales'],
+    ['cinderella_shoe', 'l', 'Story · folk tale, many cultures', 'The glass slipper', 'Told across the world for centuries, the story ends on a perfect fit: the one shoe that only she can wear.', 'Built to fit one person exactly.', ['beauty', 'd2c', 'health', 'fin'], ['fit', 'perfect', 'personal', 'custom', 'size', 'match', 'personalised', 'yours', 'tailored'], [.4, .6, .7, .5], ['#1C1C22', '#F7F4EF', '#8E7CC3', '#E8A5A5', '#EDE7F7'], ['Instrument Serif', 'Manrope'], 'enso', 'Princess pink. Make it about the fit.', 'Cinderella'],
+    ['little_prince', 'l', 'Story · Saint-Exupéry', 'The Little Prince’s rose', 'The prince loves one ordinary rose because of the time he spent caring for it. That is what makes it his.', 'It’s the care that makes it yours.', ['d2c', 'beauty', 'health', 'community'], ['care', 'love', 'personal', 'gift', 'plant', 'nurture', 'special', 'ritual', 'kind'], [.3, .7, .4, .4], ['#1F2233', '#F8F2E9', '#D4515E', '#E5B94B', '#F9DEE1'], ['Instrument Serif', 'DM Sans'], 'enso', 'Copying the book’s drawings. Keep only the single rose and the space.', 'The_Little_Prince'],
+    ['matryoshka', 'l', 'Craft · Russian folk art', 'The nesting doll', 'Open the doll and there is another, and another, each smaller and painted with the same care.', 'Every layer gets the same care.', ['d2c', 'b2b', 'edu', 'food'], ['layer', 'bundle', 'plans', 'tiers', 'surprise', 'unbox', 'gift', 'kids', 'detail'], [.5, .8, .6, .3], ['#221614', '#FAF2E6', '#D03B2E', '#2F6E5C', '#F9DAD5'], ['Syne', 'Manrope'], 'enso', 'Souvenir-shop kitsch. Use the nesting, not the costume.', 'Matryoshka_doll'],
+    ['tenali', 'l', 'Story · Tenali Raman', 'Tenali Raman’s wit', 'The court poet of Vijayanagara solved the king’s puzzles with sideways thinking and a joke, usually at the pompous courtier’s expense.', 'Solve it sideways, with a smile.', ['ai', 'edu', 'b2b', 'media'], ['clever', 'smart', 'solve', 'problem', 'witty', 'fun', 'india', 'puzzle', 'idea'], [.6, .7, .5, .3], ['#1E1B14', '#F7F0E1', '#E07A2F', '#2E6A7F', '#F9E0CC'], ['Syne', 'DM Sans'], 'truchet', 'Turban-and-moustache cartoons. Use the twist in the line.', 'Tenali_Ramakrishna'],
+    ['golem', 'l', 'Story · Jewish folklore', 'The golem', 'A clay figure brought to life by a word to protect a community, and the warning that a servant needs clear limits.', 'Powerful helpers need clear rules.', ['ai', 'b2b', 'hardware', 'fin'], ['ai', 'agent', 'automate', 'assistant', 'robot', 'safety', 'control', 'rules', 'trust'], [.5, .4, .7, .8], ['#1A1816', '#F3EFE7', '#A2593A', '#4A5D6E', '#EFDDD3'], ['Space Grotesk', 'DM Sans'], 'fractal', 'Monster-movie clay. Make it about the rules.', 'Golem'],
+  ];
+
+  MORE.push(...MORE2);
+  const WIKI = { fourier: 'Fourier_series', golden: 'Phyllotaxis', fractal: 'Fractal', voronoi: 'Voronoi_diagram', turing: 'Turing_pattern', moire: 'Wave_interference', chladni: 'Ernst_Chladni', truchet: 'Truchet_tiles', orbital: 'Kepler%27s_laws_of_planetary_motion', flow: 'Fluid_dynamics' };
+  Object.keys(P).forEach(k => Object.assign(P[k], { group: 's', gen: k, wiki: WIKI[k] }));
+  MORE.forEach(([k, group, field, name, law, rule, cats, kw, vec, pal, type, gen, never, wiki]) => {
+    P[k] = Object.assign({}, FAM[gen], { group, field, name, law, rule, cats, kw, vec, pal, type, gen, never, wiki,
+      pins: [`${name} art`, `${name} graphic design`, `${name.replace(/^The /, '')} inspired branding`, `${gen === 'field' ? 'colour field' : gen} pattern brand identity`] });
+  });
+  const KEYS = Object.keys(P);
+
+
+  // ---------- pattern generators, drawn from each principle's own equation ----------
+  const GEN = {
+    fourier(g, W, H, c, rnd) {
+      g.fillStyle = c.paper; g.fillRect(0, 0, W, H); g.lineCap = 'round';
+      const cols = [c.accent, c.accent2, c.ink, c.accent, c.accent2];
+      for (let k = 0; k < 7; k++) {
+        const hs = [1, 2, 3].map(n => [rnd() * 1.4 / n, n * (1 + rnd()), rnd() * 6.3]);
+        g.beginPath(); for (let x = -10; x <= W + 10; x += 4) { const u = x / W * 6.283; let y = 0; hs.forEach(([a, f, ph]) => y += a * Math.sin(u * f + ph)); y = H * (.12 + k * .126) + y * H * .07; x < -5 ? g.moveTo(x, y) : g.lineTo(x, y); }
+        g.strokeStyle = cols[k % cols.length]; g.globalAlpha = k % 3 === 2 ? .35 : .95; g.lineWidth = W * (k % 2 ? .012 : .022); g.stroke(); }
+      g.globalAlpha = 1; },
+    golden(g, W, H, c, rnd) {
+      g.fillStyle = c.paper; g.fillRect(0, 0, W, H); const N = 1000, cx = W * (.42 + rnd() * .16), cy = H * (.42 + rnd() * .16), s = W * .024;
+      for (let i = 0; i < N; i++) { const r = s * Math.sqrt(i), a = i * 2.39996; const x = cx + r * Math.cos(a), y = cy + r * Math.sin(a);
+        g.fillStyle = i % 21 === 0 ? c.ink : i % 13 === 0 ? c.accent2 : i % 34 < 17 ? c.accent : c.soft; g.beginPath(); g.arc(x, y, W * (.005 + .011 * Math.sqrt(i / N)), 0, 6.283); g.fill(); } },
+    fractal(g, W, H, c, rnd) {
+      g.fillStyle = c.paper; g.fillRect(0, 0, W, H); const lw = W * .012;
+      const split = (x, y, w, h, d) => { if (d > 4 || (d > 1 && rnd() < .3)) { const r = rnd(); g.fillStyle = r < .16 ? c.accent : r < .27 ? c.accent2 : r < .36 ? c.soft : c.paper; g.fillRect(x, y, w, h); g.strokeStyle = c.ink; g.lineWidth = lw; g.strokeRect(x, y, w, h); return; }
+        if (w > h ? rnd() < .8 : rnd() < .2) { const k = w * (rnd() < .5 ? .382 : .618); split(x, y, k, h, d + 1); split(x + k, y, w - k, h, d + 1); }
+        else { const k = h * (rnd() < .5 ? .382 : .618); split(x, y, w, k, d + 1); split(x, y + k, w, h - k, d + 1); } };
+      split(0, 0, W, H, 0); },
+    voronoi(g, W, H, c, rnd) {
+      const S = 2, w = Math.ceil(W / S), h = Math.ceil(H / S), n = 28, pts = Array.from({ length: n }, () => [rnd() * w, rnd() * h]);
+      const fills = pts.map((_, i) => i % 7 === 0 ? c.accent : i % 5 === 0 ? c.accent2 : i % 2 ? c.soft : c.paper), own = new Int16Array(w * h);
+      for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let b = 0, bd = 1e9; for (let i = 0; i < n; i++) { const dx = x - pts[i][0], dy = y - pts[i][1], d = dx * dx + dy * dy; if (d < bd) { bd = d; b = i; } } own[y * w + x] = b; }
+      for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const o = own[y * w + x]; const edge = (x && own[y * w + x - 1] !== o) || (y && own[(y - 1) * w + x] !== o); g.fillStyle = edge ? c.ink : fills[o]; g.fillRect(x * S, y * S, S, S); }
+      pts.forEach(([x, y], i) => { if (i % 3 === 0) { g.fillStyle = c.ink; g.beginPath(); g.arc(x * S, y * S, W * .007, 0, 6.283); g.fill(); } }); },
+    turing(g, W, H, c, rnd) {
+      const S = 2, w = Math.ceil(W / S), h = Math.ceil(H / S), K = 14, k = 6.283 / (W * .085), dirs = Array.from({ length: K }, () => { const a = rnd() * 6.283; return [Math.cos(a) * k, Math.sin(a) * k, rnd() * 6.283]; });
+      for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let v = 0; const px = x * S, py = y * S; for (const [a, b, ph] of dirs) v += Math.cos(a * px + b * py + ph);
+        v /= Math.sqrt(K); g.fillStyle = v > .35 ? c.accent : v > -.05 ? c.soft : v > -.45 ? c.paper : c.accent2; g.fillRect(x * S, y * S, S, S); } },
+    moire(g, W, H, c, rnd) {
+      const S = 2, A = [W * (.3 + rnd() * .1), H * (.4 + rnd() * .2)], B = [W * (.6 + rnd() * .1), H * (.45 + rnd() * .2)], k = 6.283 / (W * .045);
+      for (let y = 0; y < H; y += S) for (let x = 0; x < W; x += S) { const a = Math.sin(Math.hypot(x - A[0], y - A[1]) * k) > 0, b = Math.sin(Math.hypot(x - B[0], y - B[1]) * k) > 0;
+        g.fillStyle = a && b ? c.accent2 : a ? c.accent : b ? c.ink : c.paper; g.fillRect(x, y, S, S); } },
+    chladni(g, W, H, c, rnd) {
+      g.fillStyle = c.paper; g.fillRect(0, 0, W, H); const n = 2 + Math.floor(rnd() * 4), m = n + 1 + Math.floor(rnd() * 3);
+      for (let i = 0; i < 70000; i++) { const x = rnd(), y = rnd(), v = Math.cos(n * Math.PI * x) * Math.cos(m * Math.PI * y) - Math.cos(m * Math.PI * x) * Math.cos(n * Math.PI * y);
+        if (Math.abs(v) < .045) { g.fillStyle = rnd() < .12 ? c.accent : c.ink; g.globalAlpha = .55 + rnd() * .45; g.fillRect(x * W, y * H, W * .004, W * .004); } }
+      g.globalAlpha = 1; },
+    truchet(g, W, H, c, rnd) {
+      const N = 8, s = W / N; g.fillStyle = c.paper; g.fillRect(0, 0, W, H); g.lineWidth = s * .26; g.lineCap = 'butt';
+      for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) { const x = i * s, y = j * s, flip = rnd() < .5; if ((i + j) % 2) { g.fillStyle = c.soft; g.fillRect(x, y, s, s); }
+        g.strokeStyle = (i * 3 + j) % 5 === 0 ? c.accent2 : c.accent; g.beginPath();
+        if (flip) { g.arc(x, y, s / 2, 0, Math.PI / 2); g.moveTo(x + s, y + s / 2); g.arc(x + s, y + s, s / 2, -Math.PI / 2, -Math.PI, true); }
+        else { g.arc(x + s, y, s / 2, Math.PI / 2, Math.PI); g.moveTo(x + s / 2, y + s); g.arc(x, y + s, s / 2, 0, -Math.PI / 2, true); }
+        g.stroke(); } },
+    orbital(g, W, H, c, rnd) {
+      g.fillStyle = c.paper; g.fillRect(0, 0, W, H); const cx = W * .5, cy = H * .5; g.lineWidth = W * .004;
+      for (let i = 1; i <= 9; i++) { const a = W * .06 * i, e = .55 + rnd() * .3, rot = rnd() * .6 - .3; g.strokeStyle = i % 4 === 0 ? c.accent2 : c.ink; g.globalAlpha = .75; g.beginPath(); g.ellipse(cx + a * .25, cy, a, a * e, rot, 0, 6.283); g.stroke();
+        const t = rnd() * 6.283, x = cx + a * .25 + a * Math.cos(t) * Math.cos(rot) - a * e * Math.sin(t) * Math.sin(rot), y = cy + a * Math.cos(t) * Math.sin(rot) + a * e * Math.sin(t) * Math.cos(rot);
+        g.globalAlpha = 1; g.fillStyle = i % 3 === 0 ? c.accent2 : c.accent; g.beginPath(); g.arc(x, y, W * (.008 + rnd() * .016), 0, 6.283); g.fill(); }
+      g.fillStyle = c.accent; g.beginPath(); g.arc(cx, cy, W * .045, 0, 6.283); g.fill(); },
+    flow(g, W, H, c, rnd) {
+      g.fillStyle = c.paper; g.fillRect(0, 0, W, H); const f1 = 1 + rnd() * 2, f2 = 1 + rnd() * 2, p1 = rnd() * 6, p2 = rnd() * 6;
+      const ang = (x, y) => Math.sin(x / W * 6.283 * f1 + p1) * 1.4 + Math.cos(y / H * 6.283 * f2 + p2) * 1.1; g.lineCap = 'round';
+      for (let i = 0; i < 900; i++) { let x = rnd() * W, y = rnd() * H; g.beginPath(); g.moveTo(x, y);
+        for (let s = 0; s < 40; s++) { const a = ang(x, y); x += Math.cos(a) * W * .006; y += Math.sin(a) * W * .006; g.lineTo(x, y); }
+        g.strokeStyle = i % 9 === 0 ? c.accent2 : i % 3 === 0 ? c.accent : c.ink; g.globalAlpha = i % 3 === 0 ? .9 : .28; g.lineWidth = W * (i % 3 === 0 ? .004 : .0025); g.stroke(); }
+      g.globalAlpha = 1; },
+    field(g, W, H, c, rnd) {
+      g.fillStyle = c.paper; g.fillRect(0, 0, W, H); const cols = [c.accent, c.accent2, c.soft], n = 2 + Math.floor(rnd() * 2), m = W * .07;
+      let y = m; const hs = Array.from({ length: n }, () => .6 + rnd()); const tot = hs.reduce((a, b) => a + b, 0);
+      hs.forEach((h, i) => { const hh = (H - m * (n + 1)) * h / tot; g.save(); g.filter = `blur(${W * .012}px)`; g.fillStyle = cols[i % 3]; g.globalAlpha = .92; g.fillRect(m, y, W - 2 * m, hh); g.restore(); y += hh + m; });
+      g.globalAlpha = 1; },
+    stripes(g, W, H, c, rnd) {
+      const S = 2, k1 = 6.283 / (W * (.35 + rnd() * .3)), k2 = 6.283 / (W * .035), amp = W * (.04 + rnd() * .05), ph = rnd() * 6;
+      for (let y = 0; y < H; y += S) for (let x = 0; x < W; x += S) { const yy = y + amp * Math.sin(x * k1 + ph) * Math.sin(y / H * 3.14);
+        const v = Math.sin(yy * k2); g.fillStyle = v > .15 ? c.ink : v > -.15 ? (Math.sin(x * k1 * .5) > .6 ? c.accent : c.paper) : c.paper; g.fillRect(x, y, S, S); } },
+    kintsugi(g, W, H, c, rnd) {
+      g.fillStyle = c.paper; g.fillRect(0, 0, W, H);
+      for (let i = 0; i < 2500; i++) { g.fillStyle = rnd() < .5 ? c.soft : c.paper; g.globalAlpha = .5; g.fillRect(rnd() * W, rnd() * H, W * .01, W * .01); }
+      g.globalAlpha = 1; g.lineCap = 'round'; g.lineJoin = 'round';
+      const crack = (x, y, a, len, w, d) => { g.beginPath(); g.moveTo(x, y); for (let s = 0; s < len; s++) { a += (rnd() - .5) * .6; x += Math.cos(a) * W * .012; y += Math.sin(a) * W * .012; g.lineTo(x, y);
+          if (d < 3 && rnd() < .05) { g.strokeStyle = c.accent; g.lineWidth = w; g.stroke(); crack(x, y, a + (rnd() < .5 ? 1 : -1) * (.5 + rnd() * .6), len * .5, w * .6, d + 1); g.beginPath(); g.moveTo(x, y); } }
+        g.strokeStyle = c.accent; g.lineWidth = w; g.stroke(); };
+      g.shadowColor = 'rgba(0,0,0,.25)'; g.shadowBlur = W * .006; crack(0, H * (.3 + rnd() * .4), -.1 + rnd() * .2, 95, W * .014, 0); crack(W * rnd(), 0, 1.4 + rnd() * .3, 60, W * .01, 1); g.shadowBlur = 0; },
+    enso(g, W, H, c, rnd) {
+      g.fillStyle = c.paper; g.fillRect(0, 0, W, H); const cx = W * .5, cy = H * .5, R = W * .32, a0 = rnd() * 6.283, sweep = 5.3 + rnd() * .7;
+      for (let b = 0; b < 26; b++) { g.beginPath(); const off = (b - 13) * W * .0016; for (let t = 0; t <= 1; t += .004) { const a = a0 + t * sweep, r = R + off + Math.sin(t * 9 + b) * W * .002; const x = cx + r * Math.cos(a), y = cy + r * Math.sin(a); t === 0 ? g.moveTo(x, y) : g.lineTo(x, y); }
+        g.strokeStyle = c.ink; g.globalAlpha = .16 + .5 * (1 - Math.abs(b - 13) / 13) * (rnd() * .5 + .5); g.lineWidth = W * .004; g.stroke(); }
+      g.globalAlpha = 1; g.fillStyle = c.accent; g.fillRect(W * .8, H * .8, W * .07, W * .07); },
+    dots(g, W, H, c, rnd) {
+      g.fillStyle = c.accent; g.fillRect(0, 0, W, H); const N = 11, s = W / N, ph = rnd() * 6;
+      for (let j = 0; j <= N; j++) for (let i = 0; i <= N; i++) { const x = (i + (j % 2) * .5) * s, y = j * s * .9, r = s * (.16 + .26 * (.5 + .5 * Math.sin(i * .7 + j * .5 + ph)));
+        g.fillStyle = (i * 7 + j * 3) % 17 === 0 ? c.ink : (i + j) % 6 === 0 ? c.accent2 : c.paper; g.beginPath(); g.arc(x, y, r, 0, 6.283); g.fill(); } }
+  };
+  const cache = {};
+  function pattern(key, c, seed, size) {
+    const id = [key, c.paper, c.ink, c.accent, c.accent2, seed, size].join('|'); if (cache[id]) return cache[id];
+    const cv = document.createElement('canvas'); cv.width = cv.height = size; const g = cv.getContext('2d'); GEN[P[key].gen || key](g, size, size, c, seeded(seed + key));
+    return cache[id] = cv.toDataURL('image/png'); }
+
+  // ---------- marks: a monogram on the principle's own shape ----------
+  function mark(k, c, letter, size, onDark) {
+    const fg = onDark ? c.paper : c.ink, ac = c.accent, L = esc(letter), F = `font-family:'${P[k].type[0]}',system-ui;font-weight:700`;
+    const t = (x, y, s, col) => `<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central" style="${F};font-size:${s}px" fill="${col}">${L}</text>`;
+    const shapes = {
+      wave: `<path d="M8 60 C 28 20, 48 20, 60 60 S 92 100, 112 60" stroke="${ac}" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M8 78 C 28 48, 48 48, 60 78 S 92 108, 112 78" stroke="${fg}" stroke-width="6" fill="none" stroke-linecap="round" opacity=".5"/>`,
+      seed: Array.from({ length: 60 }, (_, i) => { const r = 6.5 * Math.sqrt(i), a = i * 2.39996; return `<circle cx="${(60 + r * Math.cos(a)).toFixed(1)}" cy="${(60 + r * Math.sin(a)).toFixed(1)}" r="${(1.5 + i / 18).toFixed(1)}" fill="${i % 5 ? ac : fg}"/>`; }).join(''),
+      grid: `<rect x="10" y="10" width="100" height="100" fill="none" stroke="${fg}" stroke-width="7"/><rect x="10" y="10" width="62" height="62" fill="${ac}"/><path d="M72 10V110M10 72H110M72 48H110" stroke="${fg}" stroke-width="7"/>`,
+      cell: `<path d="M60 8 104 34 98 88 52 112 14 82 18 30Z" fill="${ac}"/><path d="M60 8 58 56 104 34M58 56 52 112M58 56 14 82" stroke="${fg}" stroke-width="5" fill="none"/>`,
+      blob: `<path d="M60 10c22 0 30 18 44 26s12 30 0 44-22 30-44 30-34-14-42-30S4 50 16 36 38 10 60 10Z" fill="${ac}"/>` + t(60, 62, 56, onDark ? c.ink : c.paper),
+      rings: `<circle cx="44" cy="60" r="34" fill="none" stroke="${fg}" stroke-width="8"/><circle cx="76" cy="60" r="34" fill="none" stroke="${ac}" stroke-width="8"/><path d="M60 30a34 34 0 0 1 0 60a34 34 0 0 1 0-60Z" fill="${ac}"/>`,
+      figure: `<rect x="10" y="10" width="100" height="100" rx="8" fill="none" stroke="${fg}" stroke-width="4"/><path d="M10 60Q60 20 110 60Q60 100 10 60ZM60 10Q100 60 60 110Q20 60 60 10Z" fill="none" stroke="${ac}" stroke-width="6"/>`,
+      tile: `<rect x="10" y="10" width="100" height="100" rx="10" fill="${c.soft}"/><path d="M10 60A50 50 0 0 0 60 10M60 110A50 50 0 0 1 110 60" stroke="${ac}" stroke-width="18" fill="none"/>`,
+      orbit: `<ellipse cx="60" cy="60" rx="52" ry="26" transform="rotate(-24 60 60)" fill="none" stroke="${fg}" stroke-width="5"/><circle cx="60" cy="60" r="22" fill="${ac}"/><circle cx="104" cy="40" r="7" fill="${fg}"/>`,
+      field: `<rect x="14" y="14" width="92" height="52" rx="6" fill="${ac}"/><rect x="14" y="72" width="92" height="34" rx="6" fill="${c.accent2}" opacity=".85"/>`,
+      stripes: `<defs><clipPath id="cl${k}"><circle cx="60" cy="60" r="50"/></clipPath></defs><g clip-path="url(#cl${k})">${[0, 1, 2, 3, 4, 5, 6].map(i => `<path d="M0 ${18 + i * 14} Q 60 ${4 + i * 14 + (i % 2 ? 10 : -4)} 120 ${18 + i * 14}" stroke="${i === 3 ? ac : fg}" stroke-width="7" fill="none"/>`).join('')}</g>`,
+      crack: `<circle cx="60" cy="60" r="48" fill="${onDark ? c.ink : c.soft}" stroke="${fg}" stroke-width="4"/><path d="M14 52 L40 58 L52 44 L70 66 L84 56 L106 64M52 44 L56 24" stroke="${ac}" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+      enso: `<path d="M86 22 A44 44 0 1 0 104 52" stroke="${fg}" stroke-width="13" fill="none" stroke-linecap="round"/><rect x="92" y="88" width="14" height="14" fill="${ac}"/>`,
+      dots: [0, 1, 2].map(j => [0, 1, 2].map(i => `<circle cx="${24 + i * 36}" cy="${24 + j * 36}" r="${i === 2 && j === 0 ? 15 : 11}" fill="${i === 2 && j === 0 ? ac : fg}"/>`).join('')).join(''),
+      stream: [0, 1, 2, 3, 4].map(i => `<path d="M8 ${34 + i * 13} C 40 ${14 + i * 13}, 76 ${58 + i * 13}, 112 ${30 + i * 13}" stroke="${i === 2 ? ac : fg}" stroke-width="${i === 2 ? 9 : 4}" fill="none" stroke-linecap="round" opacity="${i === 2 ? 1 : .55}"/>`).join('')
+    };
+    return `<svg viewBox="0 0 120 120" width="${size}" height="${size}" aria-hidden="true">${shapes[P[k].mark]}</svg>`;
+  }
+
+  // ---------- scoring, with the reasons kept ----------
+  const CATNAME = { ai: 'AI and developer tools', b2b: 'B2B and SaaS', fin: 'fintech and money', d2c: 'D2C and consumer products', food: 'food and drink', beauty: 'beauty and fashion', health: 'health and wellness', edu: 'learning, kids and games', mobility: 'travel, mobility and logistics', community: 'community and creator brands', media: 'music, media and audio', hardware: 'hardware and devices' };
+  const FEEL = [['calm', 'energetic'], ['cool', 'warm'], ['organic', 'precise'], ['playful', 'serious']];
+  const STOP = new Set('the and for with that this from your their our into about make makes help helps lets them they you are was can will who what when where which while more most very just like than then also its it is be to of in on at by or a an as we us'.split(' '));
+  function score(k, d) {
+    const p = P[k], words = [...new Set((d.w + ' ' + d.n + ' ' + (d.o || '') + ' ' + (d.g || '')).toLowerCase().split(/[^a-z]+/).filter(w => w.length > 2 && !STOP.has(w)))];
+    const v = [d.e, d.t, d.f, d.r].map(x => x / 100), why = []; let s = 0;
+    const ci = p.cats.indexOf(d.c); if (ci >= 0) { s += 3 - ci * .4; why.push(`it’s a natural fit for ${CATNAME[d.c]}`); }
+    const hits = words.filter(w => p.kw.some(x => w === x || (w.length > 4 && x.length > 3 && (w.startsWith(x) || x.startsWith(w)))));
+    s += hits.length * 2.2; if (hits.length) why.push(`your words “${hits.slice(0, 3).join('”, “')}” are what this idea is about`);
+    const dist = p.vec.map((x, i) => Math.abs(x - v[i])); s -= dist.reduce((a, b) => a + b, 0) * 1.6;
+    const close = dist.map((x, i) => [x, i]).filter(([x, i]) => x < .2 && Math.abs(v[i] - .5) > .08).map(([, i]) => FEEL[i][v[i] < .5 ? 0 : 1]);
+    if (close.length) why.push(`it already feels ${close.slice(0, 2).join(' and ')}, as you asked`);
+    if (!why.length) why.push('it pulls against your sliders, which is sometimes exactly what makes a brand stand out');
+    return { k, s, why };
+  }
+  function rankAll(d) {
+    // a little seeded jitter, so each new run surfaces different but still fitting roots
+    const all = KEYS.map(k => { const x = score(k, d); x.s += seeded(d.v + ':' + k)() * 1.4; return x; }).sort((a, b) => b.s - a.s), out = [], used = {};
+    // keep variety: no two neighbours from the same pattern family until everything has had a turn
+    while (all.length) { const i = all.findIndex(x => !used[P[x.k].gen]); const x = all.splice(i < 0 ? 0 : i, 1)[0]; out.push(x); used[P[x.k].gen] = 1; if (Object.keys(used).length >= Object.keys(FAM).length) for (const g in used) delete used[g]; }
+    pair(out, d);
+    return out;
+  }
+  // every root gets a second voice from a different world: science with a story, a painting with a phenomenon
+  function pair(list, d) {
+    const scored = KEYS.map(k => score(k, d)).sort((a, b) => b.s - a.s), taken = new Set();
+    list.forEach((x, i) => {
+      const near = new Set(list.slice(Math.max(0, i - 3), i + 4).map(z => z.k));
+      const r = P[x.k], pool = scored.filter(y => !near.has(y.k) && P[y.k].group !== r.group && P[y.k].gen !== r.gen && !taken.has(y.k)).slice(0, 12);
+      const y = pool[Math.floor(seeded(d.v + '|' + x.k)() * pool.length)] || scored.find(y => y.k !== x.k);
+      x.m = y.k; x.mwhy = y.why; taken.add(y.k);
+    });
+  }
+  const partner = k => { const x = RANK.find(x => x.k === k); return x ? x.m : null; };
+  // warmth pulls the accents toward orange or blue; energy sets their saturation
+  const lean = (hex, warm, ds) => { const [h, s, l] = hex2hsl(hex), tgt = warm >= 0 ? 28 : 215, amt = Math.abs(warm) * .22;
+    const diff = ((tgt - h + 540) % 360) - 180; return hsl2hex(h + diff * amt, s * ds, l); };
+  function colours(k, d, m) {
+    const [ink, paper, accent, a2, soft] = P[k].pal, accent2 = m ? P[m].pal[2] : a2, warm = (d.t - 50) / 50, ds = .8 + d.e / 100 * .35;
+    const c = { ink, paper, accent: lean(accent, warm, ds), accent2: lean(accent2, warm, ds), soft: lean(soft, warm * .6, 1) };
+    if (d.s !== 'dark') return c;
+    const [h, s2, l] = hex2hsl(ink);
+    return Object.assign({}, c, { ink: paper, paper: ink, soft: hsl2hex(h, s2, Math.min(l + .12, .35)) });
+  }
+
+  // ---------- soundboard: every point says why ----------
+  const lvl = (x, a, b) => x > 62 ? b : x < 38 ? a : `between ${a} and ${b}`;
+  function soundboard(k, d, c) {
+    const p = P[k], loud = d.e > 66 ? 'loud: let the pattern take whole surfaces, the website hero, the box, the tote' : d.e < 34 ? 'quiet: the pattern on a tenth of any surface at most, as an edge or a reveal' : 'measured: one big moment per surface, everything else plain';
+    const voice = d.r > 62 ? 'Serious enough that a bank would trust it: tight corners, steady type.' : d.r < 38 ? 'Playful: rounder corners, type a little bigger than feels safe.' : 'Friendly but sure: rounded corners, firm type.';
+    const rows = [
+      ['The rule', `Can every asset you make next year be built from “${p.rule}” If a designer can’t, the rule is too vague. Write yours before you brief anyone.`, 'An identity lasts when anyone on the team can explain it in one sentence and check work against it.'],
+      ['Why it’s yours', `${p.law} Now find the moment in ${d.n} where this actually happens. That is where the identity should be loudest.`, 'A borrowed idea only works when it describes something your product really does.'],
+      ['How loud', `The identity should be ${loud}.`, `You set energy at ${d.e} of 100 (${lvl(d.e, 'calm', 'energetic')}).`],
+      ['Colour roles', `Ink ${c.ink} for words, paper ${c.paper} for space, ${c.accent} as the one accent people remember, ${c.accent2} only as a signal: new, sale, alert. If a colour has no job, cut it.`, `Warmth at ${d.t} pulled the accents ${d.t > 55 ? 'towards orange' : d.t < 45 ? 'towards blue' : 'nowhere'}; energy at ${d.e} set how saturated they are.`],
+      ['Type voice', `${p.type[0]} for headlines, ${p.type[1]} for everything you read. ${voice}`, `You set tone at ${d.r} (${lvl(d.r, 'playful', 'serious')}); the pair suits ${p.name.toLowerCase()}.`],
+      ['Shape and motion', `${p.shape} ${p.motion}`, `Both come from the root, so the brand moves the way the product works.`],
+      ['Photography', p.photo, d.f < 40 ? 'You asked for organic, so keep it real and textured.' : d.f > 60 ? 'You asked for precise, so keep it clean, lit and composed.' : 'Halfway between organic and precise: real subjects, careful light.'],
+      ['The tests', 'Shrink the mark to 16 pixels: still yours? Print it in black and white: does it hold? Cover the name: would a customer still know it’s you?', 'These are the three places identities usually break: favicons, photocopies and competitors’ shelves.'],
+      ['What it must never become', p.never, 'The fastest way to lose a good idea is the cliché next to it.']
+    ];
+    const m = partner(k);
+    if (m) rows.splice(2, 0, ['The twist', `${P[m].name} (${GROUP[P[m].group].toLowerCase()}) is the second voice: “${P[m].rule}” Let it lead the photography, the tone of the copy and the signal colour, ${c.accent2}. The root still decides the shapes.`, 'One root keeps an identity coherent. A second source from a different world keeps it from looking like everyone else in your category.']);
+    if (d.o) rows.unshift(['Keep in mind', `“${d.o}” Read every point below against this line. If a choice fights it, the line wins.`, 'You told me this matters, so it outranks anything the page suggests.']);
+    return rows;
+  }
+
+  // ---------- copy for the mockups, per kind of brand ----------
+  const CC = {
+    ai: { cta: 'Start building', alt: 'Read the docs', app: [['Agents live', '4'], ['Calls today', '1,280']], unit: 'Developer kit', nav: ['Product', 'Docs', 'Pricing'] },
+    b2b: { cta: 'Book a demo', alt: 'See how it works', app: [['Tasks done', '18'], ['Hours saved', '6.5']], unit: 'Starter kit', nav: ['Product', 'Customers', 'Pricing'] },
+    fin: { cta: 'Open an account', alt: 'See the fees', app: [['Saved this month', '₹8,400'], ['Next payment', '3 Dec']], unit: 'Welcome kit', nav: ['Accounts', 'Security', 'Pricing'] },
+    d2c: { cta: 'Shop now', alt: 'Find your fit', app: [['Your order', 'On its way'], ['Reorder in', '9 days']], unit: 'Edition 01', nav: ['Shop', 'Our story', 'Journal'] },
+    food: { cta: 'Order now', alt: 'See the menu', app: [['Tonight', 'Ready in 20 min'], ['In season', '12 dishes']], unit: 'Batch 01', nav: ['Menu', 'How it works', 'Gift'] },
+    beauty: { cta: 'Find yours', alt: 'Take the quiz', app: [['Morning routine', '3 steps'], ['Skin today', 'Calm']], unit: 'Edition 01', nav: ['Shop', 'Routines', 'Ingredients'] },
+    health: { cta: 'Start free', alt: 'How it works', app: [['Day streak', '12'], ['Minutes today', '24']], unit: 'Starter kit', nav: ['Programs', 'Science', 'Pricing'] },
+    edu: { cta: 'Start learning', alt: 'Try a lesson', app: [['Streak', '7 days'], ['Next up', 'Lesson 4']], unit: 'Learner kit', nav: ['Courses', 'For schools', 'Pricing'] },
+    mobility: { cta: 'Plan a trip', alt: 'See routes', app: [['Arriving', '4 min'], ['On time', '98%']], unit: 'Travel kit', nav: ['Routes', 'Business', 'Help'] },
+    community: { cta: 'Join free', alt: 'See what’s on', app: [['New posts', '23'], ['This week', '3 events']], unit: 'Member kit', nav: ['Community', 'Events', 'About'] },
+    media: { cta: 'Listen now', alt: 'Browse', app: [['Now playing', 'Episode 12'], ['Saved', '48']], unit: 'Edition 01', nav: ['Listen', 'Shows', 'About'] },
+    hardware: { cta: 'Pre-order', alt: 'See the specs', app: [['Battery', '86%'], ['Connected', '2 devices']], unit: 'Edition 01', nav: ['Product', 'Specs', 'Support'] }
+  };
+  function promise(d) {
+    if (d.g) return d.g.replace(/[.!\s]+$/, '');
+    let w = d.w.replace(/^(it\s+|we\s+)?(helps?|lets?|allows?|enables?)\s+/i, '').replace(/^(you|people|users)\s+/i, '');
+    w = w.charAt(0).toUpperCase() + w.slice(1); if (w.length > 64) w = w.slice(0, 64).replace(/\s+\S*$/, '') + '…'; return w.replace(/[.!\s]+$/, '');
+  }
+
+  // ---------- realistic mockups ----------
+  const NOISE = `url("data:image/svg+xml;utf8,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>')}")`;
+  function mocks(k, d, c, pat) {
+    const p = P[k], dark = d.s === 'dark', N = esc(d.n), L = (d.n.trim()[0] || 'B').toUpperCase(), cc = CC[d.c] || CC.d2c, pr = esc(promise(d));
+    const dom = d.n.toLowerCase().replace(/[^a-z0-9]+/g, '') || 'brand', sub = esc(`${d.n} ${d.w.replace(/[.!\s]+$/, '')}.`);
+    const rad = d.r < 40 ? 18 : d.r > 60 ? 4 : 10, disp = `'${p.type[0]}',system-ui`, body = `'${p.type[1]}',system-ui`;
+    const css = `--ink:${c.ink};--paper:${c.paper};--ac:${c.accent};--ac2:${c.accent2};--soft:${c.soft};--rad:${rad}px;--disp:${disp};--body:${body};--pat:url(${pat});--noise:${NOISE}`;
+    const lock = (s, onDark) => `<span class="lock">${mark(k, c, L, s, onDark)}<b style="font-size:${s * .62}px">${N}</b></span>`;
+    const fab = dark ? c.ink : '#f1ede4';
+    const web = `<figure class="mk mk-web"><div class="win"><div class="browser"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>🔒 ${dom}.com</span></div>
+      <div class="site"><nav>${lock(24)}${cc.nav.map(x => `<span>${x}</span>`).join('')}<em>${cc.cta}</em></nav>
+      <div class="hero"><div><h3>${pr}.</h3><p>${sub}</p><div class="ctas"><em>${cc.cta}</em><u>${cc.alt} →</u></div></div><div class="art" style="background-image:var(--pat)"></div></div></div></div><figcaption>Website</figcaption></figure>`;
+    const phone = `<figure class="mk mk-phone"><div class="stage"><div class="phone"><i class="btn b1"></i><i class="btn b2"></i><i class="btn b3"></i><div class="scr"><div class="status"><b>9:41</b><span class="island"></span><span class="sig">▂▄▆ ▭</span></div><div class="app"><div class="top">${lock(20)}<i></i></div>
+      <div class="card" style="background-image:var(--pat)"><span>${esc(p.name)}</span></div><h4>${pr}</h4>
+      <div class="row">${cc.app.map(([a, b]) => `<span><small>${a}</small><b>${b}</b></span>`).join('')}</div><em>${cc.cta}</em><div class="home"></div></div></div></div></div><figcaption>App</figcaption></figure>`;
+    const ig = `<figure class="mk mk-ig"><div class="igf"><div class="igh"><span class="av">${mark(k, c, L, 22, false)}</span><b>${dom}</b><span class="more">•••</span></div>
+      <div class="post" style="background-image:var(--pat)"><div class="cap"><small>New from ${N}</small><b>${pr}.</b></div></div>
+      <div class="igb"><span>♡ 💬 ↗</span><span>🔖</span></div><p><b>${dom}</b> ${pr}. ${cc.cta} at ${dom}.com</p></div><figcaption>Instagram post</figcaption></figure>`;
+    const story = `<figure class="mk mk-story"><div class="stage"><div class="story"><div class="bars"><i></i><i></i><i></i></div><div class="sh">${lock(16)}</div><div class="pat" style="background-image:var(--pat)"></div><b>${pr}.</b><em>${cc.cta}</em></div></div><figcaption>Story</figcaption></figure>`;
+    const li = `<figure class="mk mk-li"><div class="lip"><div class="banner"><div class="pat" style="background-image:var(--pat)"></div><div class="txt"><b>${pr}.</b></div></div><div class="avatar">${mark(k, c, L, 54, false)}</div>
+      <div class="lin"><b>${N}</b><span>${pr} · ${esc(CATNAME[d.c] ? CATNAME[d.c].replace(/^./, m => m.toUpperCase()) : '')}</span><em>+ Follow</em></div></div><figcaption>LinkedIn page</figcaption></figure>`;
+    const sig = `<svg class="sig" viewBox="0 0 160 40" aria-hidden="true"><path d="M6 30c10-22 18-24 20-10s-6 14 0 2 12-18 16-6-4 14 4 4 10-10 14-2 4 8 12 0 10-14 16-4 2 10 10 2 14-10 22-6 10 6 30-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>`;
+    // real product photos (Unsplash), printed on with multiply so the folds, grain and light show through
+    const cP = dark ? Object.assign({}, c, { ink: c.paper, paper: c.ink }) : c, INK = cP.ink;
+    const MK = (x, y, s) => `<g transform="translate(${x} ${y})">${mark(k, cP, L, s, false)}</g>`;
+    const TX = (x, y, s, t, w, ls) => `<text x="${x}" y="${y}" text-anchor="middle" fill="${INK}" style="font-family:var(--disp);font-weight:${w || 700};font-size:${s}px;letter-spacing:${ls || 0}em">${t}</text>`;
+    const AF = (p, u, v, w, h) => `matrix(${(u[0] / w).toFixed(4)} ${(u[1] / w).toFixed(4)} ${(v[0] / h).toFixed(4)} ${(v[1] / h).toFixed(4)} ${p[0]} ${p[1]})`;
+    const PAT = (x, y, w, h, id) => `<clipPath id="${id}${k}"><rect x="${x}" y="${y}" width="${w}" height="${h}"/></clipPath><image href="${pat}" x="${x}" y="${y}" width="${Math.max(w, h)}" height="${Math.max(w, h)}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${id}${k})"/>`;
+    const PHOTO = (img, W, H, cls, cap, layers) => `<figure class="mk ${cls} real"><div class="photo"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${cap}"><image href="img/mock/${img}.webp" width="${W}" height="${H}"/><g class="ink">${layers}</g></svg></div><figcaption>${cap}</figcaption></figure>`;
+    const short = pr.length > 34 ? pr.slice(0, 34).replace(/\s+\S*$/, '') + '…' : pr;
+    // Hooli Box 3, Gavin Belson Signature Edition: a slim black appliance, signed in silver across the lid
+    const g3 = `b3${k}`, SIG = (x, y, s) => `<path transform="translate(${x} ${y}) scale(${s})" d="M6 30c10-22 18-24 20-10s-6 14 0 2 12-18 16-6-4 14 4 4 10-10 14-2 4 8 12 0 10-14 16-4 2 10 10 2 14-10 22-6 10 6 30-4" fill="none" stroke="url(#${g3}s)" stroke-width="${2.4 / s}" stroke-linecap="round" stroke-linejoin="round"/>`;
+    const SV = (x, y, s, t, ls, a) => `<text x="${x}" y="${y}" text-anchor="${a || 'middle'}" fill="#c9c9cc" style="font-family:var(--body);font-weight:600;font-size:${s}px;letter-spacing:${ls || 0}em">${t}</text>`;
+    const vents = Array.from({ length: 14 }, (_, i) => `<rect x="${24 + i * 9}" y="18" width="4" height="34" rx="2" fill="#050506"/>`).join('');
+    const pack = d.p === 'box' ? `<figure class="mk mk-box real"><div class="photo"><svg viewBox="110 75 720 480" role="img" aria-label="${N} Box III, Signature Edition"><defs>
+      <radialGradient id="${g3}bg" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#f4f2ee"/><stop offset="1" stop-color="#d9d6cf"/></radialGradient>
+      <linearGradient id="${g3}t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b2b2e"/><stop offset=".55" stop-color="#1a1a1c"/><stop offset="1" stop-color="#121213"/></linearGradient>
+      <linearGradient id="${g3}f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c1c1e"/><stop offset="1" stop-color="#0d0d0e"/></linearGradient>
+      <linearGradient id="${g3}s" x1="0" x2="1"><stop offset="0" stop-color="#8e8e93"/><stop offset=".45" stop-color="#f2f2f4"/><stop offset="1" stop-color="#a1a1a6"/></linearGradient>
+      <radialGradient id="${g3}sh"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs>
+      <rect width="900" height="600" fill="url(#${g3}bg)"/><ellipse cx="465" cy="405" rx="350" ry="50" fill="url(#${g3}sh)"/>
+      <path d="M150 270 L150 340 L330 420 L330 350Z" fill="#0a0a0b"/>
+      <g transform="${AF([330, 350], [440, -70], [0, 70], 440, 70)}"><rect width="440" height="70" fill="url(#${g3}f)"/>${vents}<circle cx="168" cy="35" r="3.2" fill="${c.accent}"/><g transform="translate(300 16) scale(.38)">${mark(k, Object.assign({}, c, { ink: '#e6e6e8', paper: '#141415' }), L, 100, true)}</g>${SV(346, 41, 15, N, .04, 'start')}</g>
+      <g transform="${AF([150, 270], [440, -70], [180, 80], 440, 180)}"><rect width="440" height="180" fill="url(#${g3}t)"/><rect x="10" y="10" width="420" height="160" fill="none" stroke="#3a3a3d" stroke-width="1"/>
+        ${SV(220, 36, 12, 'BOX III', .5)}<text x="220" y="116" text-anchor="middle" fill="url(#${g3}s)" transform="rotate(-4 220 100)" style="font-family:'Mrs Saint Delafield',cursive;font-size:72px">${N}</text>${SV(220, 154, 11, 'SIGNATURE EDITION', .42)}</g>
+      <path d="M150 270 L590 200 L770 280" fill="none" stroke="#4a4a4e" stroke-width="1.2"/><path d="M330 350 L770 280" stroke="#56565a" stroke-width="1.4"/>
+      </svg></div><figcaption>Box III, Gavin Belson Signature Edition style</figcaption></figure>`
+      : d.p === 'bottle' ? PHOTO('bottle', 900, 767, 'mk-bottle', 'Bottle',
+        `<g class="label"><rect x="546" y="372" width="214" height="176" fill="${cP.paper}"/>${PAT(546, 372, 214, 34, 'bl')}${MK(625, 418, 56)}${TX(653, 500, 24, N)}${TX(653, 524, 11, '250 ml', 500, .2)}<rect x="546" y="372" width="214" height="176" fill="url(#bs${k})"/></g><defs><linearGradient id="bs${k}" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset=".2" stop-color="#000" stop-opacity="0"/><stop offset=".35" stop-color="#fff" stop-opacity=".25"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset=".85" stop-color="#000" stop-opacity=".08"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></linearGradient></defs>`)
+      : d.p === 'pouch' ? PHOTO('pouch', 900, 600, 'mk-pouch', 'Pouch',
+        `<g transform="${AF([262, 104], [288, -54], [70, 448], 290, 450)}">${PAT(0, 46, 290, 70, 'pp')}${MK(100, 170, 90)}${TX(145, 312, 34, N)}${TX(145, 340, 13, short, 400)}${TX(145, 410, 13, '500 g', 600, .2)}</g>`) : '';
+    const tote = PHOTO('tote', 900, 600, 'mk-tote', 'Tote', `${MK(386, 262, 146)}${TX(459, 452, 34, N)}`);
+    const tee = PHOTO('tee', 900, 676, 'mk-tee', 'Tee', `${MK(412, 238, 66)}${TX(445, 330, 17, N)}`);
+    const mug = PHOTO('mug', 900, 600, 'mk-mug', 'Mug', `${MK(418, 200, 100)}${TX(468, 350, 26, N)}`);
+    const stick = `<figure class="mk mk-stick"><div class="stage"><div class="sheet"><span class="s1">${mark(k, c, L, 58, false)}</span><span class="s2" style="background-image:var(--pat)"></span><span class="s3">${N}</span><span class="s4">${mark(k, c, L, 38, true)}</span></div></div><figcaption>Stickers</figcaption></figure>`;
+    // card faces traced on the photo: back (pattern) on the left stack, front on the right
+    const card = PHOTO('card', 900, 600, 'mk-card', 'Business card',
+      `<g transform="${AF([130, 236], [254, -128], [93, 124], 350, 200)}">${PAT(0, 0, 350, 200, 'cb')}<circle cx="175" cy="100" r="44" fill="${cP.paper}"/>${MK(145, 70, 60)}</g>` +
+      `<g transform="${AF([351, 332], [251, -146], [107, 138], 350, 200)}">${MK(28, 26, 40)}${TX(76, 54, 24, N).replace('text-anchor="middle"', 'text-anchor="start"')}<g style="font-family:var(--body)" fill="${INK}"><text x="28" y="132" font-size="16" font-weight="700">Your name</text><text x="28" y="152" font-size="13">Founder</text><text x="28" y="176" font-size="12">hello@${dom}.com</text></g><rect x="300" y="26" width="22" height="22" fill="${c.accent}" opacity=".85"/></g>`);
+    return `<div class="mocks" style="${css}">${web}${phone}${ig}${story}${li}${pack}${tote}${tee}${mug}${stick}${card}</div>`;
+  }
+
+  // ---------- the brief ----------
+  function brief(k, d, c) {
+    const p = P[k];
+    return [`DESIGN BRIEF: ${d.n}`, ``, `What it does: ${d.n} ${d.w}.`, `Promise: ${promise(d)}.`, ...(d.o ? [`Keep in mind: ${d.o}`] : []),
+      `Feel: ${lvl(d.e, 'calm', 'energetic')}, ${lvl(d.t, 'cool', 'warm')}, ${lvl(d.f, 'organic', 'precise')}, ${lvl(d.r, 'playful', 'serious')}.`,
+      ``, `THE ROOT: ${p.name} (${p.field})`, p.law, `The rule: ${p.rule}`, ...(partner(k) ? [``, `THE TWIST: ${P[partner(k)].name} (${P[partner(k)].field})`, P[partner(k)].law, `Its voice: ${P[partner(k)].rule}`] : []), `Why this direction: ${(RANK.find(x => x.k === k) || score(k, d)).why.join('; ')}.`, ``,
+      `PALETTE`, `Ink ${c.ink} · Paper ${c.paper} · Accent ${c.accent} · Signal ${c.accent2} · Soft ${c.soft}`, ``,
+      `TYPE`, `${p.type[0]} for display, ${p.type[1]} for text.`, ``,
+      `SHAPE AND MOTION`, p.shape, p.motion, ``, `PHOTOGRAPHY`, p.photo, ``, `NEVER`, p.never, ``,
+      `DELIVERABLES`, `Logo and mark, a pattern system built from the rule, colour and type specs, website hero, app screens, social templates${d.p !== 'none' ? ', ' + d.p + ' packaging' : ''}, merch (tote, tee, mug, stickers, cards).`, ``,
+      `PROMPT FOR AN IMAGE MODEL`, `Brand identity moodboard for "${d.n}", inspired by ${p.name.toLowerCase()} (${p.field.toLowerCase()})${partner(k) ? ' with a touch of ' + P[partner(k)].name.toLowerCase() : ''}: ${p.shape.toLowerCase()} Colours ${c.ink}, ${c.paper}, ${c.accent}, ${c.accent2}. ${p.photo}${d.o ? ' Keep in mind: ' + d.o + '.' : ''} Clean editorial layout, high detail, no text artefacts.`
+    ].join('\n');
+  }
+
+  // ---------- render ----------
+  function pairWhy(p, q, d) {
+    const v = [d.e, d.t, d.f, d.r], axis = FEEL.map((f, i) => [f, Math.abs(p.vec[i] - q.vec[i])]).sort((a, b) => b[1] - a[1])[0];
+    const pv = p.vec[FEEL.indexOf(axis[0])], qv = q.vec[FEEL.indexOf(axis[0])];
+    const tension = axis[1] > .25 ? `One leans ${axis[0][pv < .5 ? 0 : 1]}, the other ${axis[0][qv < .5 ? 0 : 1]}, so together they hold the tension a memorable brand needs.` : `Both lean the same way, so the brand will feel unusually sure of itself.`;
+    return `The root gives ${d.n} its logic: “${p.rule}” The twist gives it a voice: “${q.rule}” ${tension}`;
+  }
+  let D = null, current = null, RANK = [], OFF = 0;
+  function show(k) {
+    current = k; const d = D, p = P[k], m = partner(k), q = P[m] || p, c = colours(k, d, m), pat = pattern(k, c, d.n.toLowerCase(), 640), L = (d.n.trim()[0] || 'B').toUpperCase();
+    const why = (RANK.find(x => x.k === k) || score(k, d)).why, mx = RANK.find(x => x.k === k), mwhy = m && mx && mx.mwhy && !/pulls against/.test(mx.mwhy[0]) ? 'Why it joins: ' + mx.mwhy.join('; ') + '.' : 'It joins as a counterweight, so the root doesn’t read as a cliché.', rk = RANK.findIndex(x => x.k === k) + 1, nm = p.name.replace(/^The /, 'the ').replace(/^[A-Z](?=[a-z])/, m => m.toLowerCase());
+    document.querySelectorAll('.dir').forEach(b => b.setAttribute('aria-selected', b.dataset.k === k ? 'true' : 'false'));
+    const sb = soundboard(k, d, c);
+    const sw = [['Ink', c.ink], ['Paper', c.paper], ['Accent', c.accent], ['Signal', c.accent2], ['Soft', c.soft]];
+    const fg = h => hex2hsl(h)[2] > .6 ? '#111' : '#fff';
+    const pinq = [`${p.name.replace(/^The /, '')} ${q.name.replace(/^The /, '')} moodboard`, `${q.name.replace(/^The /, '')} ${(CATNAME[d.c] || 'brand').split(' ')[0]} branding`, ...p.pins.slice(0, 2), ...(q.pins || []).slice(0, 2)].filter((x, i, a) => a.indexOf(x) === i);
+    const pins = pinq.map(t => `<a class="pin" href="https://www.pinterest.com/search/pins/?q=${encodeURIComponent(t)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('');
+    const mood = `<div class="mood" style="--ink:${c.ink};--paper:${c.paper};--ac:${c.accent};--ac2:${c.accent2};--soft:${c.soft}">
+      <div class="t t-pat" style="background-image:url(${pat})"><small>Pattern · drawn from ${esc(p.name.replace(/^The /, '').toLowerCase())}</small></div>
+      <div class="t t-mark"><div>${mark(k, c, L, 120, false)}</div><small>Mark</small></div>
+      <div class="t t-type"><b style="font-family:'${p.type[0]}',system-ui">${esc(d.n)}</b><p style="font-family:'${p.type[1]}',system-ui">${esc(promise(d))}.</p><small>${esc(p.type[0])} + ${esc(p.type[1])}</small></div>
+      <div class="t t-pal">${sw.map(([n, h]) => `<span style="background:${h};color:${fg(h)}"><b>${n}</b>${h}</span>`).join('')}</div>
+      <div class="t t-zoom" style="background-image:url(${pat})"><small>Up close</small></div>
+      <div class="t t-dark" style="background:${c.ink}"><div>${mark(k, c, L, 90, true)}</div><small>Reversed</small></div>
+      <div class="t t-words"><p>${esc(p.shape)}</p><p>${esc(p.motion)}</p><small>Shape and motion</small></div>
+      <div class="t t-photo" style="background:linear-gradient(135deg,${c.soft},${c.accent} 140%)"><p>${esc(p.photo)}</p><small>Photography</small></div></div>`;
+    const b = brief(k, d, c);
+    $('out').innerHTML =
+      `<div class="ident"><div class="ident-copy"><p class="field">Identity ${((RANK.findIndex(x => x.k === k)) + 1) || ''} for ${esc(d.n)}</p><h2 class="thesis">${esc(p.rule)}</h2>
+       <p class="ident-what">${esc(p.shape)} ${esc(p.motion)}</p>
+       <div class="case"><p class="case-h">Why it’s right for ${esc(d.n)}</p><ol>
+        <li><b>What ${esc(d.n)} does.</b> ${esc(promise(d))}.</li>
+        <li><b>The root: ${esc(p.name)}</b> (${esc(GROUP[p.group].toLowerCase())}, ${esc(p.field)}). ${esc(p.law)} <a class="src" href="https://en.wikipedia.org/wiki/${p.wiki}" target="_blank" rel="noopener">Source</a> Why it fits: ${esc(why.join('; '))}.</li>
+        <li><b>The twist: ${esc(q.name)}</b> (${esc(GROUP[q.group].toLowerCase())}, ${esc(q.field)}). ${esc(q.law)} <a class="src" href="https://en.wikipedia.org/wiki/${q.wiki}" target="_blank" rel="noopener">Source</a> ${esc(mwhy)}</li>
+        <li><b>Why the pair works.</b> ${esc(pairWhy(p, q, d))}</li>
+        <li><b>What it buys the brand.</b> A story ${esc(d.n)} can tell in one line, “we work like ${esc(nm)}”, a feel few brands in ${esc(CATNAME[d.c] || 'your category')} will land on, and a rule the whole team can check every asset against. That is what keeps a product-led brand consistent after the launch buzz fades.</li></ol></div></div>
+       <div class="ident-sheet" style="--ink:${c.ink};--paper:${c.paper};--ac:${c.accent}"><div class="is-lock">${mark(k, c, L, 64, false)}<b style="font-family:'${p.type[0]}',system-ui">${esc(d.n)}</b></div><div class="is-pat" style="background-image:url(${pat})"></div><div class="is-pal">${sw.map(([n, h]) => `<i style="background:${h}" title="${n} ${h}"></i>`).join('')}</div><p class="is-type">${esc(p.type[0])} + ${esc(p.type[1])}</p></div></div>` +
+      `<details class="block" open><summary><h2>The soundboard</h2><span>${sb.length} things to think through</span></summary><ul class="shape sb">${sb.map(([t, x, y]) => `<li><small>${esc(t)}</small><div><p>${esc(x)}</p><p class="because">Why: ${esc(y)}</p></div></li>`).join('')}</ul></details>` +
+      `<details class="block" open><summary><h2>The moodboard</h2><span>8 tiles</span></summary>${mood}<div class="pins"><p>Go deeper on Pinterest. Save 30 pins, then cut to the 9 that obey the rule:</p>${pins}</div></details>` +
+      `<details class="block" open><summary><h2>How it looks</h2><span>${d.p !== 'none' ? 11 : 10} mockups</span></summary><p class="summary">Indicative: the idea applied quickly, with real copy, so you can judge the direction before anyone designs it properly.</p>${mocks(k, d, c, pat)}</details>` +
+      `<details class="block"><summary><h2>Brief a designer</h2><span>Brief and image prompt</span></summary><p class="summary">Hand this to a designer, or paste the last part into an image model to extend the moodboard.</p><textarea class="agent" id="agent" readonly rows="14">${esc(b)}</textarea><div class="talk-actions"><button class="go" type="button" id="copybrief">Copy the brief</button></div></details>`;
+    $('copybrief').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(b); $('copybrief').textContent = 'Brief copied'; } catch (e) { $('agent').select(); $('copybrief').textContent = 'Selected: press copy'; }
+      setTimeout(() => { $('copybrief').textContent = 'Copy the brief'; }, 2500); });
+    const mail = document.querySelector('footer a[href^="mailto:"]');
+    if (mail) { const addr = mail.getAttribute('href').replace(/^mailto:/, '').split('?')[0];
+      $('mail').href = 'mailto:' + addr + '?subject=' + encodeURIComponent(`Identity soundboard: ${d.n}`) + '&body=' + encodeURIComponent(`I explored ${p.name} with ${q.name} for ${d.n}. Here it is: ${location.href}`); }
+    save();
+  }
+  function dirs(list, label) {
+    const d = D; $('dirs').innerHTML = list.map((x, i) => { const k = x.k, c = colours(k, d, x.m); return `<button type="button" class="dir" role="tab" data-k="${k}" aria-selected="false"><span class="sw" style="background-image:url(${pattern(k, c, d.n.toLowerCase(), 160)})"></span><span><small>${label(i)}</small><b>${esc(P[k].rule)}</b><em>${esc(P[k].name)} + ${esc(P[x.m].name)}</em></span></button>`; }).join('');
+    $('dirs').querySelectorAll('.dir').forEach(b => b.addEventListener('click', () => show(b.dataset.k)));
+    $('browse').textContent = `${KEYS.length} sources from science, nature, art and story, paired fresh each time · showing ${label(0).replace('Identity ', '#')}–${label(list.length - 1).replace('Identity ', '#')}`;
+  }
+  function page(off, pick) {
+    OFF = ((off % RANK.length) + RANK.length) % RANK.length; const list = [0, 1, 2].map(i => RANK[(OFF + i) % RANK.length]);
+    dirs(list, i => `Identity ${((OFF + i) % RANK.length) + 1}`); show(pick && list.some(x => x.k === pick) ? pick : list[0].k);
+  }
+  function render(d) {
+    if (!d.v) d.v = String(1 + Math.floor(Math.random() * 99999));
+    D = d; RANK = rankAll(d); $('bn').textContent = d.n; $('report').classList.add('on');
+    const at = d.k ? RANK.findIndex(x => x.k === d.k) : 0; page(at > 2 ? at : 0, d.k);
+  }
+  $('more').addEventListener('click', () => { page(OFF + 3); $('dirs').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); });
+  $('surprise').addEventListener('click', () => { D.v = String(1 + Math.floor(Math.random() * 99999)); delete D.k; RANK = rankAll(D); page(0); $('dirs').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); });
+
+  const IDS = ['n', 'c', 'w', 'g', 'o', 'e', 't', 'f', 'r', 's', 'p'];
+  const read = () => { const d = Object.fromEntries(IDS.map(k => [k, $(k).value.trim()])); ['e', 't', 'f', 'r'].forEach(k => d[k] = +d[k]); return d; };
+  function save() { const q = new URLSearchParams(Object.entries(Object.assign({}, D, { k: current })).filter(([, v]) => v !== '' && v != null).map(([a, v]) => [a, String(v)]));
+    try { history.replaceState(null, '', '?' + q.toString()); } catch (e) {} }
+  function run(scroll) {
+    const d = read(), miss = ['n', 'w'].filter(k => !d[k]);
+    ['n', 'w'].forEach(k => miss.includes(k) ? $(k).setAttribute('aria-invalid', 'true') : $(k).removeAttribute('aria-invalid'));
+    if (miss.length) { $(miss[0]).focus(); return; }
+    render(d);
+    if (scroll) $('report').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }
+  $('brief').addEventListener('submit', e => { e.preventDefault(); run(true); });
+  $('example').addEventListener('click', () => {
+    $('n').value = 'Tidepool'; $('c').value = 'food'; $('w').value = 'helps small kitchens plan meals that grow with the season';
+    $('g').value = 'Seasonal dinners, planned in minutes'; $('o').value = 'Grown in Kerala, nothing that looks corporate';
+    $('e').value = 40; $('t').value = 72; $('f').value = 35; $('r').value = 45; $('s').value = 'light'; $('p').value = 'box'; run(true); });
+  $('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(location.href); $('copy').textContent = 'Link copied'; } catch (e) { $('copy').textContent = 'Copy the address bar to share'; }
+    setTimeout(() => { $('copy').textContent = 'Copy a link to this'; }, 2500); });
+  const q = new URLSearchParams(location.search);
+  if (q.get('n')) { IDS.forEach(k => { if (q.get(k) != null) $(k).value = q.get(k).slice(0, 160); }); const d = read(); d.k = q.get('k'); d.v = (q.get('v') || '').replace(/\D/g, '').slice(0, 6); if (d.n && d.w) render(d); }
+})();
+</script>
+<script>document.querySelectorAll('a[data-bug]').forEach(a=>a.addEventListener('click',()=>{a.href=a.href.replace(/Page%3A%20.*?(?=%0A)/,'Page%3A%20'+encodeURIComponent(location.href))}))</script>
+<style>
+.gate{position:fixed;inset:0;z-index:1000;background:rgba(24,36,30,.55);backdrop-filter:blur(3px);display:grid;place-items:center;padding:16px;overflow-y:auto}
+.gate[hidden]{display:none}
+.gate-card{background:#faf9f6;color:#1f2a24;border-radius:16px;max-width:440px;width:100%;padding:1.6rem 1.5rem 1.3rem;box-shadow:0 20px 60px rgba(0,0,0,.25);box-sizing:border-box}
+.gate-card h2{font:1.55rem/1.2 Georgia,serif;margin:0 0 .4rem}
+.gate-card>p{margin:0 0 1rem;color:#505d55;font-size:.95rem;line-height:1.5}
+.gate-card form{display:grid;gap:.6rem}
+.gate-card label{display:grid;gap:.2rem;font-size:.8rem;color:#505d55}
+.gate-card input,.gate-card textarea{font:inherit;font-size:1rem;color:#1f2a24;border:1px solid #c9d1ca;border-radius:9px;padding:.55rem .7rem;background:#fff;width:100%;box-sizing:border-box}
+.gate-card input:focus,.gate-card textarea:focus{outline:2px solid #345b47;outline-offset:1px;border-color:#345b47}
+.gate-card .row{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+@media(max-width:420px){.gate-card .row{grid-template-columns:1fr}}
+.gate-card .hp{position:absolute;left:-9999px}
+.gate-card button{font:600 1rem system-ui,sans-serif;background:#345b47;color:#fff;border:0;border-radius:999px;padding:.75rem 1rem;cursor:pointer;margin-top:.3rem}
+.gate-card button[disabled]{opacity:.6;cursor:wait}
+.gate-err{color:#a33b2b;font-size:.85rem;min-height:1em;margin:0}
+.gate-alt{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:space-between;margin-top:.9rem;font-size:.85rem}
+.gate-alt a{color:#345b47}
+.gate-fine{font-size:.75rem;color:#6b766f;margin:.7rem 0 0}
+html.gated,html.gated body{overflow:hidden}
+</style>
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-h" hidden>
+  <div class="gate-card">
+    <h2 id="gate-h">Before the next tool, a quick hello.</h2>
+    <p>You’ve already tried <b data-g="first"></b> today. Tell me who you are and every tool stays open. I read each one myself.</p>
+    <form novalidate>
+      <div class="row">
+        <label>Name<input name="name" autocomplete="name" required maxlength="60"></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="20" placeholder="+91"></label>
+      </div>
+      <div class="row">
+        <label>Email<input name="email" type="email" autocomplete="email" required maxlength="100"></label>
+        <label>Company<input name="company" autocomplete="organization" required maxlength="80"></label>
+      </div>
+      <label>What are you building?<textarea name="building" rows="2" required maxlength="400"></textarea></label>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="gate-err" role="alert"></p>
+      <button type="submit">Open the tools</button>
+    </form>
+    <div class="gate-alt"><a href="https://www.linkedin.com/in/sonam-bala/" target="_blank" rel="noopener">Or connect with me on LinkedIn ↗</a><a href="./#tools">Back to the site</a></div>
+    <p class="gate-fine">Only I see this. No newsletter.</p>
+  </div>
+</div>
+<script>
+(function(){
+  var TOOL = document.documentElement.getAttribute('data-tool'), END = 'https://script.google.com/macros/s/AKfycbz5D8jRFRuRaVjNyj8ePMbQXSGLvIEmd7-1tO6MWzFl8KTL6BSfRsPmaYtN3tqsPYIM/exec';
+  var NAMES = {"brand-check":"Brand check","on-call":"Sonam on call","identity":"Identity soundboard","funnel":"Funnel fixer"};
+  function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  if (get('sb_lead')) return;
+  var today = new Date().toISOString().slice(0,10), st;
+  try{st = JSON.parse(get('sb_tools')||'{}')}catch(e){st={}}
+  if (st.day !== today) st = {day: today, used: []};
+  if (!st.used.length || st.used.indexOf(TOOL) > -1) {
+    if (st.used.indexOf(TOOL) < 0) st.used.push(TOOL);
+    set('sb_tools', JSON.stringify(st)); return;
+  }
+  var g = document.getElementById('gate'), f = g.querySelector('form'), err = g.querySelector('.gate-err'), btn = f.querySelector('button');
+  g.querySelector('[data-g="first"]').textContent = NAMES[st.used[0]] || 'a tool';
+  document.documentElement.classList.add('gated');
+  var main = document.querySelector('main'); if (main) main.inert = true;
+  g.hidden = false; setTimeout(function(){f.elements.name.focus()}, 50);
+  function open(){
+    set('sb_lead', '1'); st.used.push(TOOL); set('sb_tools', JSON.stringify(st));
+    g.hidden = true; document.documentElement.classList.remove('gated'); if (main) main.inert = false;
+  }
+  f.addEventListener('submit', function(e){
+    e.preventDefault(); err.textContent = '';
+    var d = {kind:'leads', first: NAMES[st.used[0]] || '', unlock: NAMES[TOOL] || TOOL, page: location.href.slice(0,200)};
+    ['name','phone','email','company','building','website'].forEach(function(n){d[n] = f.elements[n].value.trim()});
+    if (!d.name || !d.phone || !d.email || !d.company || !d.building) { err.textContent = 'Please fill in every field.'; return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) { err.textContent = 'That email doesn’t look right.'; return; }
+    if (!/^\+?[0-9 ()-]{7,20}$/.test(d.phone)) { err.textContent = 'That number doesn’t look right.'; return; }
+    btn.disabled = true; btn.textContent = 'Sending…';
+    fetch(END, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(d)})
+      .then(function(r){return r.json()})
+      .then(function(r){ if (r.ok) open(); else { err.textContent = r.error || 'That didn’t go through. Try again?'; btn.disabled = false; btn.textContent = 'Open the tools'; } })
+      .catch(function(){ open(); });
+  });
+})();
+</script>
+
+</body></html>

@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="en" data-tool="on-call"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sonam on call · Sonam Bala</title>
+<meta name="description" content="Tell me what you’re building and pick a playbook: mine, David Ogilvy’s, Chandan Mendiratta’s, Rick Rubin’s, Seth Godin’s, Jared Dunn’s or Don’t wreck it. Get the plan I’d run to build and sustain a product-led brand, and an agent brief that keeps it working."><link rel="canonical" href="https://sonambala.com/on-call.html"><meta name="author" content="Sonam Bala"><meta name="theme-color" content="#faf9f5"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:site_name" content="Sonam Bala"><meta property="og:title" content="Sonam on call · Sonam Bala"><meta property="og:description" content="Tell me what you’re building and pick a playbook: mine, David Ogilvy’s, Chandan Mendiratta’s, Rick Rubin’s, Seth Godin’s, Jared Dunn’s or Don’t wreck it. Get the plan I’d run to build and sustain a product-led brand, and an agent brief that keeps it working."><meta property="og:url" content="https://sonambala.com/on-call.html"><meta property="og:image" content="https://sonambala.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Sonam on call · Sonam Bala"><meta name="twitter:description" content="Tell me what you’re building and pick a playbook: mine, David Ogilvy’s, Chandan Mendiratta’s, Rick Rubin’s, Seth Godin’s, Jared Dunn’s or Don’t wreck it. Get the plan I’d run to build and sustain a product-led brand, and an agent brief that keeps it working."><meta name="twitter:image" content="https://sonambala.com/og.png">
+<style>
+* { box-sizing: border-box }
+html { scroll-behavior: smooth; scroll-padding-top: 2rem }
+body { margin: 0; background: #faf9f5; color: #232c28; font: 1.03rem/1.65 system-ui, sans-serif }
+a { color: inherit; text-underline-offset: .23em }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 3px solid #416c56; outline-offset: 3px }
+header, main, footer { width: min(1080px, 90%); margin: auto }
+header, footer { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding: 1.35rem 0; border-bottom: 1px solid #afbab1 }
+header > a { font: 1.65rem Georgia, serif; text-decoration: none }
+nav { display: flex; gap: 1.35rem; flex-wrap: wrap }
+nav a { text-decoration: none; color: #505d55 }
+nav a[aria-current] { color: #345b47; text-decoration: underline; text-decoration-thickness: 2px }
+footer { border-top: 1px solid #afbab1; border-bottom: 0; margin-top: 4rem; font-size: .9rem; color: #505d55 }
+h1, h2, h3, p { margin: 0 }
+h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; line-height: 1.1 }
+
+.intro { padding: clamp(2.6rem, 6vw, 4.5rem) 0 2rem; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: end }
+.intro h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); letter-spacing: -.045em; text-wrap: balance }
+.intro p { font: 1.12rem/1.6 Georgia, serif; color: #3a4640; max-width: 46ch }
+
+.check { border-top: 1px solid #b8c1b9; padding-top: 2rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.4rem 2.4rem }
+.field { display: grid; gap: .35rem; align-content: start }
+.field.full { grid-column: 1 / -1 }
+.field label { font-weight: 650; font-size: .95rem }
+.field label small { font-weight: 400; color: #6b766f }
+.say { display: flex; gap: .5rem }
+input, textarea { width: 100%; font: inherit; color: inherit; background: #fff; border: 1px solid #b8c1b9; border-radius: 6px; padding: .65rem .8rem }
+textarea { min-height: 5.4rem; resize: vertical }
+input::placeholder, textarea::placeholder { color: #98a39b }
+.mic { flex: none; width: 46px; min-height: 46px; border: 1px solid #b8c1b9; background: #fff; border-radius: 6px; cursor: pointer; display: grid; place-items: center; color: #345b47 }
+.mic svg { width: 20px; height: 20px }
+.mic[aria-pressed="true"] { background: #345b47; color: #fff; border-color: #345b47; animation: listen 1.2s ease-in-out infinite }
+@keyframes listen { 50% { box-shadow: 0 0 0 6px rgba(52, 91, 71, .18) } }
+.mic-note { font-size: .84rem; color: #6b766f; min-height: 1.2em }
+.mic-note.bad { color: #9a3b2e }
+.no-speech .mic { display: none }
+.handles { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem }
+.actions { grid-column: 1 / -1; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap }
+.go { font: 600 1rem system-ui, sans-serif; color: #fff; background: #345b47; border: 0; border-radius: 999px; padding: .8rem 1.5rem; cursor: pointer; text-decoration: none; display: inline-block }
+.go:hover { background: #203c32 }
+.go:disabled { opacity: .55; cursor: progress }
+.hint { color: #6b766f; font-size: .88rem }
+.error { color: #9a3b2e }
+
+.status { margin-top: 2rem; display: none; font-size: .95rem; color: #3a4640 }
+.status.on { display: block }
+.status ol { margin: .5rem 0 0; padding-left: 1.2rem; color: #505d55 }
+.status li.now { color: #232c28; font-weight: 600 }
+.status li.done { color: #345b47 }
+
+/* report */
+.report { display: none; margin-top: 3rem; border-top: 1px solid #b8c1b9; padding-top: 2.2rem }
+.report.on { display: block }
+.verdict { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.3fr); gap: clamp(2rem, 5vw, 4rem); align-items: center }
+.score { display: flex; align-items: baseline; gap: .6rem }
+.score b { font: 6.5rem/0.9 Georgia, serif; letter-spacing: -.06em; font-weight: normal }
+.score span { font-size: 1.05rem; color: #505d55 }
+.levels { display: flex; align-items: flex-end; gap: 4px; height: 64px; margin-top: 1rem }
+.levels i { flex: 1; border-radius: 2px; background: #dfe4df }
+.levels i.on { background: #345b47 }
+.thesis { font: 2rem/1.15 Georgia, serif; letter-spacing: -.02em }
+.read { font: 1.08rem/1.6 Georgia, serif; color: #3a4640; margin-top: .6rem }
+.share { margin-top: 1rem; font-size: .95rem; color: #3a4640 }
+.share b { color: #345b47 }
+
+.block { margin-top: 1.4rem; border-top: 1px solid #c4ccc4 }
+.block > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 1rem; padding: 1.1rem 0 }
+.block > summary::-webkit-details-marker { display: none }
+.block > summary h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); letter-spacing: -.025em }
+.block > summary span { font-size: .88rem; color: #505d55; white-space: nowrap }
+.block > summary span::after { content: "Open"; margin-left: .6rem; color: #345b47; font-weight: 650 }
+.block[open] > summary span::after { content: "Close" }
+.block > summary:hover h2 { color: #345b47 }
+.block .summary { max-width: 70ch; color: #3a4640; margin: -.2rem 0 1rem }
+.tablewrap { overflow-x: auto; margin-bottom: 1.4rem }
+table { width: 100%; border-collapse: collapse; font-size: .93rem; min-width: 640px }
+th { text-align: left; font-weight: 650; font-size: .82rem; color: #505d55; padding: .55rem .7rem .55rem 0; border-bottom: 1px solid #b8c1b9 }
+td { vertical-align: top; padding: .7rem .7rem .7rem 0; border-bottom: 1px solid #e0e5df; line-height: 1.5 }
+td.sig { font-weight: 650; width: 18% }
+td.rate { width: 9rem }
+.pill { display: inline-block; font-size: .78rem; font-weight: 650; padding: .1rem .55rem; border-radius: 999px; border: 1px solid }
+.pill.strong { color: #fff; background: #345b47; border-color: #345b47 }
+.pill.fair { color: #345b47; border-color: #345b47 }
+.pill.weak { color: #8a5a2b; border-color: #d2a77a; background: #fbf3ea }
+.pill.none { color: #6b766f; border-color: #c9d1c8 }
+.cites a { display: inline-block; min-width: 1.6em; text-align: center; font-size: .78rem; font-weight: 650; color: #345b47; background: #eef3ee; border-radius: 4px; padding: 0 .3rem; margin: 0 .2rem .2rem 0; text-decoration: none }
+.cites a:hover { background: #345b47; color: #fff }
+.cites .none { color: #98a39b; font-size: .82rem }
+td.pts { width: 7.5rem; white-space: nowrap }
+.bar { height: 7px; border-radius: 6px; background: #e4e9e3; overflow: hidden; margin-top: .3rem }
+.bar i { display: block; height: 100%; background: #345b47 }
+.sources li { margin-bottom: .45rem; font-size: .9rem; line-height: 1.45 }
+.sources li small { color: #6b766f }
+.sources li:target { background: #eef3ee }
+.talk { margin-top: 2.4rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1.3rem 1.4rem; border-left: 3px solid #345b47; background: #fff }
+.talk p { font: 1.15rem Georgia, serif }
+.method { margin-top: 1.6rem; font-size: .85rem; color: #6b766f; max-width: 80ch }
+
+@media (max-width: 860px) {
+  .intro, .verdict, .check { grid-template-columns: 1fr }
+  .handles { grid-template-columns: 1fr 1fr }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } .mic[aria-pressed="true"] { animation: none } }
+
+.ghost{font:600 1rem system-ui,sans-serif;color:#345b47;background:none;border:1px solid #345b47;border-radius:999px;padding:.75rem 1.3rem;cursor:pointer}
+.ghost:hover{background:#eef3ee}
+input[aria-invalid="true"]{border-color:#9a3b2e}
+.grade{font:1.35rem Georgia,serif;margin-top:.8rem;color:#345b47}
+.readback{margin:.8rem 0 0;padding:1rem 1.2rem;background:#fff;border-left:3px solid #345b47;font:1.35rem/1.3 Georgia,serif}
+.readback span{display:block;font:1rem/1.55 system-ui,sans-serif;color:#505d55;margin-top:.5rem}
+.shape{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.8rem}
+.shape li{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:1rem;padding:.7rem 0;border-bottom:1px solid #e0e5df}
+.shape small{font-weight:650;color:#505d55;padding-top:.15rem}
+.shape p{font:1.15rem/1.5 Georgia,serif}
+.shape mark{background:#e3ede5;color:#203c32;padding:0 .2rem;border-radius:3px}
+.shape .ph{color:#8a5a2b;background:#fbf3ea;padding:0 .25rem;border-radius:3px;font-size:.95em}
+.talk-actions{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
+.also{margin-top:3rem;padding-top:1.4rem;border-top:1px solid #c4ccc4;color:#3a4640}
+@media(max-width:600px){.shape li{grid-template-columns:1fr;gap:.2rem}}
+
+select{width:100%;font:inherit;color:inherit;background:#fff;border:1px solid #b8c1b9;border-radius:6px;padding:.65rem .8rem}
+.modes{grid-column:1/-1;border:0;margin:0;padding:0;min-width:0}
+.modes legend{font-weight:650;font-size:.95rem;margin-bottom:.6rem;padding:0}
+.mode-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.mode{position:relative;cursor:pointer;display:block}
+.mode input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.mode>span{display:flex;flex-direction:column;gap:.3rem;height:100%;background:#fff;border:1px solid #c9d1c8;border-radius:8px;padding:1rem 1.1rem}
+.mode small{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:#6b766f;font-weight:600}
+.mode strong{font:1.3rem/1.15 Georgia,serif;font-weight:normal}
+.mode em{font-style:normal;font-size:.84rem;color:#345b47;font-weight:600}
+.mode span span{font-size:.9rem;line-height:1.45;color:#505d55}
+.mode:hover>span{border-color:#345b47}
+.mode input:checked+span{border:2px solid #345b47;background:#eef3ee;padding:calc(1rem - 1px) calc(1.1rem - 1px)}
+.mode input:focus-visible+span{outline:3px solid #416c56;outline-offset:3px}
+.mode-grid .mode:last-child{grid-column:1/-1}
+.mode-note{font-size:.85rem;color:#6b766f;margin-top:.7rem;max-width:90ch}
+.mode-tag{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:#345b47;font-weight:650;margin-bottom:.6rem}
+#line{max-width:28ch}
+#bet{max-width:70ch;margin-top:1rem}
+.plays h3{font:1.25rem/1.25 Georgia,serif;margin-bottom:.3rem}
+.plays p{font:1rem/1.6 system-ui,sans-serif;color:#3a4640}
+.big{font:1.35rem/1.35 Georgia,serif;max-width:50ch;margin-bottom:.8rem}
+.nots{margin:0 0 1.2rem;padding-left:1.2rem;line-height:1.7}
+textarea.agent{min-height:16rem;font:.86rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:#fbfbf8;margin-bottom:1rem}
+a.ghost{text-decoration:none;display:inline-block}
+.audit{grid-column:1/-1;border:0;margin:0;padding:0;min-width:0}
+.audit legend{font-weight:650;font-size:.95rem;margin-bottom:.6rem;padding:0}
+.audit-q{list-style:none;margin:0;padding:0;border-top:1px solid #d7dcd7}
+.audit-q li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6rem 1.5rem;align-items:center;padding:.75rem 0;border-bottom:1px solid #e0e5df}
+.audit-q p{line-height:1.45}
+.audit-q small{display:block;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:#6b766f;font-weight:650}
+.yn{display:flex;gap:.35rem}
+.yn label{position:relative;cursor:pointer}
+.yn input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.yn span{display:inline-block;font-size:.85rem;font-weight:600;padding:.35rem .8rem;border:1px solid #b8c1b9;border-radius:999px;background:#fff;color:#3a4640}
+.yn input:checked+span{background:#345b47;border-color:#345b47;color:#fff}
+.yn input:focus-visible+span{outline:3px solid #416c56;outline-offset:2px}
+.audit-verdict{margin-bottom:1rem}
+@media(max-width:600px){.audit-q li{grid-template-columns:1fr}}
+.persona{display:block;width:76px;height:76px;border-radius:50%;overflow:hidden;margin-bottom:.5rem;flex:none}
+.persona img,.persona svg{width:100%;height:100%;display:block;object-fit:cover}
+.persona.sm{display:inline-block;width:32px;height:32px;margin:0 .6rem 0 0;vertical-align:middle}
+.mode-tag{display:flex;align-items:center}
+@media(max-width:860px){.mode-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.mode-grid{grid-template-columns:1fr}}
+header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a:hover{color:#232c28;text-decoration:underline}footer{font-size:inherit;color:inherit;margin-top:4rem}footer a{color:inherit}</style>
+<style id="hygiene">a{text-decoration-thickness:1px!important;text-underline-offset:.22em!important}a:hover{text-decoration-thickness:2px!important}:focus-visible{outline:2px solid #345b47;outline-offset:3px;border-radius:4px}img,svg,video{max-width:100%}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}</style></head>
+<body>
+<header id="top"><a href="./" aria-label="Sonam Bala home">Sonam Bala</a><nav aria-label="Main"><a href="./">Work</a><a href="about.html">About</a><a href="bookstack.html">Bookstack</a><a href="travelogues.html">Travelogues</a><a href="stumble.html">Stumble</a><a href="./#tools" aria-current="page">Tools</a><a href="contact.html">Contact</a></nav></header>
+<main id="main">
+  <section class="intro">
+    <h1>Put me on your brand. Today.</h1>
+    <p>No marketer yet? Pick a playbook and describe your product. Get a plan to build a product-led brand, and a brief that keeps Claude or ChatGPT on it.</p>
+  </section>
+
+  <form class="check" id="brief" novalidate>
+    <fieldset class="modes full">
+      <legend>First, whose hat?</legend>
+      <div class="mode-grid" id="modes"></div>
+      <p class="mode-note">Hats are my reading of each person’s public work, not their endorsement. <span id="mode-src"></span></p>
+    </fieldset>
+    <div class="field">
+      <label for="n">Brand or product name</label>
+      <input id="n" name="n" maxlength="60" placeholder="For example: Kettle" required>
+    </div>
+    <div class="field">
+      <label for="u">Who is it for?</label>
+      <input id="u" name="u" maxlength="90" placeholder="For example: first-time home cooks" required>
+    </div>
+    <div class="field full">
+      <label for="w">What does it help them do?</label>
+      <input id="w" name="w" maxlength="140" placeholder="For example: cook a proper dinner in 20 minutes without a recipe book" required>
+    </div>
+    <div class="field full">
+      <label for="a">The moment people get it</label>
+      <input id="a" name="a" maxlength="140" placeholder="For example: a real dinner on the table before the rice is done">
+    </div>
+    <div class="field">
+      <label for="c">What kind of brand</label>
+      <select id="c" name="c">
+        <option value="d2c">D2C or consumer product</option>
+        <option value="app">Consumer app</option>
+        <option value="b2b">B2B or SaaS</option>
+        <option value="ai">AI or developer tool</option>
+        <option value="fin">Fintech or anything that runs on trust</option>
+        <option value="other">Something else</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="s">Where you are</label>
+      <select id="s" name="s">
+        <option value="pre">Not launched yet</option>
+        <option value="new" selected>Launched, early users</option>
+        <option value="grow">Growing, need it to compound</option>
+        <option value="scale">Scaling, brand has to hold up</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="p">What’s hurting most</label>
+      <select id="p" name="p">
+        <option value="aware">Not enough people know we exist</option>
+        <option value="try">People sign up or buy once, then drift</option>
+        <option value="same">We sound like everyone else</option>
+        <option value="stall">Growth has gone flat</option>
+        <option value="launch">We’re launching something new</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="b">Budget</label>
+      <select id="b" name="b">
+        <option value="zero">Time, not money</option>
+        <option value="some" selected>Some, if it works</option>
+        <option value="funded">Funded, ready to spend</option>
+      </select>
+    </div>
+
+    <fieldset class="audit full" id="auditbox" hidden>
+      <legend>The audit</legend>
+      <ol class="audit-q" id="auditq"></ol>
+    </fieldset>
+
+    <div class="actions">
+      <button class="go" type="submit" id="gobtn">Make my plan</button>
+      <button class="ghost" type="button" id="example">Try a made-up brand</button>
+      <span class="hint">Runs in your browser. Nothing is stored.</span>
+    </div>
+  </form>
+
+  <section class="report" id="report" aria-live="polite" tabindex="-1">
+    <p class="mode-tag" id="tag"></p>
+    <h2 class="thesis" id="line"></h2>
+    <p class="read" id="bet"></p>
+    <div id="blocks"></div>
+    <div class="talk"><p>Want the real one on it?</p><div class="talk-actions"><button class="ghost" type="button" id="copy">Copy a link to this</button><a class="go" id="mail" href="#">Email me about it</a></div></div>
+    <p class="method">How it works: your answers set the first move, the channels and the guardrails. The hat sets the voice. Fixed rules, not market research, so test before you trust. Unlike Son of Anton, it deletes nothing.</p>
+  </section>
+  <section class="also"><p>Want to know how the web talks about you first? <a href="brand-check.html">Run a brand check</a>.</p></section>
+</main>
+<footer><a href="mailto:mailsonamb@gmail.com">Get in touch</a><a href="mailto:mailsonamb@gmail.com?subject=Bug%20report%3A%20Sonam%20on%20call&amp;body=Page%3A%20https%3A//sonambala.com/on-call.html%0A%0AWhat%20happened%3A%0A%0AWhat%20you%20expected%3A%0A%0ASteps%20to%20repeat%20it%3A%0A%0ABrowser%20and%20device%3A%0A" class="bug" data-bug>Report a bug</a><a href="#top">Back to top</a></footer>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const trim = s => String(s || '').trim().replace(/[.!\s]+$/, '');
+  const lower1 = s => s ? s.charAt(0).toLowerCase() + s.slice(1) : s;
+
+  const CHANNEL = { d2c: 'Instagram Reels and small creators', app: 'short video and your app store page', b2b: 'LinkedIn', ai: 'X, LinkedIn and GitHub', fin: 'LinkedIn and vernacular YouTube', other: 'the one channel your users already live on' };
+  const CAT = { d2c: 'D2C or consumer product', app: 'consumer app', b2b: 'B2B or SaaS', ai: 'AI or developer tool', fin: 'fintech or trust-led brand', other: 'other' };
+  const STAGE = { pre: 'not launched yet', new: 'launched, with early users', grow: 'growing', scale: 'scaling' };
+  const PROB = { aware: 'not enough people know it exists', try: 'people sign up or buy once, then drift', same: 'it sounds like everyone else', stall: 'growth has gone flat', launch: 'launching something new' };
+  const METRIC_BASE = { d2c: 'repeat orders in 30 days', app: 'day-7 retention', b2b: 'qualified demos booked', ai: 'weekly active builders', fin: 'completed first transactions', other: 'repeat use in 30 days' };
+
+  const MODES = {
+    sonam: {
+      name: 'Sonam', who: 'My own playbook', best: 'Best for product-led tech brands',
+      principle: 'Make the product legible. Let people see it, try it and tell someone.',
+      beliefs: ['Show the product before you describe it.', 'The first five minutes are the brand.', 'A room full of your users is a channel you own.'],
+      line: d => `${d.n} helps ${d.u} ${d.w}. You’ll feel it in the first five minutes.`,
+      bet: d => `For the next 90 days, every piece of marketing should show ${d.n} doing its job on screen, and every new user should reach ${d.aha} before they leave.`,
+      first: {
+        aware: ['Host one useful room', d => `Run a small evening for ${d.u}: a live teardown, a build night or a demo they can try. Film it. The clips become a month of posts on ${d.ch}.`],
+        try: ['Fix the first five minutes', d => `Map every step from signup to ${d.aha}. Cut whatever isn’t on the way, add a three-step checklist and one nudge for anyone who stalls.`],
+        same: ['Say the job, not the category', d => `Rewrite the first screen around what ${d.u} get done, with one number as proof.`],
+        stall: ['Turn users into the story', d => `Film one customer a month in their own words. Cut each into a post, a sales one-pager and an onboarding email.`],
+        launch: ['Launch it like a film', d => `One 60-second film that shows ${d.aha} on screen, a launch post from the founder, and a live demo for ${d.u} the same week.`]
+      },
+      plays: [
+        ['A launch rhythm', d => `Ship something small every two weeks. Each gets a 30-second clip, a changelog post and one line in onboarding.`],
+        ['A founder who posts', d => `The founder posts twice a week on ${d.ch}: one product truth, one customer story. No reposts of the company page.`]
+      ],
+      week: d => [`Write the one sentence ${d.u} should be able to repeat about ${d.n}.`, `Record a 60-second screen demo of ${d.aha}.`, `Watch five people sign up or unbox it. Note exactly where they slow down.`, `Publish the demo on ${d.ch}, with the founder’s own words on top.`, `Book a room or a call for 20 ${d.u} next month.`],
+      metric: d => `Share of new users who reach ${d.aha} in their first session, then ${d.mb}.`,
+      avoid: d => ['A rebrand before ten customers describe you the same way.', 'Paid ads before the first five minutes work.', 'Content nobody on the team would read for fun.'],
+      hook: d => `${d.n}: ${d.ahaCap}. In the first five minutes.`,
+      voice: 'Warm, plain and specific. Show, then tell. One idea per line.'
+    },
+    ogilvy: {
+      name: 'David Ogilvy', who: 'The father of modern advertising', best: 'Best for considered buys, sold on facts',
+      principle: 'Research first. Then one big idea, told in specifics, with a headline that does the work.',
+      beliefs: ['Respect the reader’s intelligence.', 'The headline is most of the ad.', 'Every piece adds to, or spends, the brand’s image.'],
+      line: d => `For ${d.u} who want to ${d.w}: ${d.n}. [The one fact only you can claim.]`,
+      bet: d => `Find the big idea in your customers’ own words, then run one campaign around it long enough for ${d.u} to notice. Most brands quit just before it starts working.`,
+      first: {
+        aware: ['Find the big idea', d => `Interview ten ${d.u} and five people who said no. The idea is in their words, not yours.`],
+        try: ['Make one promise, then keep it', d => `The headline makes a single promise. The first screen after signup keeps it, by getting them to ${d.aha}.`],
+        same: ['Specifics beat adjectives', d => `Swap every adjective on your site for a fact: a number, a name, a time, a price.`],
+        stall: ['Test, don’t guess', d => `Run two headlines against each other every week on ${d.ch}. Keep the winner and write a new challenger.`],
+        launch: ['Long copy for a big decision', d => `A launch page that answers every question ${d.u} will ask, under a headline that carries the news.`]
+      },
+      plays: [
+        ['Headlines first', d => `Write 20 headlines before anything else. News plus benefit, in under 12 words, with ${d.n} in it.`],
+        ['One image, held for a year', d => `Choose one tone and one look and keep them on every touchpoint for twelve months.`]
+      ],
+      week: d => [`Interview three ${d.u}. Write down their exact phrases.`, `List the facts about ${d.n} no competitor can claim.`, `Write 20 headlines.`, `Test the best two on ${d.ch}.`, `Rewrite the homepage around the winner.`],
+      metric: d => `Click or reply rate on the headline test, then conversion on the page, then ${d.mb}.`,
+      avoid: d => ['Clever over clear.', 'Changing the campaign because the team is bored of it.', 'Any claim you can’t prove.'],
+      hook: d => `What every ${d.uSing} should know before they try to ${d.w}.`,
+      voice: 'Factual, specific and courteous. Long when the decision is big. Headlines carry news and a benefit.'
+    },
+    zepto: {
+      name: 'Chandan Mendiratta', who: 'The instinct-first brand builder', best: 'Best for D2C and consumer brands',
+      principle: 'Move at the speed of culture. Instinct and timing over big ad spends.',
+      beliefs: ['Ads should feel like the reels people already watch.', 'A cultural moment beats a media budget.', 'Speed is a brand value: ship the idea this week.'],
+      line: d => `${d.wCap}. Faster than you’d think. That’s ${d.n}.`,
+      bet: d => `Be in the feed every day for 90 days, in the language of the feed. Turn ideas round in a week, and spend only on what already travelled for free.`,
+      first: {
+        aware: ['Ride the moment', d => `Keep a calendar of festivals, matches, releases and memes that ${d.u} care about. Have one idea live within 48 hours of each.`],
+        try: ['Sample, then remind', d => `Put ${d.n} in people’s hands through gifting, sampling and add-ons to other orders. Follow up with one funny, useful nudge.`],
+        same: ['A voice people screenshot', d => `Write notifications, packaging and replies so well that people share them. That’s the brand, not the logo.`],
+        stall: ['Go into the real world', d => `One stunt only ${d.n} could pull off, staged where ${d.u} already are, and filmed for social.`],
+        launch: ['Seven days from idea to ad', d => `Brief on Monday, shoot on Wednesday, live by Sunday. Three cuts, then keep the one that travels.`]
+      },
+      plays: [
+        ['A creator bench', d => `Ten small creators in the world of ${d.u}, briefed loosely, paid fairly and always reposted.`],
+        ['Everyday relevance', d => `Post daily on ${d.ch}, in the language of the feed and never in the language of the brand deck.`]
+      ],
+      week: d => ['List this month’s cultural moments.', 'Write ten ideas that take 15 seconds each.', 'Shoot two of them on a phone.', `Post both on ${d.ch} and watch how many people stay past the first three seconds.`, 'Put the week’s effort behind the one that travelled.'],
+      metric: d => `Shares and saves per post, then ${d.mb}.`,
+      avoid: d => ['Discounts as your personality.', 'A big TV ad before you know what travels.', 'Jumping on a meme a week late.'],
+      hook: d => `POV: you wanted to ${d.w}, and ${d.n} said “done”.`,
+      voice: 'Fast, funny and native to the feed. Short lines, real moments, never corporate.'
+    },
+    rubin: {
+      name: 'Rick Rubin', who: 'The producer who sells taste', best: 'Best for taste-led and tech brands',
+      principle: 'Strip it back to what’s essential, and trust people to feel it.',
+      beliefs: ['Subtraction is the work.', 'Make it for yourself first, with total care.', 'Ignore the trend. Find the truest version.'],
+      line: d => `${d.n}. ${d.wCap}. Nothing else.`,
+      bet: d => `For 90 days, say less. Find the one thing ${d.n} does better than anyone and make everything about that, at a standard you’d show your heroes.`,
+      first: {
+        aware: ['One exceptional thing', d => `Pick the single thing ${d.n} does best and make one piece of work about only that. Ship it when it’s great, not when it’s due.`],
+        try: ['Remove until it breaks', d => `Take out every step, word and option in the first run that isn’t essential to ${d.aha}. Then take out one more.`],
+        same: ['Find the true voice', d => `Describe ${d.n} to a friend who doesn’t care about your category. Keep only what sounds like you.`],
+        stall: ['Go quiet, then show the work', d => `Pause the noise for a month. Come back with one piece that shows the craft behind ${d.n}.`],
+        launch: ['Let the product speak', d => `A launch with no adjectives: the product doing its thing, in silence or with one line.`]
+      },
+      plays: [
+        ['Taste over volume', d => `Publish less, and only what the whole team would put their name to.`],
+        ['Craft in public', d => `Show the drafts, the cuts and the reasons on ${d.ch}. The process is the brand.`]
+      ],
+      week: d => ['Write down everything you currently say about the brand. Strike half.', 'Pick the one sentence that’s left.', 'Remove three steps from the first run.', `Make one beautiful thing about ${d.aha}.`, `Show it to five ${d.u}. Listen, don’t pitch.`],
+      metric: d => `Unprompted word of mouth: how many new users say a friend sent them, then ${d.mb}.`,
+      avoid: d => ['Copying what competitors post.', 'A feature list dressed up as a brand.', 'Shipping work you wouldn’t show your heroes.'],
+      hook: d => `${d.ahaCap}.`,
+      voice: 'Spare, calm and certain. Fewer words, more care. No hype.'
+    },
+    godin: {
+      name: 'Seth Godin', who: 'The man behind the Purple Cow', best: 'Best for B2B, communities and niche products',
+      principle: 'Find the smallest viable audience and be remarkable to them.',
+      beliefs: ['People like us do things like this.', 'Marketing is a generous act: helping someone solve a problem.', 'Be the brand people would miss if it disappeared.'],
+      line: d => `${d.n} is for ${d.u} who want to ${d.w}. If that isn’t you, that’s fine.`,
+      bet: d => `Ignore “everyone”. Find the thousand ${d.u} who would miss ${d.n}, and serve them so well they bring the next thousand.`,
+      first: {
+        aware: ['The smallest viable audience', d => `Name the thousand ${d.u} who’d miss you. Reach them one at a time, by name.`],
+        try: ['Earn the next step', d => `Every touch should make the next one welcome: a useful email, a useful call, no tricks.`],
+        same: ['Be remarkable', d => `Make one thing about ${d.n} worth remarking on, so ${d.u} talk about it without being asked.`],
+        stall: ['Build the tribe', d => `Give your best users a place, a name and a reason to meet each other.`],
+        launch: ['Launch to your people first', d => `Early access for the hundred people who care, before any public noise.`]
+      },
+      plays: [
+        ['A weekly practice', d => `One generous post or newsletter a week on ${d.ch} that teaches ${d.u} something they can use on Monday.`],
+        ['Status and belonging', d => `Make using ${d.n} say something good about the person who uses it.`]
+      ],
+      week: d => [`Write down who ${d.n} is for, and who it isn’t for.`, `List 50 ${d.u} by name.`, 'Send ten of them a personal note, with no ask.', 'Publish one useful piece.', 'Invite everyone who replied into a small group.'],
+      metric: d => `How many users would be upset if ${d.n} disappeared (ask them), then ${d.mb}.`,
+      avoid: d => ['Marketing to everyone.', 'Buying attention you haven’t earned.', 'Growth hacks that spend trust.'],
+      hook: d => `For ${d.u} who are tired of the usual way to ${d.w}.`,
+      voice: 'Generous, direct and human. Short paragraphs. Speak to one person.'
+    },
+    jared: {
+      name: 'Jared Dunn', who: 'The COO who runs on whiteboards', best: 'Best for functional planning: owners, sprints, process',
+      principle: 'A plan only exists when every task has an owner, a date and a card on the board.',
+      beliefs: ['If it isn’t on the board, it isn’t happening.', 'Protect the team and the work protects itself.', 'Two-week sprints beat one heroic launch.'],
+      line: d => `${d.n} helps ${d.u} ${d.w}. Here is exactly who does what, and by when.`,
+      bet: d => `Run marketing like an engineering team for 90 days: six two-week sprints, one board, one owner per card, and a short, kind retro every other Friday.`,
+      first: {
+        aware: ['A reach sprint', d => `Two weeks, three cards: one founder post a week on ${d.ch}, one partner or newsletter mention, one small event for ${d.u}. Each card has an owner and a Friday deadline.`],
+        try: ['An activation sprint', d => `Map signup to ${d.aha} as swimlanes on the board. Each drop-off becomes a card with an owner. Ship one fix a week and measure it.`],
+        same: ['A messaging sprint', d => `Day 1 to 3: collect how 20 ${d.u} describe ${d.n}. Day 4 to 7: write three positioning options. Day 8 to 10: test them. One owner signs off.`],
+        stall: ['A diagnosis sprint', d => `Pull the funnel by week for the last quarter, find the stage that broke, and give it a single owner and a two-week fix.`],
+        launch: ['A launch runbook', d => `T-minus 14 days to launch day, one line per task, owner and backup named. A dry run on T-3. A go or no-go call on T-1.`]
+      },
+      plays: [
+        ['One board, one owner', d => `Columns: Backlog, This sprint, Doing, Review, Shipped. Every card names one owner and a due date. If a card has two owners, it has none.`],
+        ['A RACI for every channel', d => `For ${d.ch} and email, write who is Responsible, Accountable, Consulted and Informed. It takes 30 minutes and saves a month of “I thought you had it”.`],
+        ['The Friday retro', d => `Fifteen minutes: what shipped, what slipped, what we’ll stop. Write it down. Be kind; it’s a process, not a trial.`]
+      ],
+      week: d => ['Set up the board: Backlog, This sprint, Doing, Review, Shipped.', `Turn the 90-day plan for ${d.n} into cards. Give each one owner and a date.`, 'Write the RACI for your main channel and for launches.', 'Pick the first sprint: no more than five cards.', 'Hold the first retro, even if it’s just you and a sticky note.'],
+      metric: d => `Share of sprint cards shipped on time, then ${d.mb}.`,
+      avoid: d => ['A plan with no owners.', 'A launch date nobody has stress-tested.', 'Letting the loudest person set the priorities.', 'Meetings without a written outcome.'],
+      hook: d => `${d.n}: ${d.ahaCap}. Delivered on schedule.`,
+      voice: 'Earnest, organised and unfailingly polite. Numbered lists, owners and dates.'
+    },
+    jianyang: {
+      name: 'Jian Yang', who: 'The app that knows two things', best: 'Best for cluttered brands that need cutting back',
+      principle: 'Brand, or not brand. Keep the first. Delete the second.',
+      beliefs: ['If you have to explain why it’s on-brand, it’s not brand.', 'One colour, one typeface, one promise. Then stop.', 'Saying no is the cheapest brand strategy there is.'],
+      line: d => `${d.n} helps ${d.u} ${d.w}. That is brand. Everything else is not brand.`,
+      bet: d => `For one quarter, run every asset ${d.n} makes through one test: brand, or not brand. Ship only the first.`,
+      first: {
+        aware: ['Classify the feed', d => `Pull your last 30 posts on ${d.ch}. Label each one brand or not brand. Archive the second pile, then post only what passes for a month.`],
+        try: ['Classify the first five minutes', d => `Walk from signup to ${d.aha}. Every screen, email and tooltip gets one label: brand or not brand. Cut the not brand.`],
+        same: ['One sentence, one test', d => `Write it once: ${d.n} helps ${d.u} ${d.w}. Anything that doesn’t serve that sentence is not brand.`],
+        stall: ['Prune before you push', d => `List every channel, campaign and page running now. Mark each brand or not brand. Pause the not brand before you spend more.`],
+        launch: ['A launch with nothing extra', d => `One message, one visual, one call to action. If an asset needs a second idea, it’s not brand.`]
+      },
+      plays: [
+        ['The brand, not brand audit', d => `Screenshot every touchpoint of ${d.n}: site, deck, ads, emails, packaging. Sort into two piles. Fix or delete the second pile this month.`],
+        ['A one-page brand book', d => `Logo, two colours, one typeface, the promise, three words you always use and three you never do. If it needs a second page, it’s not brand.`],
+        ['The no list', d => `Ten things ${d.n} will never do: discounts, trends, fonts, partnerships. Share it with everyone who makes anything.`]
+      ],
+      week: d => ['Put every asset from the last quarter in one folder.', 'Label each one: brand, or not brand.', `Write the one-sentence promise for ${d.n}.`, 'Archive everything labelled not brand.', 'Make a one-page brand book from what survived.'],
+      metric: d => `Share of new assets that pass the test first time, then ${d.mb}.`,
+      avoid: d => ['A second idea in every campaign.', 'A new font for every launch.', 'Trends that aren’t brand.', 'Keeping something because it took long to make.'],
+      hook: d => `${d.n}. ${d.ahaCap}. Nothing else.`,
+      voice: 'Deadpan, blunt and very short. Two labels, no adjectives.'
+    },
+    guard: {
+      name: 'Don’t wreck it', who: 'How not to destroy your brand', best: 'A 14-question brand audit',
+      principle: 'Competitors rarely kill a brand. Its own shortcuts do.',
+      beliefs: ['A promise kept is the cheapest marketing there is.', 'Consistency compounds and shortcuts cost interest.', 'Trust takes years to earn and one bad week to spend.'],
+      line: d => `The promise to protect: ${d.n} helps ${d.u} ${d.w}. Every decision keeps that promise or spends it.`,
+      bet: d => `For 90 days, run every campaign, discount and partnership past one question: does this make the promise truer, or louder?`,
+      first: null,
+      plays: [],
+      week: d => ['Write the brand promise in one sentence and pin it where the team works.', 'List every promise your ads and site make. Check each against the product.', `Read the last 50 support messages and reviews for ${d.n}.`, 'Write three rules: what you’ll never say, never discount and never automate.', 'Name one person who can say no to anything off-brand.'],
+      metric: d => `Complaints and refunds per hundred customers, and how many people say “just as promised”.`,
+      avoid: d => ['Discounting as a habit.', 'Promising what the product does next quarter.', 'A new look every time the team changes.', 'Chasing every trend in the feed.', 'Buying followers, reviews or fake urgency.', 'Letting support become the department of no.'],
+      hook: d => `${d.n}. Exactly as promised.`,
+      voice: 'Calm, honest and careful. Under-promise, over-deliver, name the trade-offs.'
+    }
+  };
+
+  const face = n => `<img decoding="async" src="img/faces/${n}.svg" alt="" width="56" height="56">`;
+  const ICON = {
+    sonam: face('sonam'), ogilvy: face('ogilvy'), zepto: face('chandan'), rubin: face('rubin'), godin: face('godin'), jared: face('jared'), jianyang: face('notbrand'),
+    guard: face('wreck')
+  };
+  const SRC = {
+    ogilvy: 'Source: <cite>Ogilvy on Advertising</cite> (1983).',
+    zepto: 'Source: <a href="https://www.exchange4media.com/industry-briefing-news/zepto-is-betting-on-instinct-cultural-moments-over-big-ad-spends-chandan-mendiratta-cbo-150477.html">Chandan Mendiratta on instinct and cultural moments</a> and <a href="https://www.afaqs.com/news/mktg/groceries-in-10-minutes-ads-in-7-days-chandan-mendiratta-breaks-down-zeptos-brand-blitz-9012321">ads in seven days</a>.',
+    rubin: 'Source: <cite>The Creative Act</cite> (2023).',
+    godin: 'Source: <cite>This Is Marketing</cite> (2018).',
+    jared: 'Jared Dunn is a character from HBO’s <cite>Silicon Valley</cite>: Pied Piper’s head of business development and keeper of the Scrum board. A lens for fun; the plan is real.',
+    jianyang: 'A nod to Jian Yang, a character from HBO’s <cite>Silicon Valley</cite>, and his app that sorts the world into two categories. A lens for fun; the plan is real.'
+  };
+
+  // the risks a brand like this is most likely to run into
+  function risks(d) {
+    const r = [];
+    if (d.b === 'funded') r.push(['Spending your way past a weak first five minutes', `Money hides a leaky product. Don’t scale spend on ${d.ch} until ${d.aha} happens for most new users.`]);
+    if (d.p === 'stall' || d.c === 'd2c') r.push(['Discounting as a habit', 'Every sale trains people to wait for the next one. Use samples, bundles or a better first order instead of a lower price.']);
+    if (d.p === 'same' || d.c === 'app' || d.c === 'd2c') r.push(['Chasing every trend', 'Borrowed jokes make you sound like the feed, not like you. Join a moment only when it fits the promise.']);
+    if (d.s === 'scale' || d.s === 'grow') r.push(['Drift as the team grows', 'Five new writers make five brands. Write a one-page voice guide with real examples of yes and no.']);
+    if (d.c === 'fin' || d.c === 'b2b') r.push(['Overpromising to close', `One missed promise travels further than ten kept ones. Say what ${d.n} does today, not on the roadmap.`]);
+    if (d.c === 'ai') r.push(['Demo-ware', 'A demo that works better than the product burns trust fast. Show real, unedited runs, flaws included.']);
+    if (d.s === 'pre' || d.p === 'launch') r.push(['A loud launch with nothing behind it', 'Attention with nowhere to go becomes a bad first impression. Have onboarding and support ready before the noise.']);
+    if (d.b === 'zero') r.push(['Buying shortcuts', 'Bought followers, fake reviews and invented urgency are cheap now and expensive for ever.']);
+    r.push(['Support as an afterthought', 'For most people, the brand is whoever answers when something breaks.']);
+    return r.slice(0, 3);
+  }
+
+
+  // Don't wreck it runs as an audit: 14 yes/no questions, each with the answer that hurts and the fix
+  const AUDIT = [
+    ['promise', 'Promise', 'Does the product do everything your homepage and ads promise, today?', 'n', 10, 'Cut every claim the product can’t back today. Roadmap promises go on a “coming soon” page.', 'Promises the product can’t keep yet'],
+    ['promise', 'Promise', 'Have you announced a feature in the last quarter that still isn’t live?', 'y', 6, 'Stop announcing dates. Announce when it ships.', 'Announcing before shipping'],
+    ['price', 'Price', 'Have you run a discount or sale in each of the last three months?', 'y', 8, 'Replace the next sale with a sample, a bundle or a better first order.', 'Discounting as a habit'],
+    ['price', 'Price', 'Do customers tell you they wait for a sale before buying?', 'y', 6, 'Pick two sale moments a year and hold the price the rest of the time.', 'Customers trained to wait for a sale'],
+    ['voice', 'Voice', 'Would three people on your team describe the brand in the same words?', 'n', 8, 'Write the brand in one sentence. Have the whole team use it, word for word, for a month.', 'No shared description of the brand'],
+    ['voice', 'Voice', 'Do you have a written voice guide with real examples of yes and no?', 'n', 5, 'Write a one-page voice guide: five words you are, five you aren’t, and three real posts of each.', 'No written voice'],
+    ['voice', 'Voice', 'Has your logo, colours or tagline changed in the last 12 months?', 'y', 5, 'Freeze the look for a year. Change the work, not the wrapper.', 'A look that keeps changing'],
+    ['voice', 'Voice', 'In the last month, did you post a trend or meme that had nothing to do with your product?', 'y', 4, 'Join a moment only when the product can be the punchline.', 'Chasing trends that aren’t yours'],
+    ['trust', 'Trust', 'Have you ever bought followers or reviews, or used fake countdowns or “only 2 left” warnings?', 'y', 12, 'Take them down today. Fake urgency gets found out, and screenshots last for ever.', 'Fake signals of popularity'],
+    ['trust', 'Trust', 'Do you reply to public complaints within one working day?', 'n', 7, 'Set a one-day reply rule for public complaints, with one named owner.', 'Slow replies to public complaints'],
+    ['care', 'Support', 'Can a customer reach a human within one working day?', 'n', 8, 'Put a human route on the help page. Bots can sort questions, but must never be a dead end.', 'No human to reach'],
+    ['care', 'Support', 'Does cancelling or getting a refund take more than two steps?', 'y', 5, 'Make leaving as easy as joining. People come back to brands that let them go.', 'Hard to leave'],
+    ['growth', 'Growth', 'Does more than half of your new growth come from paid ads?', 'y', 6, 'Find the one channel that brings people back for free, and give it real time every week.', 'Growth that stops when the ads stop'],
+    ['growth', 'Growth', 'Do you know, in their own words, why your best customers stayed?', 'n', 6, 'Call ten of your best customers this month and write down their exact words.', 'Not knowing why people stay']
+  ];
+  const auditList = $('auditq');
+  auditList.innerHTML = AUDIT.map(([, area, q], i) =>
+    `<li><p><small>${esc(area)}</small>${esc(q)}</p><span class="yn" role="radiogroup" aria-label="${esc(q)}">` +
+    ['y', 'n', 'u'].map(v => `<label><input type="radio" name="x${i}" value="${v}"><span>${{ y: 'Yes', n: 'No', u: 'Not sure' }[v]}</span></label>`).join('') + `</span></li>`).join('');
+  const answers = () => AUDIT.map((_, i) => (document.querySelector(`input[name="x${i}"]:checked`) || {}).value || '-').join('');
+  function score(x) {
+    const total = AUDIT.reduce((t, a) => t + a[4], 0);
+    let pen = 0; const bad = [], good = [], areas = {};
+    AUDIT.forEach(([key, area, q, hurt, wgt, fix, title], i) => {
+      const a = x[i] || '-'; const p = a === hurt ? 1 : (a === 'u' || a === '-') ? .5 : 0;
+      pen += wgt * p;
+      areas[key] = areas[key] || { area, pen: 0, max: 0, notes: [] };
+      areas[key].pen += wgt * p; areas[key].max += wgt;
+      if (p === 1) { bad.push({ q, fix, wgt, area, title }); areas[key].notes.push(`<b>${esc(title)}.</b> ${esc(fix)}`); }
+      else if (p === .5) areas[key].notes.push(`<b>Not sure:</b> ${esc(q)} Find out this week.`);
+      else good.push(q);
+    });
+    const s = Math.round(100 * (1 - pen / total));
+    const grade = s >= 85 ? 'In good hands' : s >= 65 ? 'A few cracks' : s >= 45 ? 'Wearing thin' : 'Being wrecked';
+    bad.sort((a, b) => b.wgt - a.wgt);
+    return { s, grade, bad, good, areas };
+  }
+  const toggleAudit = () => {
+    const guard = (document.querySelector('input[name="m"]:checked') || {}).value === 'guard';
+    $('auditbox').hidden = !guard; $('gobtn').textContent = guard ? 'Run my audit' : 'Make my plan';
+  };
+
+  const singular = u => u.replace(/^(the |all )/i, '').replace(/ies\b/, 'y').replace(/([^s])s\b/, '$1');
+
+  function build(d) {
+    const m = MODES[d.m] || MODES.sonam;
+    d.ch = CHANNEL[d.c] || CHANNEL.other;
+    d.mb = METRIC_BASE[d.c] || METRIC_BASE.other;
+    d.aha = trim(d.a) ? lower1(trim(d.a)) : `the moment ${d.n} first works for them`;
+    d.ahaCap = d.aha.charAt(0).toUpperCase() + d.aha.slice(1);
+    d.w = lower1(trim(d.w)); d.wCap = d.w.charAt(0).toUpperCase() + d.w.slice(1);
+    d.uSing = singular(d.u);
+    let plays;
+    if (d.m === 'guard') plays = risks(d).map(([t, x]) => [t, x]);
+    else plays = [[m.first[d.p][0], m.first[d.p][1](d)], ...m.plays.map(([t, f]) => [t, f(d)])];
+    const budget = { zero: 'With no budget, everything here costs time, not money. Protect four hours a week for it.', some: 'With some budget, spend only on what the first-week test shows is already working.', funded: 'With budget, the risk is spending before you know what travels. Hold paid back until week three.' }[d.b];
+    const stage = { pre: 'Before launch, the job is to find the words and the first hundred people.', new: 'With early users, the job is to learn what made them stay, and say that louder.', grow: 'While growing, the job is to make each new user easier to win than the last.', scale: 'At scale, the job is to keep the brand recognisable as more people speak for it.' }[d.s];
+    return { m, plays, budget, stage };
+  }
+
+  function render(d) {
+    const { m, plays, budget, stage } = build(d);
+    $('tag').innerHTML = `<i class="persona sm">${ICON[d.m] || ICON.sonam}</i>${esc(m.name)} · ${esc(m.who)}`;
+    $('line').textContent = m.line(d);
+    $('bet').textContent = m.bet(d) + ' ' + stage;
+    const playHtml = plays.map(([t, x], i) => `<li><small>${d.m === 'guard' ? 'Risk ' : 'Play '}${i + 1}</small><div><h3>${esc(t)}</h3><p>${x}</p></div></li>`).join('');
+    const week = m.week(d).map((x, i) => `<li><small>Day ${i + 1}</small><p>${esc(x)}</p></li>`).join('');
+    const avoid = m.avoid(d).map(x => `<li>${esc(x)}</li>`).join('');
+    const au = d.m === 'guard' ? score(d.x || '') : null;
+    const brief = agentBrief(d, m, plays, budget, stage, au);
+    if (au) {
+      const lvl = r => r < .2 ? ['strong', 'Healthy'] : r < .5 ? ['fair', 'Watch'] : ['weak', 'At risk'];
+      const rows = Object.values(au.areas).map(a => { const [c, t] = (a.notes.length && a.pen / a.max < .2) ? ['fair', 'Watch'] : lvl(a.pen / a.max); return `<tr><td class="sig">${esc(a.area)}</td><td class="rate"><span class="pill ${c}">${t}</span></td><td>${a.notes.length ? a.notes.join('<br>') : 'Nothing to fix here.'}</td></tr>`; }).join('');
+      const fixes = (au.bad.length ? au.bad.slice(0, 3).map(b => [b.title, b.fix]) : risks(d)).map(([t, x], i) => `<li><small>Fix ${i + 1}</small><div><h3>${esc(t)}</h3><p>${esc(x)}</p></div></li>`).join('');
+      const keep = au.good.length ? `<ul class="nots">${au.good.map(g => `<li>${esc(g)} <b>Keep it.</b></li>`).join('')}</ul>` : '<p class="summary">Nothing yet. Start with the fixes above.</p>';
+      $('blocks').innerHTML =
+        `<div class="verdict audit-verdict"><div><div class="score"><b>${au.s}</b><span>out of 100</span></div><div class="levels" aria-hidden="true">${Array.from({ length: 20 }, (_, i) => `<i class="${i < au.s / 5 ? 'on' : ''}" style="height:${30 + i * 3.5}%"></i>`).join('')}</div><p class="grade">${au.grade}</p></div><div><p class="thesis">Brand health</p><p class="read">${au.bad.length ? `${au.bad.length} of ${AUDIT.length} answers are wearing the brand down.` : 'No answer is actively hurting the brand.'} Anything you weren’t sure about counts as half a risk, because what you don’t know about your brand is a risk too.</p></div></div>` +
+        `<details class="block" open><summary><h2>The audit</h2><span>${Object.keys(au.areas).length} areas</span></summary><div class="tablewrap"><table><thead><tr><th>Area</th><th>Status</th><th>What to do</th></tr></thead><tbody>${rows}</tbody></table></div></details>` +
+        `<details class="block" open><summary><h2>Fix these first</h2><span>3 fixes</span></summary><ul class="shape plays">${fixes}</ul></details>` +
+        `<details class="block"><summary><h2>What’s protecting you</h2><span>${au.good.length} strengths</span></summary>${keep}</details>`;
+    } else $('blocks').innerHTML = '';
+    $('blocks').innerHTML +=
+      (au ? '' : `<details class="block" open><summary><h2>The plan</h2><span>${plays.length} plays</span></summary><ul class="shape plays">${playHtml}</ul><p class="summary">${esc(budget)}</p></details>`) +
+      `<details class="block" open><summary><h2>The first week</h2><span>5 days</span></summary><ul class="shape">${week}</ul></details>` +
+      `<details class="block" open><summary><h2>How you’ll know</h2><span>1 number</span></summary><p class="big">${esc(m.metric(d))}</p><p class="summary">A line to test in this voice: <q>${esc(m.hook(d))}</q></p></details>` +
+      `<details class="block"><summary><h2>What I wouldn’t do</h2><span>${m.avoid(d).length} traps</span></summary><ul class="nots">${avoid}</ul></details>` +
+      `<details class="block" open><summary><h2>Put me to work</h2><span>Agent brief</span></summary><p class="summary">Paste this into Claude, ChatGPT or any assistant. It will plan, write and review as me, in ${esc(m.name)}, for ${esc(d.n)}.</p><textarea class="agent" id="agent" readonly rows="12">${esc(brief)}</textarea><div class="talk-actions"><button class="go" type="button" id="copybrief">Copy the brief</button><a class="ghost" id="claude" href="https://claude.ai/new" target="_blank" rel="noopener">Copy and open Claude</a><a class="ghost" id="gpt" href="https://chatgpt.com/" target="_blank" rel="noopener">Copy and open ChatGPT</a></div><p class="hint" id="pastehint">The brief is copied when you click. Paste it as your first message.</p></details>`;
+    // copy first, then open a blank chat: a pre-filled link makes the assistant show a safety warning
+    ['claude', 'gpt'].forEach(id => $(id).addEventListener('click', () => { try { navigator.clipboard.writeText(brief); } catch (e) {} }));
+    $('copybrief').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(brief); $('copybrief').textContent = 'Brief copied'; }
+      catch (e) { $('agent').select(); $('copybrief').textContent = 'Selected: press copy'; }
+      setTimeout(() => { $('copybrief').textContent = 'Copy the brief'; }, 2500);
+    });
+    const mail = document.querySelector('footer a[href^="mailto:"]');
+    if (mail) {
+      const addr = mail.getAttribute('href').replace(/^mailto:/, '').split('?')[0];
+      $('mail').href = 'mailto:' + addr + '?subject=' + encodeURIComponent(`Sonam on call: ${d.n}`) + '&body=' + encodeURIComponent(`I ran ${d.n} through Sonam on call, wearing ${hat(m)}. Here’s the plan: ${location.href}`);
+    }
+    $('report').classList.add('on');
+  }
+
+  const hat = m => m.name.startsWith('Don') ? 'the “' + m.name + '” hat' : m.name + '’s hat';
+  function agentBrief(d, m, plays, budget, stage, au) {
+    const strip = s => s.replace(/<[^>]+>/g, '');
+    return [
+      `You are Sonam, a brand, product marketing and growth lead, now working for ${d.n}, wearing ${hat(m)} (${m.who}).`,
+      ``,
+      `THE BRAND`,
+      `${d.n} helps ${d.u} ${d.w}.`,
+      `Kind of brand: ${CAT[d.c]}. Stage: ${STAGE[d.s]}. Biggest problem: ${PROB[d.p]}.`,
+      `The moment people get it: ${d.aha}.`,
+      `Main channel: ${d.ch}.`,
+      ``,
+      `HOW YOU THINK`,
+      m.principle,
+      ...m.beliefs.map(b => `- ${b}`),
+      `Voice: ${m.voice}`,
+      ``,
+      ...(au ? [`THE AUDIT`, `Brand health: ${au.s}/100 (${au.grade}).`, ...au.bad.map((b, i) => `${i + 1}. ${b.title} (${b.area}). Fix: ${b.fix}`), `Strengths to keep: ${au.good.join(' ') || 'none yet'}`, ``] : []),
+      `THE PLAN SO FAR`,
+      m.bet(d) + ' ' + stage,
+      ...(au ? [] : plays.map(([t, x], i) => `${i + 1}. ${t}: ${strip(x)}`)),
+      budget,
+      `Number to watch: ${m.metric(d)}`,
+      ``,
+      `HOW YOU WORK`,
+      `- Start every answer with the one thing to do this week.`,
+      `- Prefer moves that show the product over moves that describe it.`,
+      `- When asked for copy, give three options and say which you would ship and why.`,
+      `- Never invent facts, numbers, customers or quotes. Mark anything you assume.`,
+      `- Use British English. Be concise.`,
+      `- Refuse anything on this list: ${m.avoid(d).join(' ')}`,
+      ``,
+      `FIRST TASK`,
+      (au ? `Ask me the three questions you most need answered, then turn the fixes into a 30-day clean-up plan, worst risk first, and re-run this audit with me at the end.` : `Ask me the three questions you most need answered, then turn the plan into a week-by-week calendar for the next 90 days.`)
+    ].join('\n');
+  }
+
+  // mode picker
+  const grid = $('modes');
+  grid.innerHTML = Object.entries(MODES).map(([k, m], i) =>
+    `<label class="mode"><input type="radio" name="m" value="${k}"${i === 0 ? ' checked' : ''}><span><i class="persona">${ICON[k] || ''}</i><small>${esc(m.who)}</small><strong>${esc(m.name)}</strong><em>${esc(m.best)}</em><span>${esc(m.principle)}</span></span></label>`).join('');
+  const showSrc = () => { const k = (document.querySelector('input[name="m"]:checked') || {}).value; $('mode-src').innerHTML = SRC[k] || ''; };
+  grid.addEventListener('change', () => { showSrc(); toggleAudit(); }); showSrc(); toggleAudit();
+
+  const IDS = ['n', 'u', 'w', 'a', 'c', 's', 'p', 'b'];
+  const read = () => { const d = Object.fromEntries(IDS.map(k => [k, $(k).value.trim()])); d.m = (document.querySelector('input[name="m"]:checked') || {}).value || 'sonam'; if (d.m === 'guard') d.x = answers(); return d; };
+  function run(scroll) {
+    const d = read();
+    const missing = ['n', 'u', 'w'].filter(k => !d[k]);
+    ['n', 'u', 'w'].forEach(k => missing.includes(k) ? $(k).setAttribute('aria-invalid', 'true') : $(k).removeAttribute('aria-invalid'));
+    if (missing.length) { $(missing[0]).focus(); return; }
+    render(Object.assign({}, d));
+    const q = new URLSearchParams(Object.entries(d).filter(([, v]) => v));
+    try { history.replaceState(null, '', '?' + q.toString()); } catch (e) {}
+    if (scroll) $('report').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }
+  $('brief').addEventListener('submit', e => { e.preventDefault(); run(true); });
+  $('example').addEventListener('click', () => {
+    $('n').value = 'Kettle'; $('u').value = 'first-time home cooks'; $('w').value = 'cook a proper dinner in 20 minutes without a recipe book';
+    $('a').value = 'a real dinner on the table before the rice is done'; $('c').value = 'd2c'; $('s').value = 'new'; $('p').value = 'try'; $('b').value = 'some';
+    run(true);
+  });
+  $('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(location.href); $('copy').textContent = 'Link copied'; }
+    catch (e) { $('copy').textContent = 'Copy the address bar to share'; }
+    setTimeout(() => { $('copy').textContent = 'Copy a link to this'; }, 2500);
+  });
+  // a shared link opens with the plan already made
+  const q = new URLSearchParams(location.search);
+  if (q.get('n')) {
+    IDS.forEach(k => { if (q.get(k)) $(k).value = q.get(k).slice(0, 160); });
+    const r = document.querySelector(`input[name="m"][value="${CSS.escape(q.get('m') || 'sonam')}"]`); if (r) r.checked = true;
+    const x = (q.get('x') || '').slice(0, AUDIT.length); [...x].forEach((v, i) => { const el = document.querySelector(`input[name="x${i}"][value="${v}"]`); if (el) el.checked = true; });
+    showSrc(); toggleAudit(); run(false);
+  }
+})();
+</script>
+<script>document.querySelectorAll('a[data-bug]').forEach(a=>a.addEventListener('click',()=>{a.href=a.href.replace(/Page%3A%20.*?(?=%0A)/,'Page%3A%20'+encodeURIComponent(location.href))}))</script>
+<style>
+.gate{position:fixed;inset:0;z-index:1000;background:rgba(24,36,30,.55);backdrop-filter:blur(3px);display:grid;place-items:center;padding:16px;overflow-y:auto}
+.gate[hidden]{display:none}
+.gate-card{background:#faf9f6;color:#1f2a24;border-radius:16px;max-width:440px;width:100%;padding:1.6rem 1.5rem 1.3rem;box-shadow:0 20px 60px rgba(0,0,0,.25);box-sizing:border-box}
+.gate-card h2{font:1.55rem/1.2 Georgia,serif;margin:0 0 .4rem}
+.gate-card>p{margin:0 0 1rem;color:#505d55;font-size:.95rem;line-height:1.5}
+.gate-card form{display:grid;gap:.6rem}
+.gate-card label{display:grid;gap:.2rem;font-size:.8rem;color:#505d55}
+.gate-card input,.gate-card textarea{font:inherit;font-size:1rem;color:#1f2a24;border:1px solid #c9d1ca;border-radius:9px;padding:.55rem .7rem;background:#fff;width:100%;box-sizing:border-box}
+.gate-card input:focus,.gate-card textarea:focus{outline:2px solid #345b47;outline-offset:1px;border-color:#345b47}
+.gate-card .row{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+@media(max-width:420px){.gate-card .row{grid-template-columns:1fr}}
+.gate-card .hp{position:absolute;left:-9999px}
+.gate-card button{font:600 1rem system-ui,sans-serif;background:#345b47;color:#fff;border:0;border-radius:999px;padding:.75rem 1rem;cursor:pointer;margin-top:.3rem}
+.gate-card button[disabled]{opacity:.6;cursor:wait}
+.gate-err{color:#a33b2b;font-size:.85rem;min-height:1em;margin:0}
+.gate-alt{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:space-between;margin-top:.9rem;font-size:.85rem}
+.gate-alt a{color:#345b47}
+.gate-fine{font-size:.75rem;color:#6b766f;margin:.7rem 0 0}
+html.gated,html.gated body{overflow:hidden}
+</style>
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-h" hidden>
+  <div class="gate-card">
+    <h2 id="gate-h">Before the next tool, a quick hello.</h2>
+    <p>You’ve already tried <b data-g="first"></b> today. Tell me who you are and every tool stays open. I read each one myself.</p>
+    <form novalidate>
+      <div class="row">
+        <label>Name<input name="name" autocomplete="name" required maxlength="60"></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="20" placeholder="+91"></label>
+      </div>
+      <div class="row">
+        <label>Email<input name="email" type="email" autocomplete="email" required maxlength="100"></label>
+        <label>Company<input name="company" autocomplete="organization" required maxlength="80"></label>
+      </div>
+      <label>What are you building?<textarea name="building" rows="2" required maxlength="400"></textarea></label>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="gate-err" role="alert"></p>
+      <button type="submit">Open the tools</button>
+    </form>
+    <div class="gate-alt"><a href="https://www.linkedin.com/in/sonam-bala/" target="_blank" rel="noopener">Or connect with me on LinkedIn ↗</a><a href="./#tools">Back to the site</a></div>
+    <p class="gate-fine">Only I see this. No newsletter.</p>
+  </div>
+</div>
+<script>
+(function(){
+  var TOOL = document.documentElement.getAttribute('data-tool'), END = 'https://script.google.com/macros/s/AKfycbz5D8jRFRuRaVjNyj8ePMbQXSGLvIEmd7-1tO6MWzFl8KTL6BSfRsPmaYtN3tqsPYIM/exec';
+  var NAMES = {"brand-check":"Brand check","on-call":"Sonam on call","identity":"Identity soundboard","funnel":"Funnel fixer"};
+  function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  if (get('sb_lead')) return;
+  var today = new Date().toISOString().slice(0,10), st;
+  try{st = JSON.parse(get('sb_tools')||'{}')}catch(e){st={}}
+  if (st.day !== today) st = {day: today, used: []};
+  if (!st.used.length || st.used.indexOf(TOOL) > -1) {
+    if (st.used.indexOf(TOOL) < 0) st.used.push(TOOL);
+    set('sb_tools', JSON.stringify(st)); return;
+  }
+  var g = document.getElementById('gate'), f = g.querySelector('form'), err = g.querySelector('.gate-err'), btn = f.querySelector('button');
+  g.querySelector('[data-g="first"]').textContent = NAMES[st.used[0]] || 'a tool';
+  document.documentElement.classList.add('gated');
+  var main = document.querySelector('main'); if (main) main.inert = true;
+  g.hidden = false; setTimeout(function(){f.elements.name.focus()}, 50);
+  function open(){
+    set('sb_lead', '1'); st.used.push(TOOL); set('sb_tools', JSON.stringify(st));
+    g.hidden = true; document.documentElement.classList.remove('gated'); if (main) main.inert = false;
+  }
+  f.addEventListener('submit', function(e){
+    e.preventDefault(); err.textContent = '';
+    var d = {kind:'leads', first: NAMES[st.used[0]] || '', unlock: NAMES[TOOL] || TOOL, page: location.href.slice(0,200)};
+    ['name','phone','email','company','building','website'].forEach(function(n){d[n] = f.elements[n].value.trim()});
+    if (!d.name || !d.phone || !d.email || !d.company || !d.building) { err.textContent = 'Please fill in every field.'; return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) { err.textContent = 'That email doesn’t look right.'; return; }
+    if (!/^\+?[0-9 ()-]{7,20}$/.test(d.phone)) { err.textContent = 'That number doesn’t look right.'; return; }
+    btn.disabled = true; btn.textContent = 'Sending…';
+    fetch(END, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(d)})
+      .then(function(r){return r.json()})
+      .then(function(r){ if (r.ok) open(); else { err.textContent = r.error || 'That didn’t go through. Try again?'; btn.disabled = false; btn.textContent = 'Open the tools'; } })
+      .catch(function(){ open(); });
+  });
+})();
+</script>
+
+</body></html>

@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="en" data-tool="funnel"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Funnel fixer · Sonam Bala</title>
+<meta name="description" content="Three quick answers about your product. Get growth plays that fit your category and budget, the playbook of a brand that ran them, a lifecycle plan and a brief for your team."><link rel="canonical" href="https://sonambala.com/funnel.html"><meta name="author" content="Sonam Bala"><meta name="theme-color" content="#faf9f5"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:site_name" content="Sonam Bala"><meta property="og:title" content="Funnel fixer · Sonam Bala"><meta property="og:description" content="Three quick answers about your product. Get growth plays that fit your category and budget, the playbook of a brand that ran them, a lifecycle plan and a brief for your team."><meta property="og:url" content="https://sonambala.com/funnel.html"><meta property="og:image" content="https://sonambala.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Funnel fixer · Sonam Bala"><meta name="twitter:description" content="Three quick answers about your product. Get growth plays that fit your category and budget, the playbook of a brand that ran them, a lifecycle plan and a brief for your team."><meta name="twitter:image" content="https://sonambala.com/og.png">
+<style>
+* { box-sizing: border-box }
+html { scroll-behavior: smooth; scroll-padding-top: 2rem }
+body { margin: 0; background: #faf9f5; color: #232c28; font: 1.03rem/1.65 system-ui, sans-serif }
+a { color: inherit; text-underline-offset: .23em }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 3px solid #416c56; outline-offset: 3px }
+header, main, footer { width: min(1080px, 90%); margin: auto }
+header, footer { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding: 1.35rem 0; border-bottom: 1px solid #afbab1 }
+header > a { font: 1.65rem Georgia, serif; text-decoration: none }
+nav { display: flex; gap: 1.35rem; flex-wrap: wrap }
+nav a { text-decoration: none; color: #505d55 }
+nav a[aria-current] { color: #345b47; text-decoration: underline; text-decoration-thickness: 2px }
+footer { border-top: 1px solid #afbab1; border-bottom: 0; margin-top: 4rem; font-size: .9rem; color: #505d55 }
+h1, h2, h3, p { margin: 0 }
+h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; line-height: 1.1 }
+
+.intro { padding: clamp(2.6rem, 6vw, 4.5rem) 0 2rem; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: end }
+.intro h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); letter-spacing: -.045em; text-wrap: balance }
+.intro p { font: 1.12rem/1.6 Georgia, serif; color: #3a4640; max-width: 46ch }
+
+.check { border-top: 1px solid #b8c1b9; padding-top: 2rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.4rem 2.4rem }
+.field { display: grid; gap: .35rem; align-content: start }
+.field.full { grid-column: 1 / -1 }
+.field label { font-weight: 650; font-size: .95rem }
+.field label small { font-weight: 400; color: #6b766f }
+.say { display: flex; gap: .5rem }
+input, textarea { width: 100%; font: inherit; color: inherit; background: #fff; border: 1px solid #b8c1b9; border-radius: 6px; padding: .65rem .8rem }
+textarea { min-height: 5.4rem; resize: vertical }
+input::placeholder, textarea::placeholder { color: #98a39b }
+.mic { flex: none; width: 46px; min-height: 46px; border: 1px solid #b8c1b9; background: #fff; border-radius: 6px; cursor: pointer; display: grid; place-items: center; color: #345b47 }
+.mic svg { width: 20px; height: 20px }
+.mic[aria-pressed="true"] { background: #345b47; color: #fff; border-color: #345b47; animation: listen 1.2s ease-in-out infinite }
+@keyframes listen { 50% { box-shadow: 0 0 0 6px rgba(52, 91, 71, .18) } }
+.mic-note { font-size: .84rem; color: #6b766f; min-height: 1.2em }
+.mic-note.bad { color: #9a3b2e }
+.no-speech .mic { display: none }
+.handles { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem }
+.actions { grid-column: 1 / -1; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap }
+.go { font: 600 1rem system-ui, sans-serif; color: #fff; background: #345b47; border: 0; border-radius: 999px; padding: .8rem 1.5rem; cursor: pointer; text-decoration: none; display: inline-block }
+.go:hover { background: #203c32 }
+.go:disabled { opacity: .55; cursor: progress }
+.hint { color: #6b766f; font-size: .88rem }
+.error { color: #9a3b2e }
+
+.status { margin-top: 2rem; display: none; font-size: .95rem; color: #3a4640 }
+.status.on { display: block }
+.status ol { margin: .5rem 0 0; padding-left: 1.2rem; color: #505d55 }
+.status li.now { color: #232c28; font-weight: 600 }
+.status li.done { color: #345b47 }
+
+/* report */
+.report { display: none; margin-top: 3rem; border-top: 1px solid #b8c1b9; padding-top: 2.2rem }
+.report.on { display: block }
+.verdict { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.3fr); gap: clamp(2rem, 5vw, 4rem); align-items: center }
+.score { display: flex; align-items: baseline; gap: .6rem }
+.score b { font: 6.5rem/0.9 Georgia, serif; letter-spacing: -.06em; font-weight: normal }
+.score span { font-size: 1.05rem; color: #505d55 }
+.levels { display: flex; align-items: flex-end; gap: 4px; height: 64px; margin-top: 1rem }
+.levels i { flex: 1; border-radius: 2px; background: #dfe4df }
+.levels i.on { background: #345b47 }
+.thesis { font: 2rem/1.15 Georgia, serif; letter-spacing: -.02em }
+.read { font: 1.08rem/1.6 Georgia, serif; color: #3a4640; margin-top: .6rem }
+.share { margin-top: 1rem; font-size: .95rem; color: #3a4640 }
+.share b { color: #345b47 }
+
+.block { margin-top: 1.4rem; border-top: 1px solid #c4ccc4 }
+.block > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 1rem; padding: 1.1rem 0 }
+.block > summary::-webkit-details-marker { display: none }
+.block > summary h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); letter-spacing: -.025em }
+.block > summary span { font-size: .88rem; color: #505d55; white-space: nowrap }
+.block > summary span::after { content: "Open"; margin-left: .6rem; color: #345b47; font-weight: 650 }
+.block[open] > summary span::after { content: "Close" }
+.block > summary:hover h2 { color: #345b47 }
+.block .summary { max-width: 70ch; color: #3a4640; margin: -.2rem 0 1rem }
+.tablewrap { overflow-x: auto; margin-bottom: 1.4rem }
+table { width: 100%; border-collapse: collapse; font-size: .93rem; min-width: 640px }
+th { text-align: left; font-weight: 650; font-size: .82rem; color: #505d55; padding: .55rem .7rem .55rem 0; border-bottom: 1px solid #b8c1b9 }
+td { vertical-align: top; padding: .7rem .7rem .7rem 0; border-bottom: 1px solid #e0e5df; line-height: 1.5 }
+td.sig { font-weight: 650; width: 18% }
+td.rate { width: 9rem }
+.pill { display: inline-block; font-size: .78rem; font-weight: 650; padding: .1rem .55rem; border-radius: 999px; border: 1px solid }
+.pill.strong { color: #fff; background: #345b47; border-color: #345b47 }
+.pill.fair { color: #345b47; border-color: #345b47 }
+.pill.weak { color: #8a5a2b; border-color: #d2a77a; background: #fbf3ea }
+.pill.none { color: #6b766f; border-color: #c9d1c8 }
+.cites a { display: inline-block; min-width: 1.6em; text-align: center; font-size: .78rem; font-weight: 650; color: #345b47; background: #eef3ee; border-radius: 4px; padding: 0 .3rem; margin: 0 .2rem .2rem 0; text-decoration: none }
+.cites a:hover { background: #345b47; color: #fff }
+.cites .none { color: #98a39b; font-size: .82rem }
+td.pts { width: 7.5rem; white-space: nowrap }
+.bar { height: 7px; border-radius: 6px; background: #e4e9e3; overflow: hidden; margin-top: .3rem }
+.bar i { display: block; height: 100%; background: #345b47 }
+.sources li { margin-bottom: .45rem; font-size: .9rem; line-height: 1.45 }
+.sources li small { color: #6b766f }
+.sources li:target { background: #eef3ee }
+.talk { margin-top: 2.4rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1.3rem 1.4rem; border-left: 3px solid #345b47; background: #fff }
+.talk p { font: 1.15rem Georgia, serif }
+.method { margin-top: 1.6rem; font-size: .85rem; color: #6b766f; max-width: 80ch }
+
+@media (max-width: 860px) {
+  .intro, .verdict, .check { grid-template-columns: 1fr }
+  .handles { grid-template-columns: 1fr 1fr }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } .mic[aria-pressed="true"] { animation: none } }
+
+.ghost{font:600 1rem system-ui,sans-serif;color:#345b47;background:none;border:1px solid #345b47;border-radius:999px;padding:.75rem 1.3rem;cursor:pointer}
+.ghost:hover{background:#eef3ee}
+input[aria-invalid="true"]{border-color:#9a3b2e}
+.grade{font:1.35rem Georgia,serif;margin-top:.8rem;color:#345b47}
+.readback{margin:.8rem 0 0;padding:1rem 1.2rem;background:#fff;border-left:3px solid #345b47;font:1.35rem/1.3 Georgia,serif}
+.readback span{display:block;font:1rem/1.55 system-ui,sans-serif;color:#505d55;margin-top:.5rem}
+.shape{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.8rem}
+.shape li{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:1rem;padding:.7rem 0;border-bottom:1px solid #e0e5df}
+.shape small{font-weight:650;color:#505d55;padding-top:.15rem}
+.shape p{font:1.15rem/1.5 Georgia,serif}
+.shape mark{background:#e3ede5;color:#203c32;padding:0 .2rem;border-radius:3px}
+.shape .ph{color:#8a5a2b;background:#fbf3ea;padding:0 .25rem;border-radius:3px;font-size:.95em}
+.talk-actions{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
+.also{margin-top:3rem;padding-top:1.4rem;border-top:1px solid #c4ccc4;color:#3a4640}
+@media(max-width:600px){.shape li{grid-template-columns:1fr;gap:.2rem}}
+
+select{width:100%;font:inherit;color:inherit;background:#fff;border:1px solid #b8c1b9;border-radius:6px;padding:.65rem .8rem}
+.modes{grid-column:1/-1;border:0;margin:0;padding:0;min-width:0}
+.modes legend{font-weight:650;font-size:.95rem;margin-bottom:.6rem;padding:0}
+.mode-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.mode{position:relative;cursor:pointer;display:block}
+.mode input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.mode>span{display:flex;flex-direction:column;gap:.3rem;height:100%;background:#fff;border:1px solid #c9d1c8;border-radius:8px;padding:1rem 1.1rem}
+.mode small{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:#6b766f;font-weight:600}
+.mode strong{font:1.3rem/1.15 Georgia,serif;font-weight:normal}
+.mode em{font-style:normal;font-size:.84rem;color:#345b47;font-weight:600}
+.mode span span{font-size:.9rem;line-height:1.45;color:#505d55}
+.mode:hover>span{border-color:#345b47}
+.mode input:checked+span{border:2px solid #345b47;background:#eef3ee;padding:calc(1rem - 1px) calc(1.1rem - 1px)}
+.mode input:focus-visible+span{outline:3px solid #416c56;outline-offset:3px}
+.mode-grid .mode:last-child{grid-column:1/-1}
+.mode-note{font-size:.85rem;color:#6b766f;margin-top:.7rem;max-width:90ch}
+.mode-tag{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:#345b47;font-weight:650;margin-bottom:.6rem}
+#line{max-width:28ch}
+#bet{max-width:70ch;margin-top:1rem}
+.plays h3{font:1.25rem/1.25 Georgia,serif;margin-bottom:.3rem}
+.plays p{font:1rem/1.6 system-ui,sans-serif;color:#3a4640}
+.big{font:1.35rem/1.35 Georgia,serif;max-width:50ch;margin-bottom:.8rem}
+.nots{margin:0 0 1.2rem;padding-left:1.2rem;line-height:1.7}
+textarea.agent{min-height:16rem;font:.86rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:#fbfbf8;margin-bottom:1rem}
+a.ghost{text-decoration:none;display:inline-block}
+.audit{grid-column:1/-1;border:0;margin:0;padding:0;min-width:0}
+.audit legend{font-weight:650;font-size:.95rem;margin-bottom:.6rem;padding:0}
+.audit-q{list-style:none;margin:0;padding:0;border-top:1px solid #d7dcd7}
+.audit-q li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6rem 1.5rem;align-items:center;padding:.75rem 0;border-bottom:1px solid #e0e5df}
+.audit-q p{line-height:1.45}
+.audit-q small{display:block;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:#6b766f;font-weight:650}
+.yn{display:flex;gap:.35rem}
+.yn label{position:relative;cursor:pointer}
+.yn input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.yn span{display:inline-block;font-size:.85rem;font-weight:600;padding:.35rem .8rem;border:1px solid #b8c1b9;border-radius:999px;background:#fff;color:#3a4640}
+.yn input:checked+span{background:#345b47;border-color:#345b47;color:#fff}
+.yn input:focus-visible+span{outline:3px solid #416c56;outline-offset:2px}
+.audit-verdict{margin-bottom:1rem}
+@media(max-width:600px){.audit-q li{grid-template-columns:1fr}}
+.persona{display:block;width:76px;height:76px;border-radius:50%;overflow:hidden;margin-bottom:.5rem;flex:none}
+.persona img,.persona svg{width:100%;height:100%;display:block;object-fit:cover}
+.persona.sm{display:inline-block;width:32px;height:32px;margin:0 .6rem 0 0;vertical-align:middle}
+.mode-tag{display:flex;align-items:center}
+@media(max-width:860px){.mode-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.mode-grid{grid-template-columns:1fr}}
+.nums{grid-column:1/-1;border:0;margin:0;padding:0;min-width:0}
+.nums legend{font-weight:650;font-size:.95rem;margin-bottom:.6rem;padding:0}
+.nums legend small{font-weight:400;color:#6b766f}
+.num-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.8rem}
+.num-grid label{display:grid;gap:.35rem;align-content:end;font-weight:600;font-size:.9rem}
+.num-grid label small{display:block;font-weight:400;color:#6b766f;font-size:.78rem}
+.fverdict{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.funnel{display:block;width:100%;height:auto}
+.funnel .fn{font:700 16px system-ui,sans-serif}
+.funnel .fl{font:600 17px system-ui,sans-serif;fill:#232c28}
+.funnel .fc{font:15px system-ui,sans-serif;fill:#6b766f}
+.funnel .fc.leak{fill:#c8582c;font-weight:700}
+.funnel .drip{animation:drip 2.4s ease-in infinite}
+@keyframes drip{0%{transform:translateY(-4px);opacity:0}30%{opacity:1}100%{transform:translateY(10px);opacity:0}}
+.fverdict .thesis{margin:.2rem 0 .6rem}
+.job{margin-top:.8rem;padding:.8rem 1rem;background:#fff;border-left:3px solid #c8582c;font-size:.98rem;line-height:1.5}
+.stabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;margin:2rem 0 1.4rem}
+.stab{position:relative;text-align:left;font:inherit;background:#fff;border:1px solid #c9d1c8;border-radius:10px;padding:.8rem .9rem;cursor:pointer;display:grid;gap:.15rem}
+.stab small{font:1.5rem/1 Georgia,serif;color:#345b47}
+.stab b{font-size:.9rem;font-weight:600;color:#3a4640}
+.stab i{position:absolute;top:.6rem;right:.7rem;font-style:normal;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#fff;background:#c8582c;border-radius:999px;padding:.1rem .5rem}
+.stab[aria-selected="true"]{border:2px solid #345b47;background:#eef3ee;padding:calc(.8rem - 1px) calc(.9rem - 1px)}
+.stab:hover{border-color:#345b47}
+.fcase{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(1.2rem,3vw,2.4rem);align-items:center;padding:1.4rem;background:#fff;border:1px solid #dfe4df;border-radius:14px}
+.case-svg{display:block;width:100%;height:auto}
+.case-svg .cfig{font:700 12px system-ui,sans-serif;fill:#fff}
+.fcase h3,.algo h3{font:1.6rem/1.2 Georgia,serif;letter-spacing:-.01em;margin-bottom:.3rem}
+.fcase h3 span{color:#c8582c}
+.figwhat{color:#505d55;font-size:.95rem;margin-bottom:.6rem}
+.fcase p{line-height:1.6}
+.fsrc{font-size:.82rem;color:#6b766f;margin-top:.6rem}
+.fsrc a{color:#345b47;font-weight:600}
+.algo{display:grid;grid-template-columns:64px minmax(0,1fr);gap:1.1rem;align-items:start;margin-top:1rem;padding:1.3rem 1.4rem;background:#203c32;color:#eef3ee;border-radius:14px}
+.algo .mode-tag{color:#98bba8}
+.algo h3{color:#fff}
+.algo p{line-height:1.6;color:#dfe9e2}
+.algo-badge svg{width:64px;height:64px;display:block}
+.algo.life{margin:0 0 1.2rem}
+.moves{margin:0 0 1rem;padding-left:1.3rem;display:grid;gap:.6rem;font:1.12rem/1.5 Georgia,serif;max-width:70ch}
+.metric{font-size:.95rem;color:#3a4640;margin-bottom:1rem}
+.timeline{list-style:none;margin:0 0 1rem;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.6rem;counter-reset:t}
+.timeline li{position:relative;background:#fff;border:1px solid #dfe4df;border-radius:10px;padding:.8rem .8rem .9rem;display:grid;gap:.25rem;align-content:start}
+.timeline li::before{content:"";position:absolute;top:-6px;left:.8rem;width:10px;height:10px;border-radius:50%;background:#345b47;box-shadow:0 0 0 3px #faf9f5}
+.timeline b{font:1.05rem Georgia,serif}
+.timeline small{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:#6b766f;font-weight:650}
+.timeline p{font-size:.88rem;line-height:1.45;color:#3a4640}
+.lifecase{font-size:.95rem;line-height:1.6;color:#3a4640;max-width:80ch;margin-bottom:1rem}
+.lifecase b{color:#232c28}
+@media(max-width:1000px){.timeline{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:860px){.num-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.fverdict,.fcase{grid-template-columns:1fr}.stabs{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.num-grid{grid-template-columns:1fr 1fr}.timeline{grid-template-columns:1fr 1fr}.algo{grid-template-columns:48px minmax(0,1fr)}.algo-badge svg{width:48px;height:48px}}
+@media(prefers-reduced-motion:reduce){.funnel .drip{animation:none}}
+.fverdict .funnel{max-width:520px}
+.ideas-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;margin:0 0 .9rem}
+.ideas-head h2{font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:-.025em}
+.ideas-head p{color:#505d55;font-size:.95rem;max-width:52ch}
+.ideas{list-style:none;margin:0 0 1.2rem;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.ideas li{background:#fff;border:1px solid #dfe4df;border-radius:12px;padding:1rem 1.1rem 1.1rem;display:grid;gap:.4rem;align-content:start;transition:border-color .15s,transform .15s}
+.ideas li:hover{border-color:#345b47;transform:translateY(-2px)}
+.ideas h3{font:1.15rem/1.25 Georgia,serif}
+.ideas p{font-size:.92rem;line-height:1.5;color:#3a4640}
+.eff{justify-self:start;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;border-radius:999px;padding:.15rem .55rem}
+.eff-low{background:#e3ede5;color:#203c32}
+.eff-medium{background:#fbf0e3;color:#8a5a2b}
+.eff-high{background:#f6e1da;color:#9e4320}
+.nod{margin-top:.7rem;font:italic .92rem/1.5 Georgia,serif;color:#6b766f}
+.life-rule{font:1.05rem/1.5 Georgia,serif;color:#3a4640;margin:0 0 1rem;max-width:70ch}
+@media(max-width:860px){.ideas{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.ideas{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.ideas li{transition:none}.ideas li:hover{transform:none}}
+/* v2: three questions, chips */
+.fx .q{grid-column:1/-1;border:0;margin:0;padding:0;min-width:0}
+.fx .q legend{display:flex;align-items:center;gap:.6rem;font:1.35rem/1.2 Georgia,serif;margin-bottom:.8rem;padding:0}
+.fx .q legend i{font:700 .8rem/1 system-ui,sans-serif;font-style:normal;width:1.6rem;height:1.6rem;border-radius:50%;display:inline-grid;place-items:center;background:#345b47;color:#fff;flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:.55rem}
+.chip{position:relative;display:block}
+.chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chip span{display:block;background:#fff;border:1px solid #c9d1c8;border-radius:999px;padding:.55rem 1rem;font-size:.95rem;font-weight:600;color:#3a4640;transition:border-color .15s,background .15s}
+.chip input:checked+span{border:2px solid #345b47;background:#eef3ee;padding:calc(.55rem - 1px) calc(1rem - 1px);color:#203c32}
+.chip input:focus-visible+span{outline:3px solid #416c56;outline-offset:3px}
+.chip:hover span{border-color:#345b47}
+.hurts,#stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem}
+.chip.card span{border-radius:12px;padding:.85rem 1rem;font-weight:400;font-size:.92rem;line-height:1.4;height:100%;box-sizing:border-box}
+.chip.card input:checked+span{padding:calc(.85rem - 1px) calc(1rem - 1px)}
+.chip.card b{display:block;font:1.1rem/1.2 Georgia,serif;font-weight:normal;color:#203c32;margin-bottom:.2rem}
+.numbers{margin-top:.9rem}
+.numbers summary{cursor:pointer;color:#345b47;font-weight:650;font-size:.95rem;list-style:none;display:inline-block}
+.numbers summary::-webkit-details-marker{display:none}
+.numbers summary::before{content:"+ "}
+.numbers[open] summary::before{content:"− "}
+.nums-note{font-size:.88rem;color:#6b766f;margin:.6rem 0 .7rem}
+.auto{font-size:.92rem;color:#3a4640;margin-top:.7rem;min-height:1.2em}
+.auto b{color:#c8582c}
+.nm label small{font-weight:400;color:#6b766f}
+.fverdict.solo{grid-template-columns:1fr;max-width:72ch}
+.stabs{grid-template-columns:repeat(6,minmax(0,1fr))}
+.stab small{font:600 .75rem system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#6b766f}
+.stab b{font:1.05rem/1.2 Georgia,serif;font-weight:normal;color:#203c32}
+.like{font-size:.84rem;color:#505d55;border-top:1px dashed #dfe4df;padding-top:.5rem;margin-top:.2rem}
+.like a{color:#c8582c;font-weight:700;text-decoration:none}
+.like a:hover{text-decoration:underline}
+.more{margin:-.4rem 0 1.4rem}
+.more>summary{cursor:pointer;color:#345b47;font-weight:650;font-size:.95rem;padding:.4rem 0}
+.more[open]>summary{margin-bottom:.8rem}
+.ideas-head.proof{margin-top:2.2rem}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin-bottom:1.2rem}
+.case-card{background:#fff;border:1px solid #dfe4df;border-radius:12px;padding:1rem 1.1rem;display:grid;gap:.3rem;align-content:start}
+.case-card .tag{font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#345b47}
+.case-card .cb{font-weight:650;font-size:.95rem}
+.case-card .cb small{font-weight:400;color:#6b766f;font-size:.8rem;margin-left:.3rem}
+.case-card .cf{font:1.9rem/1.05 Georgia,serif;color:#c8582c;letter-spacing:-.02em}
+.case-card .cw{font-size:.9rem;color:#505d55;line-height:1.4}
+.case-card .cm{font:1rem/1.45 Georgia,serif;color:#232c28;margin-top:.2rem}
+.case-card .cs{font-size:.8rem;margin-top:.3rem}
+.case-card .cs a{color:#345b47;font-weight:600}
+.case-card.caution{background:#fbf3ee;border-color:#ecd3c6}
+.case-card.caution .tag,.case-card.caution .cf{color:#9e4320}
+.cases.warn{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lib{margin-top:3rem}
+.lib-filters{display:grid;gap:.6rem;margin-bottom:1.1rem}
+.lchip{font:inherit;font-size:.85rem;font-weight:600;background:#fff;border:1px solid #c9d1c8;border-radius:999px;padding:.35rem .8rem;cursor:pointer;color:#3a4640}
+.lchip[aria-pressed="true"]{background:#345b47;border-color:#345b47;color:#fff}
+.lchip:hover{border-color:#345b47}
+.empty{color:#6b766f}
+@media(max-width:1000px){.stabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){.cases{grid-template-columns:1fr 1fr}.hurts,#stages{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.cases,.cases.warn,.hurts,#stages{grid-template-columns:1fr}.stabs{grid-template-columns:1fr 1fr}.case-card .cf{font-size:1.6rem}}
+@media(prefers-reduced-motion:reduce){.chip span{transition:none}}
+.playbook{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:clamp(1.2rem,3vw,2.4rem);align-items:center;margin:2rem 0 .6rem;padding:1.5rem 1.6rem;background:#203c32;color:#eef3ee;border-radius:14px}
+.playbook .mode-tag{color:#98bba8}
+.playbook .pb-n{font:2.6rem/1 Georgia,serif;color:#f2b38f;letter-spacing:-.02em}
+.playbook .pb-w{font-size:.92rem;color:#cfdcd3;margin-top:.4rem;line-height:1.4}
+.playbook h2{font:1.6rem/1.2 Georgia,serif;color:#fff;margin-bottom:.4rem}
+.playbook .pb-m{font:1.15rem/1.5 Georgia,serif;color:#fff}
+.playbook .pb-why{font-size:.9rem;color:#b9cbbf;margin-top:.5rem}
+.playbook .fsrc{color:#98bba8}.playbook .fsrc a{color:#fff}
+.stab small{font:700 .75rem system-ui,sans-serif}
+@media(max-width:700px){.playbook{grid-template-columns:1fr}}
+header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a:hover{color:#232c28;text-decoration:underline}footer{font-size:inherit;color:inherit;margin-top:4rem}footer a{color:inherit}</style>
+<style id="hygiene">a{text-decoration-thickness:1px!important;text-underline-offset:.22em!important}a:hover{text-decoration-thickness:2px!important}:focus-visible{outline:2px solid #345b47;outline-offset:3px;border-radius:4px}img,svg,video{max-width:100%}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}</style></head>
+<body>
+<header id="top"><a href="./" aria-label="Sonam Bala home">Sonam Bala</a><nav aria-label="Main"><a href="./">Work</a><a href="about.html">About</a><a href="bookstack.html">Bookstack</a><a href="travelogues.html">Travelogues</a><a href="stumble.html">Stumble</a><a href="./#tools" aria-current="page">Tools</a><a href="contact.html">Contact</a></nav></header>
+<main id="main">
+  <section class="intro">
+    <h1>Find the leak. Borrow the fix.</h1>
+    <p>Answer three questions. Get the plays that fit, and the playbook of a brand that already ran them.</p>
+  </section>
+
+  <form class="check fx" id="brief" novalidate>
+    <fieldset class="q full">
+      <legend><i>1</i> What are you building?</legend>
+      <div class="chips" id="cats"></div>
+    </fieldset>
+    <fieldset class="q full">
+      <legend><i>2</i> Where does it hurt most?</legend>
+      <div class="hurts" id="hurts"></div>
+      <details class="numbers" id="numbers"><summary>Not sure? Let your numbers decide</summary>
+        <p class="nums-note">Last month. Rough is fine.</p>
+        <div class="num-grid">
+          <label><span>Visitors</span><input type="number" id="v" min="0" inputmode="numeric" placeholder="20000"></label>
+          <label><span>Signed up <small>or bought</small></span><input type="number" id="s" min="0" inputmode="numeric" placeholder="900"></label>
+          <label><span>Got it <small>hit the aha moment</small></span><input type="number" id="a" min="0" inputmode="numeric" placeholder="260"></label>
+          <label><span>Still active <small>a month on</small></span><input type="number" id="r" min="0" inputmode="numeric" placeholder="110"></label>
+          <label><span>Paying</span><input type="number" id="p" min="0" inputmode="numeric" placeholder="40"></label>
+        </div>
+        <p class="auto" id="auto" aria-live="polite"></p>
+      </details>
+    </fieldset>
+    <fieldset class="q full">
+      <legend><i>3</i> What can you put behind it?</legend>
+      <div class="chips" id="stages"></div>
+    </fieldset>
+    <div class="field full nm">
+      <label for="n">Product name <small>Optional</small></label>
+      <input id="n" name="n" maxlength="40" placeholder="For example: Tidepool">
+    </div>
+    <div class="actions">
+      <button class="go" type="submit">Show me the plays</button>
+      <button class="ghost" type="button" id="example">Try an example</button>
+      <span class="error" id="err" role="alert"></span>
+    </div>
+  </form>
+
+  <section class="report" id="report" aria-live="polite" tabindex="-1">
+    <div id="out"></div>
+    <div class="talk"><p>Want a second pair of eyes on the funnel?</p><div class="talk-actions"><button class="ghost" type="button" id="copy">Copy a link to this</button><a class="go" id="mail" href="#">Email me about it</a></div></div>
+    <p class="method">How it works: your answers pick one step of the funnel to work on. Plays are sorted by what your budget can carry. Each playbook is a real brand’s move, linked to its source, picked from your category where one fits. If you add numbers, the step after sign-up that keeps the fewest people is chosen, unless sign-up itself is under 1%.</p>
+  </section>
+  <section class="also"><p>Need the plan next? <a href="on-call.html">Put me on your brand</a>.</p></section>
+</main>
+<footer><a href="mailto:mailsonamb@gmail.com">Get in touch</a><a href="mailto:mailsonamb@gmail.com?subject=Bug%20report%3A%20Funnel%20fixer&amp;body=Page%3A%20https%3A//sonambala.com/funnel.html%0A%0AWhat%20happened%3A%0A%0AWhat%20you%20expected%3A%0A%0ASteps%20to%20repeat%20it%3A%0A%0ABrowser%20and%20device%3A%0A" class="bug" data-bug>Report a bug</a><a href="#top">Back to top</a></footer>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const fmt = n => n >= 10000 ? Math.round(n / 1000) + 'k' : n >= 1000 ? (n / 1000).toFixed(1).replace(/\.0$/, '') + 'k' : String(Math.round(n));
+  const pct = x => (x >= .1 ? Math.round(x * 100) : Math.round(x * 1000) / 10) + '%';
+
+  // [brand, category, step, figure, what it means, the move, source name, source url]
+  const CASES = [["Dollar Shave Club", "d2c", "find", "12,000", "orders in the first 48 hours", "Launched with one blunt, funny founder video instead of an ad budget.", "Wikipedia", "https://en.wikipedia.org/wiki/Dollar_Shave_Club"], ["Old Spice", "d2c", "find", "11M", "online views by June 2010, plus the Cannes Grand Prix", "Spoke to the person who buys the body wash, not the one who wears it.", "Wikipedia", "https://en.wikipedia.org/wiki/The_Man_Your_Man_Could_Smell_Like"], ["Red Bull", "media", "find", "9.5M", "people watching one live stream at once", "Funded a stunt so big it became the news, then streamed it themselves.", "Wikipedia", "https://en.wikipedia.org/wiki/Red_Bull_Stratos"], ["Amul", "d2c", "find", "Since 1966", "one character commenting on the week’s news", "Topical one-liners on billboards kept a butter brand in the conversation for decades.", "Wikipedia", "https://en.wikipedia.org/wiki/Amul_girl"], ["Dove", "d2c", "find", "96%", "of women the campaign set out to convince they’re beautiful", "Took a side on a belief its buyers already held, and made the ad about them.", "Wikipedia", "https://en.wikipedia.org/wiki/Dove_Real_Beauty_Sketches"], ["ALS Association", "media", "find", "$41.8M", "raised from 739,000 new donors in about three weeks", "A challenge you do, film and pass on to three friends.", "Wikipedia", "https://en.wikipedia.org/wiki/Ice_Bucket_Challenge"], ["Allbirds", "d2c", "find", "$119k", "raised on Kickstarter in five days", "Tested demand with pre-orders before building a factory line.", "Wikipedia", "https://en.wikipedia.org/wiki/Allbirds"], ["Gymshark", "d2c", "find", "£30k", "of one tracksuit sold in 30 minutes after a trade show", "Dressed the right people at the right event and let social do the rest.", "Wikipedia", "https://en.wikipedia.org/wiki/Gymshark"], ["Nike", "d2c", "find", "Top 5", "ad slogans of the 20th century, per Advertising Age", "Three words about the buyer, not the shoe.", "Wikipedia", "https://en.wikipedia.org/wiki/Nike,_Inc."], ["Liquid Death", "d2c", "find", "Water", "sold like a heavy-metal energy drink", "Took a boring category and gave it a villain’s tone of voice.", "Wikipedia", "https://en.wikipedia.org/wiki/Liquid_Death"], ["Monzo", "fin", "find", "96 sec", "to raise £1M from its own community", "Let customers own a piece, so they talked about it like it was theirs.", "Wikipedia", "https://en.wikipedia.org/wiki/Monzo"], ["Nubank", "fin", "find", "Record", "Guinness world record for the largest unboxing", "Turned a credit card delivery into a moment people film.", "Wikipedia", "https://en.wikipedia.org/wiki/Nubank"], ["Squarespace", "saas", "find", "2014–2026", "Super Bowl spots, year after year", "Bought the biggest stage every year, so the name felt established.", "Wikipedia", "https://en.wikipedia.org/wiki/Squarespace"], ["HubSpot", "saas", "find", "Free tools", "called its most effective inbound feature by HBR", "Gave away a website grader that diagnosed the problem it sells the cure for.", "Wikipedia", "https://en.wikipedia.org/wiki/HubSpot"], ["Away", "d2c", "find", "Podcast + magazine", "launched by a luggage brand", "Published about travel, so the brand showed up before the purchase.", "Wikipedia", "https://en.wikipedia.org/wiki/Away_(luggage)"], ["Glossier", "d2c", "find", "Blog first", "the brand grew out of the Into the Gloss blog", "Built the audience before the product, then made what readers asked for.", "Wikipedia", "https://en.wikipedia.org/wiki/Glossier"], ["Warby Parker", "d2c", "find", "School bus", "turned into a travelling store", "Took the shop to the audience for a few weeks at a time.", "Wikipedia", "https://en.wikipedia.org/wiki/Warby_Parker"], ["IKEA", "d2c", "find", "328 pages", "memorised by one person for a catalogue launch, a Webby winner", "Made the boring annual launch into a feat people shared.", "Wikipedia", "https://en.wikipedia.org/wiki/IKEA"], ["Pokémon Go", "app", "find", "10M", "downloads in the first week", "Put a loved character into the streets people already walk.", "Wikipedia", "https://en.wikipedia.org/wiki/Pokémon_Go"], ["Figma", "saas", "find", "Community", "designers publish files others can copy", "Turned users’ work into the product’s shop window.", "Wikipedia", "https://en.wikipedia.org/wiki/Figma"], ["Wise", "fin", "find", "Caution", "the UK ad regulator called a ‘save up to 90%’ claim misleading", "Strong claims work only if every customer can hit them.", "Wikipedia", "https://en.wikipedia.org/wiki/Wise_(company)"], ["Superhuman", "saas", "find", "22% → 58%", "of users who’d be ‘very disappointed’ without it", "Rebuilt the pitch around the users who loved it most.", "First Round Review", "https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit"], ["Zerodha", "fin", "find", "No. 1", "retail broker in India by active clients, from 2019", "Spent on free investor education instead of ads.", "Wikipedia", "https://en.wikipedia.org/wiki/Zerodha"], ["Obama 2008", "media", "sign", "+40.6%", "sign-up rate from one splash-page test", "Tested the image and button, and the plain family photo won.", "Optimizely", "https://www.optimizely.com/insights/blog/how-obama-raised-60-million-by-running-a-simple-experiment/"], ["Duolingo", "app", "sign", "500,000", "people on the waiting list at launch", "A private beta made the free app feel worth queuing for.", "Wikipedia", "https://en.wikipedia.org/wiki/Duolingo"], ["Clubhouse", "app", "sign", "$400", "price of invite codes on eBay", "Invite-only made access itself the status symbol.", "Wikipedia", "https://en.wikipedia.org/wiki/Clubhouse_(app)"], ["Robinhood", "fin", "sign", "1M", "people on the waitlist before launch", "Showed each person their place in line and let referrals move them up.", "Prefinery", "https://www.prefinery.com/blog/referral-programs/prelaunch-campaign/robinhood/"], ["Harry’s", "d2c", "sign", "100,000", "emails in one week before launch", "Referral tiers: invite friends, unlock free product.", "Prefinery", "https://prefinery.com/blog/referral-programs/prelaunch-campaign/harrys"], ["Jio", "app", "sign", "50M", "subscribers in 83 days", "Free data and calls for launch months removed every reason to wait.", "Wikipedia", "https://en.wikipedia.org/wiki/Jio"], ["Dream11", "app", "sign", "1M → 45M", "registered users from 2014 to 2018", "Free-to-play fantasy cricket with paid contests on top.", "Wikipedia", "https://en.wikipedia.org/wiki/Dream11"], ["Gmail", "app", "sign", "1 GB", "free storage at launch, far above rivals", "Led with one number so big it did the selling.", "Wikipedia", "https://en.wikipedia.org/wiki/Gmail"], ["Pinterest", "app", "sign", "Invite-only", "until August 2012", "Grew slowly through invites and tight-knit early communities first.", "Wikipedia", "https://en.wikipedia.org/wiki/Pinterest"], ["Warby Parker", "d2c", "sign", "5 frames", "sent home to try free for five days", "Took the risk out of buying glasses online.", "Wikipedia", "https://en.wikipedia.org/wiki/Warby_Parker"], ["Instagram", "app", "sign", "1M", "Android downloads in under a day", "Launched on a new platform only when the core loop was proven.", "Wikipedia", "https://en.wikipedia.org/wiki/Instagram"], ["Figma", "saas", "sign", "Free preview", "invite-only beta from December 2015", "Got designers in free, in the browser, with nothing to install.", "Wikipedia", "https://en.wikipedia.org/wiki/Figma"], ["PhonePe", "fin", "sign", "UPI", "built on the government’s free payments rail", "Rode a public rail so sign-up needed nothing but a bank account.", "Wikipedia", "https://en.wikipedia.org/wiki/PhonePe"], ["Calendly", "saas", "sign", "Free", "for individuals from launch", "Free for one person, paid when the team needs it.", "Wikipedia", "https://en.wikipedia.org/wiki/Calendly"], ["Slack", "saas", "act", "2,000", "messages, the point where a team has really tried Slack", "Picked one number for ‘tried it for real’ and designed onboarding to hit it.", "Mixpanel", "https://mixpanel.com/blog/magic-numbers-are-an-illusion/"], ["Facebook", "app", "act", "7 friends", "in ten days predicted who would stay", "Pointed every early screen at finding friends.", "Andrew Chen", "https://andrewchen.com/my-quora-answer-to-how-do-you-find-insights-like-facebooks-7-friends-in-10-days-to-grow-your-product-faster/"], ["Twitter", "app", "act", "30", "accounts followed, the point users came back", "Rebuilt sign-up around suggesting people to follow.", "Mattermark", "https://mattermark.com/putting-it-all-together-how-josh-elman-identified-a-growth-driver-at-twitter/"], ["Canva", "saas", "act", "750,000", "users in year one", "Drag-and-drop templates for people with no design training.", "Wikipedia", "https://en.wikipedia.org/wiki/Canva"], ["WhatsApp", "app", "act", "250,000", "active users soon after version 2.0", "Narrowed to one job, messaging, and used push to pull people back in.", "Wikipedia", "https://en.wikipedia.org/wiki/WhatsApp"], ["Instagram", "app", "act", "1M", "registered users within about two months", "Cut the Burbn check-in app down to the one thing people used: photos with filters.", "Wikipedia", "https://en.wikipedia.org/wiki/Instagram"], ["Warby Parker", "d2c", "act", "AR try-on", "Webby People’s Voice winner, 2019", "Let people see the frames on their own face before ordering.", "Wikipedia", "https://en.wikipedia.org/wiki/Warby_Parker"], ["Airbnb", "market", "act", "+19%", "bookings, on average, for listings with pro photos", "Fixed the listing photos for hosts, because photos sell the stay.", "Airbnb", "https://www.airbnb.com/professional_photography"], ["Urban Company", "market", "act", "15 min", "for on-demand home help in parts of Mumbai", "Shrank the wait until trying it felt like no risk.", "Wikipedia", "https://en.wikipedia.org/wiki/Urban_Company"], ["Swiggy", "market", "act", "Dark stores", "for instant grocery delivery", "Owned the stock so the first order arrived fast.", "Wikipedia", "https://en.wikipedia.org/wiki/Swiggy"], ["Shopify", "saas", "act", "Built by a shop", "started as the founders’ own snowboard store", "The product was the tool they needed to sell, so the first steps were the right ones.", "Wikipedia", "https://en.wikipedia.org/wiki/Shopify"], ["Notion", "saas", "act", "1M", "custom agents built by users", "Users build their own set-up, so the product becomes theirs.", "Wikipedia", "https://en.wikipedia.org/wiki/Notion_(productivity_software)"], ["Duolingo", "app", "ret", "4.5x", "daily users in four years", "Streaks, leaderboards and notifications, each tested in small steps.", "Lenny’s Newsletter", "https://www.lennysnewsletter.com/p/how-duolingo-reignited-user-growth"], ["Spotify", "media", "ret", "1.7B", "streams from Discover Weekly within five months", "A fresh, personal playlist every Monday gave people a reason to open the app.", "Wikipedia", "https://en.wikipedia.org/wiki/Spotify"], ["Netflix", "media", "ret", "$1B", "a year saved by recommendations keeping subscribers", "Personal picks on the home screen so there is always something next.", "The Motley Fool", "https://www.fool.com/investing/2016/06/19/how-netflixs-ai-saves-it-1-billion-every-year.aspx"], ["Chewy", "market", "ret", "66%", "of sales from automatic repeat orders", "Autoship: pet food arrives before you run out.", "Wikipedia", "https://en.wikipedia.org/wiki/Chewy_(company)"], ["Amazon Prime", "market", "ret", "200M", "paying subscribers worldwide", "Pay once, and every future order feels free to ship.", "Wikipedia", "https://en.wikipedia.org/wiki/Amazon_(company)"], ["Strava", "app", "ret", "Segments", "leaderboards for every climb and stretch", "Turned the same daily run into a contest with yourself and others.", "Wikipedia", "https://en.wikipedia.org/wiki/Strava"], ["Pokémon Go", "app", "ret", "Monthly", "Community Day events", "A fixed date each month gives lapsed players a reason to return.", "Wikipedia", "https://en.wikipedia.org/wiki/Pokémon_Go"], ["Starbucks", "d2c", "ret", "Rewards", "stars for every drink, then mobile ordering", "Loyalty plus skip-the-queue ordering made the app a habit.", "Wikipedia", "https://en.wikipedia.org/wiki/Starbucks"], ["Zomato", "market", "ret", "Gold", "paid membership with dining and delivery offers", "A membership that makes the next order feel already paid for.", "Wikipedia", "https://en.wikipedia.org/wiki/Zomato"], ["Chime", "fin", "ret", "$0", "overdraft fees with SpotMe", "Removed the moment customers usually resent their bank.", "Wikipedia", "https://en.wikipedia.org/wiki/Chime_(company)"], ["BeReal", "app", "ret", "Daily", "prompt at a random time, later copied by Instagram and TikTok", "One notification a day, shared by everyone at the same moment.", "Wikipedia", "https://en.wikipedia.org/wiki/BeReal"], ["Salesforce", "saas", "ret", "IdeaExchange", "customers suggest and vote on features", "Gave customers a say in the roadmap, so they stay to see it ship.", "Wikipedia", "https://en.wikipedia.org/wiki/Salesforce"], ["Nykaa", "d2c", "ret", "Community", "Nykaa Network for beauty fans since 2018", "Gave customers a place to talk to each other, not just buy.", "Wikipedia", "https://en.wikipedia.org/wiki/Nykaa"], ["Paytm", "fin", "ret", "Paid loyalty", "Paytm First subscription", "Charged for a membership that bundles reasons to keep paying with Paytm.", "Wikipedia", "https://en.wikipedia.org/wiki/Paytm"], ["Calm", "app", "ret", "Sleep Stories", "a nightly reason to open a meditation app", "Attached the product to something people do every night anyway.", "Wikipedia", "https://en.wikipedia.org/wiki/Calm_(company)"], ["Spotify", "media", "ret", "Family", "one Premium plan for up to five people", "Put the whole household on one account, so leaving means moving everyone.", "Wikipedia", "https://en.wikipedia.org/wiki/Spotify"], ["Mailchimp", "saas", "pay", "Freemium", "added in 2009 to a paid-only product", "Went free for small lists, so customers grow into paying.", "Wikipedia", "https://en.wikipedia.org/wiki/Mailchimp"], ["Candy Crush", "app", "pay", "2.3%", "of players pay, enough for nearly $1M a day at peak", "Free to finish, with paid shortcuts for the impatient.", "Wikipedia", "https://en.wikipedia.org/wiki/Candy_Crush_Saga"], ["Fortnite", "app", "pay", "Battle Pass", "seasonal pass that rewards play", "Paid for progress you earn by playing, renewed each season.", "Wikipedia", "https://en.wikipedia.org/wiki/Fortnite_Battle_Royale"], ["Tinder", "app", "pay", "Tinder Plus", "unlimited right swipes for subscribers", "Free version caps the thing heavy users want most.", "Wikipedia", "https://en.wikipedia.org/wiki/Tinder_(app)"], ["Snapchat", "app", "pay", "1M", "Snapchat+ subscribers in about two months", "Small perks for the most engaged, at a small price.", "Wikipedia", "https://en.wikipedia.org/wiki/Snapchat"], ["Monzo", "fin", "pay", "50,000", "Monzo Plus sign-ups in the first month", "A paid tier for the people already using the free app daily.", "Wikipedia", "https://en.wikipedia.org/wiki/Monzo"], ["Spotify", "media", "pay", "Half price", "Premium for students", "Priced for the age when listening habits form.", "Wikipedia", "https://en.wikipedia.org/wiki/Spotify"], ["Grammarly", "saas", "pay", "Freemium", "basic checks free, style and plagiarism paid", "Free catches errors; paid makes writing better.", "Wikipedia", "https://en.wikipedia.org/wiki/Grammarly"], ["Peloton", "app", "pay", "$49.99", "monthly membership on top of the bike", "Sell the hardware once, the classes every month.", "Wikipedia", "https://en.wikipedia.org/wiki/Peloton_Interactive"], ["Calm", "app", "pay", "4M", "paid subscribers", "A free taste, then a subscription for the full library.", "Wikipedia", "https://en.wikipedia.org/wiki/Calm_(company)"], ["Substack", "media", "pay", "500,000", "paying subscribers across its writers by 2021", "Writers keep most of the money, so they push readers to pay.", "Wikipedia", "https://en.wikipedia.org/wiki/Substack"], ["Amazon Prime", "market", "pay", "$79 → $99", "annual fee raised in 2014", "Added value first, then raised the price on proven fans.", "Wikipedia", "https://en.wikipedia.org/wiki/Amazon_Prime"], ["Costco", "market", "pay", "52M", "members affected by a fee rise in 2024", "The membership fee is the business; the shop is the reason to renew.", "Wikipedia", "https://en.wikipedia.org/wiki/Costco"], ["Basecamp", "saas", "pay", "Pay once", "ONCE software you buy and run yourself", "Tried a one-off price where everyone else charges monthly.", "Wikipedia", "https://en.wikipedia.org/wiki/Basecamp_(software)"], ["Telegram", "app", "pay", "Profitable", "in 2024 on Premium and ads", "Kept the core free and sold extras to the most active users.", "Wikipedia", "https://en.wikipedia.org/wiki/Telegram_(software)"], ["Klarna", "fin", "pay", "$7.99", "a month for Klarna Plus", "A small subscription for the most frequent shoppers.", "Wikipedia", "https://en.wikipedia.org/wiki/Klarna"], ["Flipkart", "market", "pay", "1.3M", "phones sold in 20 hours during Big Billion Days", "One yearly sale big enough to be an event.", "Wikipedia", "https://en.wikipedia.org/wiki/Flipkart"], ["Bing", "saas", "pay", "$100M+", "a year from one small ad-headline change", "Tested small ideas at scale instead of debating them.", "Harvard Business Review, via NYU", "https://web-docs.stern.nyu.edu/executive/The%20Surprising%20Power%20of%20Online%20Experiments.pdf"], ["Nykaa", "d2c", "pay", "Own label", "Nykaa Cosmetics from 2015", "Used what sold on the store to launch higher-margin own brands.", "Wikipedia", "https://en.wikipedia.org/wiki/Nykaa"], ["Shopify", "saas", "pay", "$5.1B+", "advanced to merchants through Shopify Capital", "Lent against sales it already processes.", "Wikipedia", "https://en.wikipedia.org/wiki/Shopify"], ["Dropbox", "saas", "ref", "+60%", "sign-ups, permanently, from a two-sided referral", "Extra storage for the inviter and the invited.", "Drew Houston, Startup Lessons Learned", "https://www.slideshare.net/slideshow/dropbox-startup-lessons-learned-3836587/3836587"], ["PayPal", "fin", "ref", "$10", "deposited in new users’ accounts", "Paid people to join, and to bring friends.", "Wikipedia", "https://en.wikipedia.org/wiki/PayPal"], ["Hotmail", "app", "ref", "2M", "users in about seven months, while a rival spent $20M on ads", "Every email sent ended with an invite to get a free account.", "TechCrunch", "https://techcrunch.com/2009/10/18/ps-i-love-you-get-your-free-email-at-hotmail"], ["Airbnb", "market", "ref", "300%", "user growth credited to the rebuilt referral programme", "Rebuilt referrals around travel credit for both the inviter and the friend.", "GIGAZINE, on Airbnb’s engineering post", "https://wbgsv0a.gigazine.net/gsc_news/en/20141021-airbnb-referrals-tracking-system"], ["Spotify Wrapped", "media", "ref", "90M", "people sharing their Wrapped stats", "A year of listening, turned into a story people want to post.", "Wikipedia", "https://en.wikipedia.org/wiki/Spotify"], ["Wordle", "media", "ref", "Emoji grid", "results anyone could share without spoilers", "The share format was the growth engine.", "Wikipedia", "https://en.wikipedia.org/wiki/Wordle"], ["Calendly", "saas", "ref", "Every invite", "shows the product to someone new", "Using the product means sending it to someone who isn’t a user yet.", "Wikipedia", "https://en.wikipedia.org/wiki/Calendly"], ["Venmo", "fin", "ref", "Social feed", "friends see payments, with emojis", "Made splitting a bill something your friends see.", "Wikipedia", "https://en.wikipedia.org/wiki/Venmo"], ["Tupperware", "d2c", "ref", "Parties", "customers selling to friends at home", "Customers became the shop.", "Wikipedia", "https://en.wikipedia.org/wiki/Tupperware_Brands"], ["Trello", "saas", "ref", "Power-Ups", "third-party extensions", "Let other tools build on top, so their users find you.", "Wikipedia", "https://en.wikipedia.org/wiki/Trello"], ["Loom", "saas", "ref", "SDK", "a Loom record button inside other apps", "Put the product inside other products.", "Wikipedia", "https://en.wikipedia.org/wiki/Loom_(company)"], ["Patreon", "media", "ref", "80M", "users, brought by creators to their own pages", "Creators do the marketing because the page earns them money.", "Wikipedia", "https://en.wikipedia.org/wiki/Patreon"], ["Harry’s", "d2c", "ref", "77%", "of pre-launch sign-ups came through referrals", "Tiered rewards for inviting friends made sharing a game.", "Prefinery", "https://prefinery.com/blog/referral-programs/prelaunch-campaign/harrys"], ["Robinhood", "fin", "ref", "Move up", "the waitlist for every friend who joined", "Referrals bought a better place in line.", "Prefinery", "https://www.prefinery.com/blog/referral-programs/prelaunch-campaign/robinhood/"], ["Zoom", "saas", "ref", "Free link", "anyone joins a meeting without paying", "Every meeting introduces the product to guests.", "Wikipedia", "https://en.wikipedia.org/wiki/Zoom_Communications"], ["Coca-Cola", "d2c", "find", "+4%", "category share in Australia from Share a Coke", "Printed 250 popular first names on bottles, so people hunted for theirs and shared it.", "Wikipedia", "https://en.wikipedia.org/wiki/Share_a_Coke"], ["Oreo", "d2c", "find", "15,000", "retweets of one post during a Super Bowl blackout", "Had a team ready to react in minutes, not days.", "Wikipedia", "https://en.wikipedia.org/wiki/Oreo"], ["Wendy’s", "d2c", "find", "Roasts", "sarcastic replies that became a social media case study", "Gave the brand account a sharp, consistent personality.", "Wikipedia", "https://en.wikipedia.org/wiki/Wendy's"], ["Lush", "d2c", "find", "$0", "on TV ads or celebrity endorsements", "Spent on in-store samples and let customers make the content.", "Wikipedia", "https://en.wikipedia.org/wiki/Lush_(company)"], ["Burger King", "d2c", "find", "Viral", "Subservient Chicken web ads", "Made an ad people played with, not one they sat through.", "Wikipedia", "https://en.wikipedia.org/wiki/Burger_King"], ["Heinz", "d2c", "find", "57", "Varieties, a number picked for luck in 1896", "One memorable number can carry a brand for a century.", "Wikipedia", "https://en.wikipedia.org/wiki/Heinz"], ["Groupon", "market", "find", "16 months", "to a $1B valuation, then the fastest ever", "A daily deal email gave people a reason to open it every morning.", "Wikipedia", "https://en.wikipedia.org/wiki/Groupon"], ["Product Hunt", "saas", "find", "Email list", "the whole product on launch day", "Tested the idea as a newsletter before writing the app.", "Wikipedia", "https://en.wikipedia.org/wiki/Product_Hunt"], ["Hims & Hers", "d2c", "find", "Caution", "a Super Bowl ad criticised for leaving out risks", "Bold reach needs claims you can defend in public.", "Wikipedia", "https://en.wikipedia.org/wiki/Hims_&_Hers_Health"], ["Tesla", "d2c", "sign", "325,000", "Model 3 reservations in a week", "A refundable $1,000 deposit turned interest into a commitment.", "Wikipedia", "https://en.wikipedia.org/wiki/Tesla_Model_3"], ["Domino’s", "market", "ret", "Tracker", "live progress bar for every order", "Showed the wait, which made it feel shorter and built trust.", "Wikipedia", "https://en.wikipedia.org/wiki/Domino's"], ["Lego", "d2c", "ret", "1%", "royalty to fans whose idea becomes a set", "Fans design, fans vote, fans buy.", "Wikipedia", "https://en.wikipedia.org/wiki/Lego_Ideas"], ["Yelp", "market", "ret", "Elite", "status for the best reviewers, though some abused it", "Status for top contributors keeps them writing.", "Wikipedia", "https://en.wikipedia.org/wiki/Yelp"], ["Supreme", "d2c", "ret", "Thursday", "drops of small batches every week", "Scarcity on a schedule turned shopping into a weekly ritual.", "Wikipedia", "https://en.wikipedia.org/wiki/Supreme_(brand)"], ["Patagonia", "d2c", "ret", "Worn Wear", "trade-in and exchange programme", "Bought back old gear, so customers stay in the brand for life.", "Wikipedia", "https://en.wikipedia.org/wiki/Patagonia,_Inc."], ["Zara", "d2c", "ret", "< 4 weeks", "some designs stay on shelves, so fans keep coming back", "Fast-changing stock gives people a reason to visit again.", "Wikipedia", "https://en.wikipedia.org/wiki/Zara_(retailer)"], ["Trader Joe’s", "d2c", "ret", "Own label", "most products, with a Product Hall of Fame", "Products you can only get there.", "Wikipedia", "https://en.wikipedia.org/wiki/Trader_Joe's"], ["LinkedIn", "saas", "ref", "2 a second", "new members in 2011, though email invites drew spam complaints", "Contact-import invites grow a network fast; overdo them and trust drops.", "Wikipedia", "https://en.wikipedia.org/wiki/LinkedIn"]];
+  const CATS = [['saas', 'B2B SaaS'], ['app', 'Consumer app'], ['d2c', 'D2C brand'], ['market', 'Marketplace'], ['fin', 'Fintech'], ['media', 'Media or creator']];
+  const CAT = Object.fromEntries(CATS);
+  const LOW = { saas: 'B2B SaaS', app: 'consumer app', d2c: 'D2C brand', market: 'marketplace', fin: 'fintech', media: 'media or creator business' };
+  const STAGE = [['solo', 'Just me', 'No budget, a few hours a week'], ['team', 'A small team', 'Some budget, a sprint or two'], ['scale', 'Real budget', 'A team and money to test properly']];
+  const CAUTION = /^(Caution)$/;
+
+  const STEPS = {
+    find: { name: 'Get noticed', hurt: 'Not enough of the right people know about us', lever: 'getting noticed by the right people',
+      why: 'Nothing downstream works without the right people arriving. The fix is rarely more spend. It is a sharper reason to look.',
+      metric: 'Visitors from the audience you want, by source', nod: 'Sort visitors like Not Hotdog: for you, or not for you.',
+      moves: ['Write the one line that tells the wrong people to leave.', 'Pick a single channel where your buyers already spend time, and show up weekly.', 'Make one thing worth sharing: a tool, a stat or a stunt.'],
+      ideas: [['Say who it’s not for', 'One line in the hero that turns the wrong people away. The right ones lean in.', 'Low', '*', 'Superhuman'],
+        ['Make the founder the channel', 'One honest, funny video or post from the person who built it beats a polished ad.', 'Low', '*', 'Dollar Shave Club'],
+        ['Comment on the moment', 'React to the week’s news in your brand’s voice, fast and often.', 'Low', 'd2c app media', 'Amul'],
+        ['Give away the diagnosis', 'A free grader or calculator that shows the problem you solve.', 'Medium', 'saas fin market', 'HubSpot'],
+        ['Publish where buyers already are', 'A newsletter, podcast or guide about their world, not your product.', 'Medium', '*', 'Away'],
+        ['One stunt worth reporting', 'Something so visible the press covers it for you. Film it yourself.', 'High', 'd2c media app', 'Red Bull']] },
+    sign: { name: 'Win the sign-up', hurt: 'People visit, but few sign up or buy', lever: 'turning visits into sign-ups',
+      why: 'People came and left. The page, the offer or the risk is in the way, and small tests here pay back fast.',
+      metric: 'Visit to sign-up (or first purchase) rate, by traffic source',
+      moves: ['Run one test on the hero image and button this week.', 'Remove one field or one step from sign-up.', 'Add the one thing that lowers risk: a trial, a sample or a refund line.'],
+      ideas: [['Test the page, not the opinion', 'Try two hero images and two buttons. Let the numbers pick.', 'Low', '*', 'Obama 2008'],
+        ['Lead with one big number', 'One concrete promise beats a list of features.', 'Low', '*', 'Gmail'],
+        ['A waitlist with a place in line', 'Show people where they stand, and let invites move them up.', 'Low', 'app fin saas media', 'Robinhood'],
+        ['Take the risk out', 'Home try-on, a refundable deposit, free returns. Whatever makes saying yes safe.', 'Medium', 'd2c market fin', 'Warby Parker'],
+        ['Free for one, paid for the team', 'Let one person start alone, then charge when they bring others.', 'Medium', 'saas', 'Calendly'],
+        ['Make launch an event', 'A free period or limited access that gives people a reason to join now.', 'High', 'app fin', 'Jio']] },
+    act: { name: 'Make it click', hurt: 'They sign up, then never get it', lever: 'getting new users to the moment it clicks',
+      why: 'People wanted it enough to sign up. If they don’t reach the moment it clicks in the first session, most never come back.',
+      metric: 'Share of new users who reach the aha moment within a week', nod: 'Middle-out: start from the aha moment and compress everything before it.',
+      moves: ['Write your aha moment as one action, one number and one time window, like “3 menus in 7 days”.', 'Delete or defer every onboarding step that doesn’t lead to it.', 'End the first session at that moment, and celebrate it.'],
+      ideas: [['Find your magic number', 'Compare users who stayed with users who left. Find the action that splits them.', 'Medium', '*', 'Facebook'],
+        ['Defer the admin', 'Push profile, settings and invites until after the first win.', 'Low', '*', 'Twitter'],
+        ['Start them halfway', 'Templates or sample data, so the first screen already shows value.', 'Medium', 'saas app media', 'Canva'],
+        ['Cut to the one thing', 'If people only use one feature, make the product that feature.', 'Medium', 'app saas', 'Instagram'],
+        ['Do the hard part for them', 'Take the scariest step off the user: photos, set-up, the first order.', 'High', 'market d2c', 'Airbnb'],
+        ['Let them see it on themselves', 'A preview of the result with their face, data or room in it.', 'Medium', 'd2c market', 'Warby Parker']] },
+    ret: { name: 'Bring them back', hurt: 'They try it once and drift off', lever: 'turning a good first week into a habit',
+      why: 'They got it once. Now the product needs a reason to come back that isn’t a discount.',
+      metric: 'Week-on-week return rate of regular users', nod: 'Pick one number the room agrees on, like a Weissman score, and judge every change by it.',
+      moves: ['Choose one retention number for regular users, and put it on the wall.', 'Ship one small habit loop a fortnight: a streak, a recap or a timely nudge.', 'Keep what moves the number and kill what doesn’t, however clever.'],
+      ideas: [['Habits with forgiveness', 'A streak, with a freeze for the days life happens.', 'Low', 'app media fin', 'Duolingo'],
+        ['A fresh reason every week', 'New picks, new drops or new stock on a fixed day.', 'Medium', 'media d2c app market', 'Spotify'],
+        ['Arrive before they run out', 'Auto-reorder timed to how fast they use it.', 'Medium', 'd2c market', 'Chewy'],
+        ['Status for your best users', 'Badges, leaderboards or an inner circle for top contributors.', 'Low', 'market app media', 'Strava'],
+        ['Let customers shape it', 'A place to suggest and vote on what you build next.', 'Medium', 'saas d2c', 'Lego'],
+        ['A membership that pays for itself', 'Bundle perks so the next order feels already paid for.', 'High', 'market d2c fin', 'Amazon Prime']] },
+    pay: { name: 'Get paid', hurt: 'They use it, but won’t pay (enough)', lever: 'turning regular users into revenue',
+      why: 'People use it, so value is there. The paywall is in the wrong place, or the price doesn’t match the user.',
+      metric: 'Free to paid conversion, and revenue per active user',
+      moves: ['List what your heaviest users do that light users don’t. Charge for that.', 'Show the upgrade at the moment they hit a real limit, not on day one.', 'Test one price change on new users only.'],
+      ideas: [['Cap what heavy users want most', 'Keep the core free and limit the thing power users can’t do without.', 'Low', 'app saas', 'Tinder'],
+        ['Free to finish, paid to hurry', 'Everything is possible for free. Paying just makes it faster.', 'Medium', 'app media', 'Candy Crush'],
+        ['A paid tier for daily users', 'Small perks for the people already there every day.', 'Medium', 'fin app media', 'Monzo'],
+        ['Price for when habits form', 'Student and family plans, so the habit starts early and spreads.', 'Low', 'media app saas', 'Spotify'],
+        ['Add value, then raise the price', 'Grow what members get first. Raise the fee on proven fans.', 'Medium', 'market d2c saas', 'Amazon Prime'],
+        ['Test small changes at scale', 'Run lots of tiny pricing and layout tests instead of one big debate.', 'High', '*', 'Bing']] },
+    ref: { name: 'Get talked about', hurt: 'Happy users don’t bring others', lever: 'getting happy users to bring the next ones',
+      why: 'People like it but keep it to themselves. Make sharing useful to them, not just to you.',
+      metric: 'Referred sign-ups as a share of all sign-ups', nod: 'Build it like PiperNet: every user who joins should make it better for the next.',
+      moves: ['Pay both sides in product, not cash: credits, storage, a month free.', 'Ask at a moment of value, right after a win, never at sign-up.', 'Track referrals as a share of new sign-ups.'],
+      ideas: [['Reward both sides in product', 'More of the product for the inviter and the invited.', 'Low', '*', 'Dropbox'],
+        ['Make results shareable', 'A card, a grid or a recap people want to post.', 'Low', 'media app fin', 'Wordle'],
+        ['Every use is an invite', 'Using the product means sending it to someone new.', 'Medium', 'saas app fin', 'Calendly'],
+        ['Milestones for inviting', 'Clear tiers: invite five, unlock this.', 'Low', 'd2c fin app', 'Harry’s'],
+        ['Pay the people who bring people', 'Give creators or sellers a cut, so they market you to their audience.', 'Medium', 'media market d2c', 'Patreon'],
+        ['Let others build on you', 'Integrations or an SDK that puts you inside other tools.', 'High', 'saas', 'Trello']] }
+  };
+  const ORDER = ['find', 'sign', 'act', 'ret', 'pay', 'ref'];
+  const STAGES = ['Visitors', 'Signed up', 'Got it', 'Still active', 'Paying'];
+  const FROM_NUM = ['sign', 'act', 'ret', 'pay'];
+
+  const LIFE = { brand: 'Spotify Wrapped', fig: '+21%', story: 'Wrapped turns a year of listening into a story people want to share. MoEngage, using Apptopia data, credits it with a 21% lift in app downloads in its launch week.',
+    src: [['MoEngage', 'https://www.moengage.com/blog/spotify-wrapped-2020-app-downloads-engagement/']] };
+  const PLAN = {
+    saas: [['Day 0', 'Email', 'One job: the first step to the aha moment, with a link straight into it.'], ['Day 1', 'In product', 'A checklist with the aha moment as its last item, already a third done.'], ['Day 3', 'Email', 'If they haven’t hit it: a 60-second video of a team that has.'], ['Day 7', 'Email from a person', 'A real note from the founder or a CSM, asking what’s in the way.'], ['Day 14', 'In product', 'Invite a teammate, at the moment they share something.'], ['Day 30', 'Email', 'Their month in numbers: time saved, work shipped.'], ['Day 90', 'Call', 'A review: what they use, what they don’t, and the plan that fits.']],
+    app: [['Day 0', 'Push', 'Permission asked after the first win, not at launch.'], ['Day 1', 'Push', 'One reason to come back today, tied to yesterday.'], ['Day 3', 'In app', 'Start a streak, or a weekly goal they set themselves.'], ['Day 7', 'Email', 'Their first week, as a shareable card.'], ['Day 14', 'In app', 'Invite a friend at a high, with a reward for both.'], ['Day 30', 'Push', 'A personal milestone, with a little ceremony.'], ['Day 365', 'Everywhere', 'Their year, Wrapped-style: made to be posted.']],
+    d2c: [['Day 0', 'Email', 'Order confirmed, plus how to get the most from it.'], ['Day 3', 'WhatsApp or SMS', 'Delivery, then a two-line how-to.'], ['Day 10', 'Email', 'A question: how is it going? One-tap reply.'], ['Day 21', 'Email', 'A review ask, after they’ve used it, not before.'], ['Day 30', 'Email', 'A refill or the next product, timed to when they run out.'], ['Day 45', 'Email', 'Refer a friend: a gift for both.'], ['Day 90', 'Email', 'Lapsed? A reason to return, not a discount first.']],
+    market: [['Day 0', 'Email', 'One search or listing that matches what they came for.'], ['Day 1', 'Push', 'Saved search alert with something new.'], ['Day 3', 'In app', 'Nudge to complete a profile, with why it helps them.'], ['Day 7', 'Email', 'Social proof from someone like them on the other side.'], ['Day 14', 'In app', 'After the first transaction: review, then invite.'], ['Day 30', 'Email', 'Their month on the platform, with earnings or savings.'], ['Day 90', 'Email', 'Win-back with something genuinely new in their area.']],
+    fin: [['Day 0', 'Email', 'Account open. One step to first value, like a first transfer.'], ['Day 1', 'Push', 'Confirm the first action worked, plainly.'], ['Day 3', 'In app', 'Set up the habit: salary, savings rule or auto-pay.'], ['Day 7', 'Email', 'What their money did this week.'], ['Day 14', 'In app', 'Referral at a moment of trust, both sides rewarded.'], ['Day 30', 'Email', 'A month-end summary they’d screenshot.'], ['Day 90', 'In app', 'The next product, only once the first one is a habit.']]
+  };
+  PLAN.media = [['Day 0', 'Email', 'Welcome, with the single best thing you’ve made.'], ['Day 1', 'Email', 'What to expect, and when.'], ['Day 3', 'In app', 'Ask what they want more of. Use the answer.'], ['Day 7', 'Email', 'Their first week, as something worth forwarding.'], ['Day 14', 'Email', 'A share ask, with a reason for the friend.'], ['Day 30', 'Email', 'The paid tier, framed as supporting the work.'], ['Day 90', 'Email', 'Win-back with the best of what they missed.']];
+
+  // ---------- form
+  const pick = (box, name, rows, render) => { $(box).innerHTML = rows.map((r, i) => `<label class="chip${render ? ' card' : ''}"><input type="radio" name="${name}" value="${r[0]}"${i === 0 && name !== 'h' ? ' checked' : ''}><span>${render ? render(r) : esc(r[1])}</span></label>`).join(''); };
+  pick('cats', 'c', CATS);
+  pick('hurts', 'h', ORDER.map(k => [k, STEPS[k].hurt]), r => `<b>${esc(STEPS[r[0]].name)}</b>${esc(r[1])}`);
+  pick('stages', 'g', STAGE, r => `<b>${esc(r[1])}</b>${esc(r[2])}`);
+  const val = n => (document.querySelector(`input[name="${n}"]:checked`) || {}).value;
+  const setv = (n, v) => { const el = document.querySelector(`input[name="${n}"][value="${v}"]`); if (el) el.checked = true; };
+  const NUMS = ['v', 's', 'a', 'r', 'p'];
+  const nums = () => NUMS.map(k => Math.max(0, +$(k).value || 0));
+  function leakFrom(n) {
+    if (!n[0] || !n[1]) return null;
+    for (let i = 1; i < 5; i++) if (n[i] > n[i - 1]) return 'bad';
+    const conv = [1, 2, 3, 4].map(i => n[i - 1] ? n[i] / n[i - 1] : 0);
+    if (conv[0] < .01) return { k: 'sign', conv };
+    let best = 1; [1, 2, 3].forEach(i => { if (n[i + 1] && conv[i] < conv[best]) best = i; });
+    if (!n[best + 1]) best = [1, 2, 3].find(i => !n[i + 1]) || best;
+    return { k: FROM_NUM[best], conv };
+  }
+  function auto() {
+    const L = leakFrom(nums());
+    if (L === 'bad') { $('auto').textContent = 'Each number should be smaller than the one before it.'; return; }
+    if (!L) { $('auto').textContent = ''; return; }
+    setv('h', L.k); $('auto').innerHTML = `Your numbers point to <b>${esc(STEPS[L.k].name.toLowerCase())}</b>. I’ve picked it above.`;
+  }
+  NUMS.forEach(k => $(k).addEventListener('input', auto));
+
+  // ---------- helpers
+  const caseCard = (c, tag) => { const caution = CAUTION.test(c[3]);
+    return `<article class="case-card${caution ? ' caution' : ''}">${tag ? `<p class="tag">${esc(tag)}</p>` : ''}<p class="cb">${esc(c[0])} <small>${esc(CAT[c[1]])}</small></p>
+      <p class="cf">${caution ? 'Watch out' : esc(c[3])}</p><p class="cw">${esc(c[4])}</p><p class="cm">${esc(c[5])}</p>
+      <p class="cs"><a href="${esc(c[7])}" target="_blank" rel="noopener">${esc(c[6])}</a></p></article>`; };
+  const effRank = { solo: { Low: 0, Medium: 1, High: 3 }, team: { Low: 0, Medium: 0, High: 2 }, scale: { Low: 1, Medium: 0, High: 0 } };
+  const fits = (cats, c) => cats === '*' || cats.split(' ').includes(c);
+  const STAGE_NOTE = { solo: 'Pick one play. Ship it inside a week, then look at the number.', team: 'Run two plays side by side: one quick, one bigger. Compare after a month.', scale: 'Test properly: a control group, one number, four weeks. Then scale what wins.' };
+
+  let D = null;
+  function funnelSVG(n, k) {
+    const W = 520, rowH = 54, top = 8, max = n[0] || 1, cx = 150, hi = FROM_NUM.indexOf(k) + 1;
+    const wid = x => 54 + 236 * Math.pow(Math.max(x, 0) / max, .32); let g = '';
+    n.forEach((x, i) => { const y = top + i * rowH, w1 = wid(x), w2 = i < 4 ? wid(n[i + 1]) : w1 * .9;
+      const fill = i === hi ? '#c8582c' : ['#203c32', '#345b47', '#4c7a62', '#6f9a83', '#98bba8'][i];
+      g += `<path d="M${cx - w1 / 2} ${y} L${cx + w1 / 2} ${y} L${cx + w2 / 2} ${y + rowH - 8} L${cx - w2 / 2} ${y + rowH - 8}Z" fill="${fill}"/><text x="${cx}" y="${y + rowH / 2}" text-anchor="middle" fill="#fff" class="fn">${fmt(x)}</text><text x="${cx + 160}" y="${y + rowH / 2 - 3}" class="fl">${STAGES[i]}</text>`;
+      if (i > 0) { const c = n[i - 1] ? x / n[i - 1] : 0; g += `<text x="${cx + 160}" y="${y + rowH / 2 + 17}" class="fc${i === hi ? ' leak' : ''}">${pct(c)} kept${i === hi ? ' · the leak' : ''}</text>`; } });
+    return `<svg class="funnel" viewBox="0 0 ${W} ${top + 5 * rowH}" role="img" aria-label="Your funnel, with the leak highlighted">${g}</svg>`;
+  }
+
+  function render(d) {
+    D = d; const st = STEPS[d.h], c = d.c, g = d.g;
+    const ideas = st.ideas.map((x, i) => ({ x, i, fit: fits(x[3], c) })).sort((a, b) => (b.fit - a.fit) || (effRank[g][a.x[2]] - effRank[g][b.x[2]]) || a.i - b.i);
+    const top3 = ideas.slice(0, 3), rest = ideas.slice(3);
+    const ideaLi = ({ x }) => { const ex = CASES.find(z => z[0] === x[4]); return `<li><span class="eff eff-${x[2].toLowerCase()}">${x[2]} effort</span><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p></li>`; };
+    // one brand's playbook: the lead play's brand, else the best fit from the same category and step
+    const ok = z => z[2] === d.h && !CAUTION.test(z[3]);
+    const lead = CASES.find(z => ok(z) && z[0] === top3[0].x[4]);
+    const pb = CASES.find(z => ok(z) && z[1] === c && top3.some(({ x }) => x[4] === z[0])) || CASES.find(z => ok(z) && z[1] === c) || lead || CASES.find(ok);
+    const pbWhy = pb && pb[1] === c ? `A ${LOW[c]} like yours, working on the same step.` : `Different category, same step. The move travels.`;
+    const shown = pb ? [[pb]] : [];
+    const n = nums(), L = leakFrom(n), hasNums = L && L !== 'bad';
+    const tabs = ORDER.map(k => `<button type="button" class="stab" data-k="${k}" aria-selected="${k === d.h}"><small>${ORDER.indexOf(k) + 1}</small><b>${esc(STEPS[k].name)}</b></button>`).join('');
+    const plan = PLAN[c] || PLAN.saas, name = d.n || 'Your product';
+    $('out').innerHTML =
+      `<div class="fverdict${hasNums ? '' : ' solo'}">${hasNums ? `<div>${funnelSVG(n, FROM_NUM.includes(d.h) ? d.h : L.k)}</div>` : ''}<div>
+        <p class="mode-tag">${esc(name)} · ${esc(CAT[c])} · ${esc(STAGE.find(s => s[0] === g)[1])}</p>
+        <h2 class="thesis">Your lever: ${esc(st.lever)}.</h2><p class="read">${esc(st.why)}</p>
+        <p class="metric"><b>Measure:</b> ${esc(st.metric)}.</p>${st.nod ? `<p class="nod">${esc(st.nod)}</p>` : ''}</div></div>
+      <div class="stabs" role="tablist" aria-label="Funnel steps">${tabs}</div>
+      <div class="ideas-head"><h2>Plays for a ${esc(LOW[c])}</h2><p>${esc(STAGE_NOTE[g])}</p></div>
+      <ul class="ideas">${top3.map(ideaLi).join('')}</ul>
+      ${rest.length ? `<details class="more"><summary>${rest.length} more plays</summary><ul class="ideas">${rest.map(ideaLi).join('')}</ul></details>` : ''}
+      ${pb ? `<div class="playbook"><div class="pb-fig"><p class="mode-tag">Playbook</p><p class="pb-n">${esc(pb[3])}</p><p class="pb-w">${esc(pb[4])}</p></div>
+        <div><h2>How ${esc(pb[0])} did it</h2><p class="pb-m">${esc(pb[5])}</p><p class="pb-why">${esc(pbWhy)}</p><p class="fsrc">Source: <a href="${esc(pb[7])}" target="_blank" rel="noopener">${esc(pb[6])}</a></p></div></div>` : ''}
+      <details class="block" open><summary><h2>Start here this month</h2><span>3 moves</span></summary><ol class="moves">${st.moves.map(m => `<li>${esc(m)}</li>`).join('')}</ol></details>
+      <details class="block"><summary><h2>Lifecycle, on autopilot</h2><span>${plan.length} messages</span></summary>
+        <p class="life-rule">Messages fire on what people do, not on your calendar. Keep a human on the off switch, so it never turns into Son of Anton.</p>
+        <ol class="timeline">${plan.map(([t, ch, x]) => `<li><b>${t}</b><small>${esc(ch)}</small><p>${esc(x)}</p></li>`).join('')}</ol>
+        <p class="lifecase"><b>${LIFE.brand}, ${LIFE.fig}:</b> ${esc(LIFE.story)} <span class="fsrc"><a href="${LIFE.src[0][1]}" target="_blank" rel="noopener">${LIFE.src[0][0]}</a></span></p></details>
+      <details class="block"><summary><h2>Brief your team</h2><span>Copy and paste</span></summary><textarea class="agent" id="agent" readonly rows="12">${esc(brief(d, st, top3.concat(rest), shown.map(x => x[0]), plan, hasNums ? L : null, n))}</textarea><div class="talk-actions"><button class="go" type="button" id="copybrief">Copy the brief</button></div></details>`;
+    document.querySelectorAll('.stab').forEach(b => b.addEventListener('click', () => { setv('h', b.dataset.k); render(Object.assign({}, D, { h: b.dataset.k })); save(); }));
+    $('copybrief').addEventListener('click', async () => { const t = $('agent').value;
+      try { await navigator.clipboard.writeText(t); $('copybrief').textContent = 'Brief copied'; } catch (e) { $('agent').select(); $('copybrief').textContent = 'Selected: press copy'; }
+      setTimeout(() => { $('copybrief').textContent = 'Copy the brief'; }, 2500); });
+    $('report').classList.add('on');
+    const mail = document.querySelector('footer a[href^="mailto:"]');
+    if (mail) { const addr = mail.getAttribute('href').replace(/^mailto:/, '').split('?')[0];
+      $('mail').href = 'mailto:' + addr + '?subject=' + encodeURIComponent(`Funnel: ${name}`) + '&body=' + encodeURIComponent(`I’m working on ${st.lever}. Here it is: ${location.href}`); }
+  }
+  function brief(d, st, ideas, cases, plan, L, n) {
+    return [`FUNNEL BRIEF: ${d.n || 'Our product'} (${CAT[d.c]}, ${STAGE.find(s => s[0] === d.g)[1].toLowerCase()})`, ``,
+      ...(L ? [`Last month: ${STAGES.map((s, i) => `${s} ${fmt(n[i])}`).join(' → ')}.`, ``] : []),
+      `FOCUS: ${st.lever}. ${st.why}`, `Measure: ${st.metric}.`, ``, `PLAYS`, ...ideas.map(({ x }) => `- ${x[0]} (${x[2]} effort): ${x[1]}`), ``,
+      `PROOF`, ...cases.map(z => `- ${z[0]}, ${z[3]} ${z[4]}. ${z[5]} ${z[7]}`), ``, `THIS MONTH`, ...st.moves.map((m, i) => `${i + 1}. ${m}`), ``,
+      `LIFECYCLE`, ...plan.map(([t, ch, x]) => `${t} · ${ch}: ${x}`), ``, `Rule: messages fire on what people do, not on our calendar. A human can switch any of it off.`].join('\n');
+  }
+
+
+  // ---------- state
+  const read = () => ({ c: val('c'), h: val('h'), g: val('g'), n: $('n').value.trim() });
+  function save() { const q = new URLSearchParams(); Object.entries(D).forEach(([k, v]) => v && q.set(k, v)); NUMS.forEach(k => $(k).value && q.set(k, $(k).value));
+    try { history.replaceState(null, '', '?' + q.toString()); } catch (e) {} }
+  function run(scroll) {
+    if (leakFrom(nums()) === 'bad') { $('numbers').open = true; $('err').textContent = 'Each number should be smaller than the one before it.'; return; }
+    const d = read(); if (!d.h) { $('err').textContent = 'Pick where it hurts most, or add your numbers.'; $('hurts').querySelector('input').focus(); return; }
+    $('err').textContent = ''; render(d); save();
+    if (scroll) $('report').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }
+  $('brief').addEventListener('submit', e => { e.preventDefault(); run(true); });
+  document.querySelectorAll('input[name="h"]').forEach(i => i.addEventListener('change', () => { $('err').textContent = ''; }));
+  $('example').addEventListener('click', () => { setv('c', 'app'); setv('g', 'solo'); $('n').value = 'Tidepool'; $('numbers').open = true;
+    Object.entries({ v: 20000, s: 900, a: 260, r: 110, p: 40 }).forEach(([k, v]) => $(k).value = v); auto(); run(true); });
+  $('copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText(location.href); $('copy').textContent = 'Link copied'; } catch (e) { $('copy').textContent = 'Copy the address bar to share'; }
+    setTimeout(() => { $('copy').textContent = 'Copy a link to this'; }, 2500); });
+  const q = new URLSearchParams(location.search);
+  if (q.get('h') && STEPS[q.get('h')]) { ['c', 'h', 'g'].forEach(k => q.get(k) && setv(k, q.get(k))); $('n').value = (q.get('n') || '').slice(0, 40);
+    NUMS.forEach(k => { if (q.get(k)) { $(k).value = Math.max(0, +q.get(k) || 0); $('numbers').open = true; } }); run(false); }
+})();
+</script>
+<script>document.querySelectorAll('a[data-bug]').forEach(a=>a.addEventListener('click',()=>{a.href=a.href.replace(/Page%3A%20.*?(?=%0A)/,'Page%3A%20'+encodeURIComponent(location.href))}))</script>
+<style>
+.gate{position:fixed;inset:0;z-index:1000;background:rgba(24,36,30,.55);backdrop-filter:blur(3px);display:grid;place-items:center;padding:16px;overflow-y:auto}
+.gate[hidden]{display:none}
+.gate-card{background:#faf9f6;color:#1f2a24;border-radius:16px;max-width:440px;width:100%;padding:1.6rem 1.5rem 1.3rem;box-shadow:0 20px 60px rgba(0,0,0,.25);box-sizing:border-box}
+.gate-card h2{font:1.55rem/1.2 Georgia,serif;margin:0 0 .4rem}
+.gate-card>p{margin:0 0 1rem;color:#505d55;font-size:.95rem;line-height:1.5}
+.gate-card form{display:grid;gap:.6rem}
+.gate-card label{display:grid;gap:.2rem;font-size:.8rem;color:#505d55}
+.gate-card input,.gate-card textarea{font:inherit;font-size:1rem;color:#1f2a24;border:1px solid #c9d1ca;border-radius:9px;padding:.55rem .7rem;background:#fff;width:100%;box-sizing:border-box}
+.gate-card input:focus,.gate-card textarea:focus{outline:2px solid #345b47;outline-offset:1px;border-color:#345b47}
+.gate-card .row{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+@media(max-width:420px){.gate-card .row{grid-template-columns:1fr}}
+.gate-card .hp{position:absolute;left:-9999px}
+.gate-card button{font:600 1rem system-ui,sans-serif;background:#345b47;color:#fff;border:0;border-radius:999px;padding:.75rem 1rem;cursor:pointer;margin-top:.3rem}
+.gate-card button[disabled]{opacity:.6;cursor:wait}
+.gate-err{color:#a33b2b;font-size:.85rem;min-height:1em;margin:0}
+.gate-alt{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:space-between;margin-top:.9rem;font-size:.85rem}
+.gate-alt a{color:#345b47}
+.gate-fine{font-size:.75rem;color:#6b766f;margin:.7rem 0 0}
+html.gated,html.gated body{overflow:hidden}
+</style>
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-h" hidden>
+  <div class="gate-card">
+    <h2 id="gate-h">Before the next tool, a quick hello.</h2>
+    <p>You’ve already tried <b data-g="first"></b> today. Tell me who you are and every tool stays open. I read each one myself.</p>
+    <form novalidate>
+      <div class="row">
+        <label>Name<input name="name" autocomplete="name" required maxlength="60"></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="20" placeholder="+91"></label>
+      </div>
+      <div class="row">
+        <label>Email<input name="email" type="email" autocomplete="email" required maxlength="100"></label>
+        <label>Company<input name="company" autocomplete="organization" required maxlength="80"></label>
+      </div>
+      <label>What are you building?<textarea name="building" rows="2" required maxlength="400"></textarea></label>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="gate-err" role="alert"></p>
+      <button type="submit">Open the tools</button>
+    </form>
+    <div class="gate-alt"><a href="https://www.linkedin.com/in/sonam-bala/" target="_blank" rel="noopener">Or connect with me on LinkedIn ↗</a><a href="./#tools">Back to the site</a></div>
+    <p class="gate-fine">Only I see this. No newsletter.</p>
+  </div>
+</div>
+<script>
+(function(){
+  var TOOL = document.documentElement.getAttribute('data-tool'), END = 'https://script.google.com/macros/s/AKfycbz5D8jRFRuRaVjNyj8ePMbQXSGLvIEmd7-1tO6MWzFl8KTL6BSfRsPmaYtN3tqsPYIM/exec';
+  var NAMES = {"brand-check":"Brand check","on-call":"Sonam on call","identity":"Identity soundboard","funnel":"Funnel fixer"};
+  function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  if (get('sb_lead')) return;
+  var today = new Date().toISOString().slice(0,10), st;
+  try{st = JSON.parse(get('sb_tools')||'{}')}catch(e){st={}}
+  if (st.day !== today) st = {day: today, used: []};
+  if (!st.used.length || st.used.indexOf(TOOL) > -1) {
+    if (st.used.indexOf(TOOL) < 0) st.used.push(TOOL);
+    set('sb_tools', JSON.stringify(st)); return;
+  }
+  var g = document.getElementById('gate'), f = g.querySelector('form'), err = g.querySelector('.gate-err'), btn = f.querySelector('button');
+  g.querySelector('[data-g="first"]').textContent = NAMES[st.used[0]] || 'a tool';
+  document.documentElement.classList.add('gated');
+  var main = document.querySelector('main'); if (main) main.inert = true;
+  g.hidden = false; setTimeout(function(){f.elements.name.focus()}, 50);
+  function open(){
+    set('sb_lead', '1'); st.used.push(TOOL); set('sb_tools', JSON.stringify(st));
+    g.hidden = true; document.documentElement.classList.remove('gated'); if (main) main.inert = false;
+  }
+  f.addEventListener('submit', function(e){
+    e.preventDefault(); err.textContent = '';
+    var d = {kind:'leads', first: NAMES[st.used[0]] || '', unlock: NAMES[TOOL] || TOOL, page: location.href.slice(0,200)};
+    ['name','phone','email','company','building','website'].forEach(function(n){d[n] = f.elements[n].value.trim()});
+    if (!d.name || !d.phone || !d.email || !d.company || !d.building) { err.textContent = 'Please fill in every field.'; return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) { err.textContent = 'That email doesn’t look right.'; return; }
+    if (!/^\+?[0-9 ()-]{7,20}$/.test(d.phone)) { err.textContent = 'That number doesn’t look right.'; return; }
+    btn.disabled = true; btn.textContent = 'Sending…';
+    fetch(END, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(d)})
+      .then(function(r){return r.json()})
+      .then(function(r){ if (r.ok) open(); else { err.textContent = r.error || 'That didn’t go through. Try again?'; btn.disabled = false; btn.textContent = 'Open the tools'; } })
+      .catch(function(){ open(); });
+  });
+})();
+</script>
+
+</body></html>
