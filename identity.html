@@ -138,7 +138,7 @@ select{width:100%;font:inherit;color:inherit;background:#fff;border:1px solid #b
 .mode:hover>span{border-color:#345b47}
 .mode input:checked+span{border:2px solid #345b47;background:#eef3ee;padding:calc(1rem - 1px) calc(1.1rem - 1px)}
 .mode input:focus-visible+span{outline:3px solid #416c56;outline-offset:3px}
-.mode-grid .mode:last-child{grid-column:1/-1}
+@media(min-width:1100px){.mode-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}}.jy{display:grid;justify-items:center;gap:1.8rem;padding:clamp(2rem,6vw,4rem) 1rem;border:1px solid #d7dcd7;border-radius:18px;background:#fff;text-align:center;margin-top:.5rem}.jy-name{font:1.1rem Georgia,serif;color:#505d55;margin:0}.jy-stamp{font:700 clamp(2.4rem,8vw,4.2rem)/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.02em;border:5px solid currentColor;border-radius:14px;padding:.25em .55em;transform:rotate(-6deg) scale(1.5);opacity:0;animation:jyin .35s cubic-bezier(.2,1.6,.4,1) .15s forwards}.jy-yes .jy-stamp{color:#345b47}.jy-no .jy-stamp{color:#c2412d}.jy-why{margin:0;color:#505d55;font-size:.95rem}@keyframes jyin{to{opacity:1;transform:rotate(-6deg) scale(1)}}@media(prefers-reduced-motion:reduce){.jy-stamp{animation:none;opacity:1;transform:rotate(-6deg)}}
 .mode-note{font-size:.85rem;color:#6b766f;margin-top:.7rem;max-width:90ch}
 .mode-tag{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:#345b47;font-weight:650;margin-bottom:.6rem}
 #line{max-width:28ch}

@@ -136,7 +136,7 @@ select{width:100%;font:inherit;color:inherit;background:#fff;border:1px solid #b
 .mode:hover>span{border-color:#345b47}
 .mode input:checked+span{border:2px solid #345b47;background:#eef3ee;padding:calc(1rem - 1px) calc(1.1rem - 1px)}
 .mode input:focus-visible+span{outline:3px solid #416c56;outline-offset:3px}
-.mode-grid .mode:last-child{grid-column:1/-1}
+@media(min-width:1100px){.mode-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}}.jy{display:grid;justify-items:center;gap:1.8rem;padding:clamp(2rem,6vw,4rem) 1rem;border:1px solid #d7dcd7;border-radius:18px;background:#fff;text-align:center;margin-top:.5rem}.jy-name{font:1.1rem Georgia,serif;color:#505d55;margin:0}.jy-stamp{font:700 clamp(2.4rem,8vw,4.2rem)/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.02em;border:5px solid currentColor;border-radius:14px;padding:.25em .55em;transform:rotate(-6deg) scale(1.5);opacity:0;animation:jyin .35s cubic-bezier(.2,1.6,.4,1) .15s forwards}.jy-yes .jy-stamp{color:#345b47}.jy-no .jy-stamp{color:#c2412d}.jy-why{margin:0;color:#505d55;font-size:.95rem}@keyframes jyin{to{opacity:1;transform:rotate(-6deg) scale(1)}}@media(prefers-reduced-motion:reduce){.jy-stamp{animation:none;opacity:1;transform:rotate(-6deg)}}
 .mode-note{font-size:.85rem;color:#6b766f;margin-top:.7rem;max-width:90ch}
 .mode-tag{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:#345b47;font-weight:650;margin-bottom:.6rem}
 #line{max-width:28ch}
@@ -456,7 +456,7 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
 
   const face = n => `<img decoding="async" src="img/faces/${n}.svg" alt="" width="56" height="56">`;
   const ICON = {
-    sonam: face('sonam'), ogilvy: face('ogilvy'), zepto: face('chandan'), rubin: face('rubin'), godin: face('godin'), jared: face('jared'), jianyang: face('notbrand'),
+    sonam: face('sonam'), ogilvy: face('ogilvy'), zepto: face('chandan'), rubin: face('rubin'), godin: face('godin'), jared: face('jared'), jianyang: face('classifier'),
     guard: face('wreck')
   };
   const SRC = {
@@ -549,6 +549,20 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
   function render(d) {
     const { m, plays, budget, stage } = build(d);
     $('tag').innerHTML = `<i class="persona sm">${ICON[d.m] || ICON.sonam}</i>${esc(m.name)} · ${esc(m.who)}`;
+    if (d.m === 'jianyang') {
+      // two outcomes only: brand, or not brand
+      const vague = /^(everyone|anyone|people|users|customers|all|businesses|companies)\b/i;
+      const why = [];
+      if (vague.test(d.u)) why.push(`“${d.u}” is not a customer.`);
+      if (!d.a) why.push('No moment people get it.');
+      if (/^(a|an|the)\s/i.test(d.w) || d.w.split(/\s+/).length < 3) why.push('That is a noun, not a job.');
+      if (/\b(and|also|plus)\b.*\b(and|also|plus)\b/i.test(d.w)) why.push('Too many ideas.');
+      const ok = !why.length;
+      $('line').textContent = ''; $('bet').textContent = '';
+      $('blocks').innerHTML = `<div class="jy ${ok ? 'jy-yes' : 'jy-no'}"><p class="jy-name">${esc(d.n)}</p><div class="jy-stamp">${ok ? 'Brand' : 'Not brand'}</div>${ok ? '' : `<p class="jy-why">${esc(why[0])}</p>`}</div>`;
+      $('report').classList.add('on');
+      return;
+    }
     $('line').textContent = m.line(d);
     $('bet').textContent = m.bet(d) + ' ' + stage;
     const playHtml = plays.map(([t, x], i) => `<li><small>${d.m === 'guard' ? 'Risk ' : 'Play '}${i + 1}</small><div><h3>${esc(t)}</h3><p>${x}</p></div></li>`).join('');
