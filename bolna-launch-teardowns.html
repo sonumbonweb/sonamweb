@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Four launches, four ways to tell them · Sonam Bala</title>
+  <meta name="description" content="Graph Agents, Workflows, LiD and Syl each needed a different kind of launch. A look back at what each product did, how we told it and what moved."><link rel="canonical" href="https://sonambala.com/bolna-launch-teardowns.html"><meta name="author" content="Sonam Bala"><meta name="theme-color" content="#faf9f5"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:type" content="article"><meta property="og:site_name" content="Sonam Bala"><meta property="og:title" content="Four launches, four ways to tell them · Sonam Bala"><meta property="og:description" content="Graph Agents, Workflows, LiD and Syl each needed a different kind of launch. A look back at what each product did, how we told it and what moved."><meta property="og:url" content="https://sonambala.com/bolna-launch-teardowns.html"><meta property="og:image" content="https://sonambala.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Four launches, four ways to tell them · Sonam Bala"><meta name="twitter:description" content="Graph Agents, Workflows, LiD and Syl each needed a different kind of launch. A look back at what each product did, how we told it and what moved."><meta name="twitter:image" content="https://sonambala.com/og.png">
+  <style>
+:root {
+  --bg: #faf9f5;
+  --ink: #232c28;
+  --ink-soft: #3a4640;
+  --muted: #505d55;
+  --green: #345b47;
+  --green-dark: #203c32;
+  --line: #b8c1b9;
+  --line-soft: #d7dcd7;
+  --card: #ffffff;
+  --land: #edf0ea;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.03rem/1.65 system-ui, sans-serif; }
+a { color: inherit; text-underline-offset: .23em; }
+a:focus-visible, button:focus-visible { outline: 3px solid #416c56; outline-offset: 4px; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; line-height: 1.1; }
+.skip { position: absolute; left: -100vw; }
+.skip:focus { left: 1rem; background: white; }
+
+/* header, footer */
+header, main, footer { width: min(1080px, 90%); margin: auto; }
+header, footer { display: flex; justify-content: space-between; align-items: center; padding: 1.35rem 0; }
+header { flex-wrap: wrap; gap: .5rem 2rem; border-bottom: 1px solid #afbab1; }
+header > a { font: 1.65rem Georgia, serif; text-decoration: none; }
+header nav { display: flex; flex-wrap: wrap; gap: .35rem 1.3rem; font-size: .95rem; }
+header nav a { text-decoration: none; color: var(--muted); }
+header nav a:hover { color: var(--ink); text-decoration: underline; }
+header nav a[aria-current] { color: var(--green); text-decoration: underline; text-decoration-thickness: 2px; }
+footer { border-top: 1px solid #afbab1; gap: 1rem; flex-wrap: wrap; }
+
+/* page intro */
+.hero { padding: clamp(3rem, 7vw, 6rem) 0 2.7rem; max-width: 810px; }
+.hero h1 { font-size: clamp(4.3rem, 10vw, 8rem); letter-spacing: -.07em; }
+.hero p { font-family: Georgia, serif; font-size: clamp(1.3rem, 3vw, 1.85rem); line-height: 1.45; max-width: 690px; margin-top: 1rem; }
+
+/* small labels */
+.date { color: var(--green); font-weight: 650; font-size: .9rem; }
+.place { color: var(--muted); font-size: .9rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+
+/* writing */
+.hero p.date { font: 650 .9rem system-ui, sans-serif; margin: 0; color: var(--green); }
+.posts { list-style: none; padding: 0; margin: 0 0 4rem; border-top: 1px solid var(--line); }
+.posts li { padding: 1.6rem 0; border-bottom: 1px solid var(--line-soft); }
+.posts h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: .35rem 0 .5rem; }
+.posts h2 a { text-decoration: none; }
+.posts h2 a:hover { text-decoration: underline; }
+.posts p { max-width: 68ch; color: var(--ink-soft); }
+.post { max-width: 720px; border-top: 1px solid var(--line); padding: 2.4rem 0 4rem; }
+.post p, .post li { max-width: 68ch; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.post .sources li { text-align: left; hyphens: manual; }
+.post p + p { margin-top: 1rem; }
+.post h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 2.6rem 0 1rem; }
+.post ul, .post ol { padding-left: 1.2rem; margin: 1rem 0; }
+.post li + li { margin-top: .45rem; }
+.post .lede { font-family: Georgia, serif; font-size: 1.3rem; line-height: 1.5; }
+.post .pull { font: 1.55rem/1.35 Georgia, serif; color: var(--green-dark); border-left: 3px solid var(--green); padding-left: 1rem; margin: 2rem 0; }
+.post .sources { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line-soft); font-size: .92rem; color: var(--muted); }
+.post .sources h2 { font-size: 1.2rem; margin: 0 0 .6rem; }
+.post .sources li { margin-top: .3rem; }
+.back { margin-top: 2.4rem; font-size: .95rem; }
+  </style>
+<style id="hygiene">a{text-decoration-thickness:1px!important;text-underline-offset:.22em!important}a:hover{text-decoration-thickness:2px!important}:focus-visible{outline:2px solid #345b47;outline-offset:3px;border-radius:4px}img,svg,video{max-width:100%}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}</style></head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="top">
+    <a href="./" aria-label="Sonam Bala home">Sonam Bala</a>
+    <nav aria-label="Main"><a href="./">Work</a><a href="about.html">About</a><a href="writing.html" aria-current="page">Writing</a><a href="bookstack.html">Bookstack</a><a href="travelogues.html">Travelogues</a><a href="stumble.html">Stumble</a><a href="./#projects">Projects</a><a href="contact.html">Contact</a></nav>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <p class="date">December 2026 · Teardown</p>
+      <h1 style="font-size:clamp(2.6rem,6vw,4.6rem);letter-spacing:-.04em;margin-top:.6rem">Four launches, four ways to tell them</h1>
+    </div>
+    <article class="post">
+      <p class="lede">Between October and November 2026 I launched four products at Bolna. Looking back, none of them could have been launched the same way, and I think that&#8217;s the most useful thing I learnt from the stretch.</p>
+      <h2>Graph Agents</h2>
+      <p>The problem Graph Agents solved is one anyone building voice agents has run into. Put every step of a long call into one prompt and the agent starts skipping things. Graph Agents break the call into nodes, each with one job, and that&#8217;s how a 30-minute wealth advisory call can run without hallucinations on a prompt of five lines or fewer.</p>
+      <p>We launched it in two parts, a week apart. On 1 October a post explained the idea. On 8 October a walkthrough film showed how to actually build one, and the blog carried an origin story that went all the way back to state machines from the 1950s. The launch post reached 62% engagement on LinkedIn.</p>
+      <p>The reason for splitting it was that one post can&#8217;t do two jobs. Explaining why something should exist and teaching people how to use it are different conversations, and trying to do both at once usually means doing neither well.</p>
+      <h2>Workflows</h2>
+      <p>Workflows was harder to make interesting. It adds the retries, channel switches and CRM lookups that sit around a voice agent, which is important, and also the kind of thing nobody gets excited about. So we didn&#8217;t lead with the feature. The film went out on 14 October, and the blog post, Taking the Second Call, opened with a collections officer looking at thousands of follow-ups. The line we kept coming back to was &#8220;success rarely comes on the first call&#8221;.</p>
+      <p>It got 10.8% engagement, the highest of all the launch films. Nobody shares a retry policy, but most people have been on one end of a missed second call.</p>
+      <h2>LiD</h2>
+      <p>LiD detects the caller&#8217;s language as the call is picked up, moves to the best speech model for that language and keeps the context. On Bolna, about one in eight calls with live language detection switched language at least once, which tells you how common the problem is.</p>
+      <p>For this one we went behind the scenes and let the product team tell it on film (21 October). The blog post opened with a call: a borrower answers in Hindi and switches to Marathi the moment the conversation gets to when they can pay. That one exchange explained the product better than any diagram we tried. The film got 7.0% engagement.</p>
+      <h2>Syl</h2>
+      <p>Syl was the one where the format almost chose itself. A single &#8220;haan&#8221; can decide what happens next on a call, and speech recognition often misses short replies like that on a noisy line. Syl is Bolna&#8217;s own model built to catch them. It&#8217;s a product about sound, so reading about it was never going to be enough.</p>
+      <p>We introduced it on stage at Symphony, Bolna&#8217;s voice AI summit, on 23 November, with a film that lets you hear the difference for yourself. Analytics India Magazine and Voice AI Space covered it on the day. Launching on our own stage helped there too, since the press already had a reason to be in the room.</p>
+      <h2>Looking back</h2>
+      <p>If there&#8217;s a pattern, it&#8217;s that none of these launches started with a feature list. Each one started with a moment a buyer would recognise: a call that falls apart, a call that needs a second try, a caller who changes language halfway, a reply that gets missed. Once we had that moment, the format more or less followed.</p>
+      <div class="sources"><h2>Sources</h2><ol>
+        <li><a href="https://www.bolna.ai/blog/graph-agents-on-bolna">Graph Agents: where it all started</a>, Bolna blog.</li>
+        <li><a href="https://www.linkedin.com/posts/bolna-ai_graph-agents-activity-7511397983717060608-1IyH">Graph Agents launch post</a>, Bolna on LinkedIn.</li>
+        <li><a href="https://www.bolna.ai/blog/taking-the-second-call-with-workflows">Taking the second call with Workflows</a>, Bolna blog.</li>
+        <li><a href="https://www.bolna.ai/blog/multilingual-conversationalist-india">Building a multi-lingual conversationalist for India</a>, Bolna blog.</li>
+        <li><a href="https://x.com/bolna_dev/status/2124822135403417650">Syl launch</a>, Bolna on X.</li>
+        <li><a href="https://analyticsindiamag.com/ai-startups/bolna-builds-its-own-speech-model-to-catch-what-voice-ai-misses">Bolna builds its own speech model to catch what voice AI misses</a>, Analytics India Magazine.</li>
+        <li>Engagement rates: Bolna&#8217;s LinkedIn analytics.</li>
+      </ol></div>
+      <p class="back"><a href="writing.html">All writing</a></p>
+    </article>
+  </main>
+  <footer>
+    <a href="mailto:mailsonamb@gmail.com">Get in touch</a>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

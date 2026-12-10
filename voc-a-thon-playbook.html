@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to run a voice AI hackathon: the Voc-a-thon playbook · Sonam Bala</title>
+  <meta name="description" content="Notes on how Bolna and Cartesia ran Voc-a-thon in Bengaluru: a week of building on credits, then a day of live demos. The timeline, the forms and what I&#x27;d keep."><link rel="canonical" href="https://sonambala.com/voc-a-thon-playbook.html"><meta name="author" content="Sonam Bala"><meta name="theme-color" content="#faf9f5"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:type" content="article"><meta property="og:site_name" content="Sonam Bala"><meta property="og:title" content="How to run a voice AI hackathon: the Voc-a-thon playbook · Sonam Bala"><meta property="og:description" content="Notes on how Bolna and Cartesia ran Voc-a-thon in Bengaluru: a week of building on credits, then a day of live demos. The timeline, the forms and what I&#x27;d keep."><meta property="og:url" content="https://sonambala.com/voc-a-thon-playbook.html"><meta property="og:image" content="https://sonambala.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="How to run a voice AI hackathon: the Voc-a-thon playbook · Sonam Bala"><meta name="twitter:description" content="Notes on how Bolna and Cartesia ran Voc-a-thon in Bengaluru: a week of building on credits, then a day of live demos. The timeline, the forms and what I&#x27;d keep."><meta name="twitter:image" content="https://sonambala.com/og.png">
+  <style>
+:root {
+  --bg: #faf9f5;
+  --ink: #232c28;
+  --ink-soft: #3a4640;
+  --muted: #505d55;
+  --green: #345b47;
+  --green-dark: #203c32;
+  --line: #b8c1b9;
+  --line-soft: #d7dcd7;
+  --card: #ffffff;
+  --land: #edf0ea;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.03rem/1.65 system-ui, sans-serif; }
+a { color: inherit; text-underline-offset: .23em; }
+a:focus-visible, button:focus-visible { outline: 3px solid #416c56; outline-offset: 4px; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; line-height: 1.1; }
+.skip { position: absolute; left: -100vw; }
+.skip:focus { left: 1rem; background: white; }
+
+/* header, footer */
+header, main, footer { width: min(1080px, 90%); margin: auto; }
+header, footer { display: flex; justify-content: space-between; align-items: center; padding: 1.35rem 0; }
+header { flex-wrap: wrap; gap: .5rem 2rem; border-bottom: 1px solid #afbab1; }
+header > a { font: 1.65rem Georgia, serif; text-decoration: none; }
+header nav { display: flex; flex-wrap: wrap; gap: .35rem 1.3rem; font-size: .95rem; }
+header nav a { text-decoration: none; color: var(--muted); }
+header nav a:hover { color: var(--ink); text-decoration: underline; }
+header nav a[aria-current] { color: var(--green); text-decoration: underline; text-decoration-thickness: 2px; }
+footer { border-top: 1px solid #afbab1; gap: 1rem; flex-wrap: wrap; }
+
+/* page intro */
+.hero { padding: clamp(3rem, 7vw, 6rem) 0 2.7rem; max-width: 810px; }
+.hero h1 { font-size: clamp(4.3rem, 10vw, 8rem); letter-spacing: -.07em; }
+.hero p { font-family: Georgia, serif; font-size: clamp(1.3rem, 3vw, 1.85rem); line-height: 1.45; max-width: 690px; margin-top: 1rem; }
+
+/* small labels */
+.date { color: var(--green); font-weight: 650; font-size: .9rem; }
+.place { color: var(--muted); font-size: .9rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+
+/* writing */
+.hero p.date { font: 650 .9rem system-ui, sans-serif; margin: 0; color: var(--green); }
+.posts { list-style: none; padding: 0; margin: 0 0 4rem; border-top: 1px solid var(--line); }
+.posts li { padding: 1.6rem 0; border-bottom: 1px solid var(--line-soft); }
+.posts h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: .35rem 0 .5rem; }
+.posts h2 a { text-decoration: none; }
+.posts h2 a:hover { text-decoration: underline; }
+.posts p { max-width: 68ch; color: var(--ink-soft); }
+.post { max-width: 720px; border-top: 1px solid var(--line); padding: 2.4rem 0 4rem; }
+.post p, .post li { max-width: 68ch; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.post .sources li { text-align: left; hyphens: manual; }
+.post p + p { margin-top: 1rem; }
+.post h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 2.6rem 0 1rem; }
+.post ul, .post ol { padding-left: 1.2rem; margin: 1rem 0; }
+.post li + li { margin-top: .45rem; }
+.post .lede { font-family: Georgia, serif; font-size: 1.3rem; line-height: 1.5; }
+.post .pull { font: 1.55rem/1.35 Georgia, serif; color: var(--green-dark); border-left: 3px solid var(--green); padding-left: 1rem; margin: 2rem 0; }
+.post .sources { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line-soft); font-size: .92rem; color: var(--muted); }
+.post .sources h2 { font-size: 1.2rem; margin: 0 0 .6rem; }
+.post .sources li { margin-top: .3rem; }
+.back { margin-top: 2.4rem; font-size: .95rem; }
+  </style>
+<style id="hygiene">a{text-decoration-thickness:1px!important;text-underline-offset:.22em!important}a:hover{text-decoration-thickness:2px!important}:focus-visible{outline:2px solid #345b47;outline-offset:3px;border-radius:4px}img,svg,video{max-width:100%}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}</style></head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="top">
+    <a href="./" aria-label="Sonam Bala home">Sonam Bala</a>
+    <nav aria-label="Main"><a href="./">Work</a><a href="about.html">About</a><a href="writing.html" aria-current="page">Writing</a><a href="bookstack.html">Bookstack</a><a href="travelogues.html">Travelogues</a><a href="stumble.html">Stumble</a><a href="./#projects">Projects</a><a href="contact.html">Contact</a></nav>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <p class="date">December 2026 · Playbook</p>
+      <h1 style="font-size:clamp(2.6rem,6vw,4.6rem);letter-spacing:-.04em;margin-top:.6rem">How to run a voice AI hackathon: the Voc-a-thon playbook</h1>
+    </div>
+    <article class="post">
+      <p class="lede">In June 2026 I hosted Voc-a-thon, a voice AI hackathon Bolna ran with Cartesia in Bengaluru. A few people have since asked how we put it together, so here are my notes, roughly in the order things happened.</p>
+      <p>The thinking behind it was simple enough. Voice AI is hard to believe until you&#8217;ve heard it, and it&#8217;s easiest to believe once you&#8217;ve built something with it yourself. So we wanted builders, not an audience.</p>
+      <h2>The invite</h2>
+      <p>I kept the invite email short and led with the one thing people couldn&#8217;t get anywhere else: early access to Cartesia&#8217;s new Sonic 3.5 model on Bolna. Then free credits to keep building after the event, and prizes for the most creative agents. A date, a city, a button. I left out the agenda and the speaker list on purpose. Nobody signs up to a hackathon for the agenda.</p>
+      <h2>A week to build, a day to show</h2>
+      <p>Most hackathons ask you to build something from scratch in a day, and you end up judging who types fastest. We flipped it. People applied, got qualified, received credits, and had a full week to build. The day itself was for showing the work, getting feedback and making it better.</p>
+      <p>The timeline went like this. Registrations opened on 29 May. We qualified participants on 5 June and gave them Bolna and Cartesia credits the same day. They built from 5 to 12 June, submitted a working prototype by the 12th, and on 13 June came in for presentations, a round of iteration with feedback, the final demos and prizes.</p>
+      <p>Handing out credits at qualification rather than on the day turned out to be the most useful decision. People walked in with something that already worked, so the conversations in the room were about making it better rather than getting it running.</p>
+      <p>We also kept it in person and the room small, deliberately, so every team actually got time with someone who could help.</p>
+      <h2>The forms did a lot of the work</h2>
+      <p>Registration asked for a one-line pitch and whether the person could be in Bengaluru on the day. The pitch told us who was serious. The second question saved us a lot of empty chairs.</p>
+      <p>The submission form asked about the problem, what made the build different, the models and stack, whether Bolna and Cartesia were core to it, and the agent&#8217;s ID on Bolna. I&#8217;d keep that last one in any future version. It meant judges could actually call the agent themselves instead of relying on a polished demo.</p>
+      <h2>Write the shot list early</h2>
+      <p>Before the day we put together a shot list for a three-minute recap film: the registration desk, the venue going from empty to full, people heads-down building, the team helping out, the merch. If you don&#8217;t decide on the shots beforehand, you come home with a hundred photos of the stage and none of the room.</p>
+      <h2>What came out of it</h2>
+      <p>More than 100 teams built voice agents for everyday Indian problems, with builders from Walmart, Oracle, Microsoft, GoKwik, Razorpay and others. The winners, from 2care AI, built Asha, a vernacular appointment-booking agent for clinics. The runners-up made a voice receptionist for vet clinics and a voice companion for the elderly. Honestly, those three builds said more about what voice AI is for than anything we could have put on a slide.</p>
+      <h2>If you&#8217;re running one</h2>
+      <p>The short version of what I&#8217;d tell anyone planning something similar: give people one clear reason to come, qualify them before the build starts, give credits early, set the prototype deadline for the day before demos, ask for something that lets judges test the build themselves, write the shot list in advance, and keep the room small.</p>
+      <div class="sources"><h2>Sources</h2><ol>
+        <li><a href="https://luma.com/ubu85bxv">Bolna x Cartesia: Voc-a-thon</a>, event page and timeline, Luma.</li>
+        <li><a href="https://sonambala.com/">Events and community at Bolna</a>, Work, sonambala.com.</li>
+        <li><a href="https://cartesia.ai/customers/bolna">Bolna and Cartesia</a>, Cartesia.</li>
+      </ol></div>
+      <p class="back"><a href="writing.html">All writing</a></p>
+    </article>
+  </main>
+  <footer>
+    <a href="mailto:mailsonamb@gmail.com">Get in touch</a>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
