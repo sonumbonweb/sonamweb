@@ -16,19 +16,19 @@ Contact: mailsonamb@gmail.com · https://www.linkedin.com/in/sonam-bala/
 ## Work and writing
 
 - [Work](https://sonambala.com/): Sonam Bala builds the brands, launches and customer journeys that help people adopt new technology. Brand and product marketing lead at Bolna, Bengaluru. Markdown: https://sonambala.com/md/index.md
-- [About](https://sonambala.com/about.html): About Sonam Bala, brand and product marketing lead in Bengaluru. Markdown: https://sonambala.com/md/about.md
+- [About](https://sonambala.com/about.html): About Sonam Bala, brand and product marketing lead in Bengaluru, working where product, people and problems worth solving meet. Markdown: https://sonambala.com/md/about.md
 - [Writing](https://sonambala.com/writing.html): Essays, playbooks and teardowns by Sonam Bala on brand, product marketing and voice AI. Markdown: https://sonambala.com/md/writing.md
-- [Namaste, not thank you: how a voice agent should end a call](https://sonambala.com/namaste-not-thank-you.html): Calls that closed on namaste kept more callers than calls that closed on thank you. Some notes on the peak-end rule and why the last few seconds of a voice AI call matter. Markdown: https://sonambala.com/md/namaste-not-thank-you.md
-- [How to run a voice AI hackathon: the Voc-a-thon playbook](https://sonambala.com/voc-a-thon-playbook.html): Notes on how Bolna and Cartesia ran Voc-a-thon in Bengaluru: a week of building on credits, then a day of live demos. The timeline, the forms and what I'd keep. Markdown: https://sonambala.com/md/voc-a-thon-playbook.md
+- [Namaste, not thank you: how a voice agent should end a call](https://sonambala.com/namaste-not-thank-you.html): Calls that closed on namaste kept more callers than calls that closed on thank you. Notes on the peak-end rule and the last seconds of a voice AI call. Markdown: https://sonambala.com/md/namaste-not-thank-you.md
+- [How to run a voice AI hackathon: the Voc-a-thon playbook](https://sonambala.com/voc-a-thon-playbook.html): How Bolna and Cartesia ran Voc-a-thon in Bengaluru: a week of building, then a day of live demos. The timeline, the forms and what I’d keep. Markdown: https://sonambala.com/md/voc-a-thon-playbook.md
 - [Four launches, four ways to tell them](https://sonambala.com/bolna-launch-teardowns.html): Graph Agents, Workflows, LiD and Syl each needed a different kind of launch. A look back at what each product did, how we told it and what moved. Markdown: https://sonambala.com/md/bolna-launch-teardowns.md
-- [Contact](https://sonambala.com/contact.html): How to reach Sonam Bala. Markdown: https://sonambala.com/md/contact.md
+- [Contact](https://sonambala.com/contact.html): Get in touch with Sonam Bala, brand and product marketing lead in Bengaluru. Email or LinkedIn, for roles, launches or a good conversation. Markdown: https://sonambala.com/md/contact.md
 
 ## Optional
 
-- [Sonam on call](https://sonambala.com/on-call.html): Tell me what you’re building and pick a playbook: mine, David Ogilvy’s, Chandan Mendiratta’s, Rick Rubin’s, Seth Godin’s, Jared Dunn’s or Don’t wreck it. Get the plan I’d run to build and sustain a product-led brand, and an agent brief that keeps it working. Markdown: https://sonambala.com/md/on-call.md
+- [Sonam on call](https://sonambala.com/on-call.html): Tell me what you’re building and pick a playbook, mine or David Ogilvy’s. Get a plan for a product-led brand and an AI brief to keep it going. Markdown: https://sonambala.com/md/on-call.md
 - [Brand check](https://sonambala.com/brand-check.html): A free brand check. Name your company, open the searches I’ve lined up, mark what you find, and get a score and what I’d do first. Markdown: https://sonambala.com/md/brand-check.md
-- [Identity soundboard](https://sonambala.com/identity.html): Get a brand identity rooted in what your product does, not stuck on from outside. Three directions with the reasoning, a moodboard, Pinterest searches and mockups. Markdown: https://sonambala.com/md/identity.md
-- [Funnel fixer](https://sonambala.com/funnel.html): Three quick answers about your product. Get growth plays that fit your category and budget, the playbook of a brand that ran them, a lifecycle plan and a brief for your team. Markdown: https://sonambala.com/md/funnel.md
-- [Stumble](https://sonambala.com/stumble.html): Stumble: guess the word, then fall down a rabbit hole. Markdown: https://sonambala.com/md/stumble.md
-- [Bookstack](https://sonambala.com/bookstack.html): Books Sonam Bala has read, and why you might read them too. Markdown: https://sonambala.com/md/bookstack.md
-- [Travelogues](https://sonambala.com/travelogues.html): Travel notes from across India, on a map. Markdown: https://sonambala.com/md/travelogues.md
+- [Identity soundboard](https://sonambala.com/identity.html): Get a brand identity rooted in what your product does. Three directions with the reasoning behind each, a moodboard and mockups. Markdown: https://sonambala.com/md/identity.md
+- [Funnel fixer](https://sonambala.com/funnel.html): Answer three questions about your product. Get growth plays that fit your category and budget, a brand that ran them, and a lifecycle plan. Markdown: https://sonambala.com/md/funnel.md
+- [Stumble](https://sonambala.com/stumble.html): Stumble, a word game by Sonam Bala. Guess the hidden word in one try more than it has letters, then fall down a rabbit hole about it. Markdown: https://sonambala.com/md/stumble.md
+- [Bookstack](https://sonambala.com/bookstack.html): Books Sonam Bala has read, from Wings of Fire to Shoe Dog, and what each one left behind. Pick a spine, or recommend a book back. Markdown: https://sonambala.com/md/bookstack.md
+- [Travelogues](https://sonambala.com/travelogues.html): Travel notes from 36 places across India, on a map. Not itineraries, just the bits that stuck: what Sonam Bala saw, felt and ate in each. Markdown: https://sonambala.com/md/travelogues.md

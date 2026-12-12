@@ -2,7 +2,7 @@
 
 Source: https://sonambala.com/identity.html
 
-Get a brand identity rooted in what your product does, not stuck on from outside. Three directions with the reasoning, a moodboard, Pinterest searches and mockups.
+Get a brand identity rooted in what your product does. Three directions with the reasoning behind each, a moodboard and mockups.
 
 # Find the identity your product already has.
 

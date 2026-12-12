@@ -2,7 +2,7 @@
 
 Source: https://sonambala.com/travelogues.html
 
-Travel notes from across India, on a map.
+Travel notes from 36 places across India, on a map. Not itineraries, just the bits that stuck: what Sonam Bala saw, felt and ate in each.
 
 [Skip to content](#main)
 

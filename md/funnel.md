@@ -2,7 +2,7 @@
 
 Source: https://sonambala.com/funnel.html
 
-Three quick answers about your product. Get growth plays that fit your category and budget, the playbook of a brand that ran them, a lifecycle plan and a brief for your team.
+Answer three questions about your product. Get growth plays that fit your category and budget, a brand that ran them, and a lifecycle plan.
 
 # Find the leak. Borrow the fix.
 

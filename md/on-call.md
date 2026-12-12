@@ -2,7 +2,7 @@
 
 Source: https://sonambala.com/on-call.html
 
-Tell me what you’re building and pick a playbook: mine, David Ogilvy’s, Chandan Mendiratta’s, Rick Rubin’s, Seth Godin’s, Jared Dunn’s or Don’t wreck it. Get the plan I’d run to build and sustain a product-led brand, and an agent brief that keeps it working.
+Tell me what you’re building and pick a playbook, mine or David Ogilvy’s. Get a plan for a product-led brand and an AI brief to keep it going.
 
 # Put me on your brand. Today.
 

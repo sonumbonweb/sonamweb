@@ -2,7 +2,7 @@
 
 Source: https://sonambala.com/bookstack.html
 
-Books Sonam Bala has read, and why you might read them too.
+Books Sonam Bala has read, from Wings of Fire to Shoe Dog, and what each one left behind. Pick a spine, or recommend a book back.
 
 [Skip to content](#main)
 

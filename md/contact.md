@@ -2,7 +2,7 @@
 
 Source: https://sonambala.com/contact.html
 
-How to reach Sonam Bala.
+Get in touch with Sonam Bala, brand and product marketing lead in Bengaluru. Email or LinkedIn, for roles, launches or a good conversation.
 
 [Skip to content](#main)
 

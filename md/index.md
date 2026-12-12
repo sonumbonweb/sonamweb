@@ -28,7 +28,7 @@ Bengaluru · Brand & Product Marketing Lead at Bolna
 
 More zero to one, built around people. The tech will keep changing; what lasts is whether someone hears their own story in it. That’s the part I want to keep building.
 
-[Get in touch](mailto:mailsonamb@gmail.com) · [Open to](https://sonambala.com/open-to.html) · [Résumé](https://sonambala.com/resume.html)
+[Get in touch](mailto:mailsonamb@gmail.com)[Open to](https://sonambala.com/open-to.html)[Résumé](https://sonambala.com/resume.html)
 
 - [My result **3.5×** feature adoption from launches, demos and onboarding, with engagement up 300%](#merlin)
 - [My result **8+** tech startup launches from my own consultancy, with 95% of clients retained](#raw)

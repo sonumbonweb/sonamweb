@@ -2,7 +2,7 @@
 
 Source: https://sonambala.com/stumble.html
 
-Stumble: guess the word, then fall down a rabbit hole.
+Stumble, a word game by Sonam Bala. Guess the hidden word in one try more than it has letters, then fall down a rabbit hole about it.
 
 [Skip to content](#main)
 

@@ -1,4 +1,11 @@
 User-agent: *
 Allow: /
 
+# Markdown copies are for AI agents; keep them out of Google's index
+User-agent: Googlebot
+Disallow: /md/
+
+User-agent: Bingbot
+Disallow: /md/
+
 Sitemap: https://sonambala.com/sitemap.xml

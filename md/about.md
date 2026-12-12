@@ -2,7 +2,7 @@
 
 Source: https://sonambala.com/about.html
 
-About Sonam Bala, brand and product marketing lead in Bengaluru.
+About Sonam Bala, brand and product marketing lead in Bengaluru, working where product, people and problems worth solving meet.
 
 [Skip to content](#main)
 

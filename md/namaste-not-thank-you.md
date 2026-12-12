@@ -2,7 +2,7 @@
 
 Source: https://sonambala.com/namaste-not-thank-you.html
 
-Calls that closed on namaste kept more callers than calls that closed on thank you. Some notes on the peak-end rule and why the last few seconds of a voice AI call matter.
+Calls that closed on namaste kept more callers than calls that closed on thank you. Notes on the peak-end rule and the last seconds of a voice AI call.
 
 [Skip to content](#main)
 

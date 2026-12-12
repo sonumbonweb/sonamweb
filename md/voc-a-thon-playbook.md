@@ -2,7 +2,7 @@
 
 Source: https://sonambala.com/voc-a-thon-playbook.html
 
-Notes on how Bolna and Cartesia ran Voc-a-thon in Bengaluru: a week of building on credits, then a day of live demos. The timeline, the forms and what I'd keep.
+How Bolna and Cartesia ran Voc-a-thon in Bengaluru: a week of building, then a day of live demos. The timeline, the forms and what I’d keep.
 
 [Skip to content](#main)
 
