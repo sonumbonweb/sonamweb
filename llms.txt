@@ -1,0 +1,34 @@
+# Sonam Bala
+
+> Sonam Bala is a brand and product marketing lead based in Bengaluru, India, with seven years across brand, product marketing and growth. Currently Brand & Product Marketing Lead at Bolna (voice AI). Open to product marketing, brand and field marketing roles in Bengaluru, Mumbai, Gurgaon, Singapore, Dubai and Europe, available two weeks from an offer.
+
+Every number on this site links to a public source on the Work page. On the résumé, results are labelled "Mine" (owned or driven by Sonam) or "Team" (a team result Sonam was part of).
+
+Every page has a Markdown copy under /md/, linked from its <head>.
+
+Contact: mailsonamb@gmail.com · https://www.linkedin.com/in/sonam-bala/
+
+## Hiring
+
+- [Open to](https://sonambala.com/open-to.html): Sonam Bala is open to product marketing, brand and field marketing roles in Bengaluru, Mumbai, Gurgaon, Singapore, Dubai and Europe, available in two weeks. Markdown: https://sonambala.com/md/open-to.md
+- [Résumé](https://sonambala.com/resume.html): Résumé of Sonam Bala: brand, product marketing and growth. Roles, dates, and which results were mine and which were the team’s. Markdown: https://sonambala.com/md/resume.md
+
+## Work and writing
+
+- [Work](https://sonambala.com/): Sonam Bala builds the brands, launches and customer journeys that help people adopt new technology. Brand and product marketing lead at Bolna, Bengaluru. Markdown: https://sonambala.com/md/index.md
+- [About](https://sonambala.com/about.html): About Sonam Bala, brand and product marketing lead in Bengaluru. Markdown: https://sonambala.com/md/about.md
+- [Writing](https://sonambala.com/writing.html): Essays, playbooks and teardowns by Sonam Bala on brand, product marketing and voice AI. Markdown: https://sonambala.com/md/writing.md
+- [Namaste, not thank you: how a voice agent should end a call](https://sonambala.com/namaste-not-thank-you.html): Calls that closed on namaste kept more callers than calls that closed on thank you. Some notes on the peak-end rule and why the last few seconds of a voice AI call matter. Markdown: https://sonambala.com/md/namaste-not-thank-you.md
+- [How to run a voice AI hackathon: the Voc-a-thon playbook](https://sonambala.com/voc-a-thon-playbook.html): Notes on how Bolna and Cartesia ran Voc-a-thon in Bengaluru: a week of building on credits, then a day of live demos. The timeline, the forms and what I'd keep. Markdown: https://sonambala.com/md/voc-a-thon-playbook.md
+- [Four launches, four ways to tell them](https://sonambala.com/bolna-launch-teardowns.html): Graph Agents, Workflows, LiD and Syl each needed a different kind of launch. A look back at what each product did, how we told it and what moved. Markdown: https://sonambala.com/md/bolna-launch-teardowns.md
+- [Contact](https://sonambala.com/contact.html): How to reach Sonam Bala. Markdown: https://sonambala.com/md/contact.md
+
+## Optional
+
+- [Sonam on call](https://sonambala.com/on-call.html): Tell me what you’re building and pick a playbook: mine, David Ogilvy’s, Chandan Mendiratta’s, Rick Rubin’s, Seth Godin’s, Jared Dunn’s or Don’t wreck it. Get the plan I’d run to build and sustain a product-led brand, and an agent brief that keeps it working. Markdown: https://sonambala.com/md/on-call.md
+- [Brand check](https://sonambala.com/brand-check.html): A free brand check. Name your company, open the searches I’ve lined up, mark what you find, and get a score and what I’d do first. Markdown: https://sonambala.com/md/brand-check.md
+- [Identity soundboard](https://sonambala.com/identity.html): Get a brand identity rooted in what your product does, not stuck on from outside. Three directions with the reasoning, a moodboard, Pinterest searches and mockups. Markdown: https://sonambala.com/md/identity.md
+- [Funnel fixer](https://sonambala.com/funnel.html): Three quick answers about your product. Get growth plays that fit your category and budget, the playbook of a brand that ran them, a lifecycle plan and a brief for your team. Markdown: https://sonambala.com/md/funnel.md
+- [Stumble](https://sonambala.com/stumble.html): Stumble: guess the word, then fall down a rabbit hole. Markdown: https://sonambala.com/md/stumble.md
+- [Bookstack](https://sonambala.com/bookstack.html): Books Sonam Bala has read, and why you might read them too. Markdown: https://sonambala.com/md/bookstack.md
+- [Travelogues](https://sonambala.com/travelogues.html): Travel notes from across India, on a map. Markdown: https://sonambala.com/md/travelogues.md

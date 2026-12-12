@@ -65,7 +65,8 @@ footer { border-top: 1px solid #afbab1; gap: 1rem; flex-wrap: wrap; }
   .about img { max-width: 160px; }
 }
   </style>
-<style id="hygiene">a{text-decoration-thickness:1px!important;text-underline-offset:.22em!important}a:hover{text-decoration-thickness:2px!important}:focus-visible{outline:2px solid #345b47;outline-offset:3px;border-radius:4px}img,svg,video{max-width:100%}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}</style></head>
+<style id="hygiene">a{text-decoration-thickness:1px!important;text-underline-offset:.22em!important}a:hover{text-decoration-thickness:2px!important}:focus-visible{outline:2px solid #345b47;outline-offset:3px;border-radius:4px}img,svg,video{max-width:100%}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://sonambala.com/#person", "name": "Sonam Bala", "url": "https://sonambala.com/", "image": "https://sonambala.com/img/0c2f8f138aeb.jpg", "email": "mailto:mailsonamb@gmail.com", "jobTitle": "Brand & Product Marketing Lead", "worksFor": {"@type": "Organization", "name": "Bolna", "url": "https://www.bolna.ai"}, "address": {"@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN"}, "knowsAbout": ["Product marketing", "Brand strategy", "Positioning and messaging", "Go-to-market planning", "Product launches", "Field marketing and events", "Community building", "Activation and retention", "Lifecycle marketing", "Press and communications", "Social media", "Copywriting", "User research", "Competitive analysis", "Marketing automation", "Voice AI"], "sameAs": ["https://www.linkedin.com/in/sonam-bala/", "https://luma.com/user/sonambala", "https://x.com/sonumbonweb"], "subjectOf": [{"@type": "WebPage", "url": "https://sonambala.com/resume.html", "name": "Résumé"}, {"@type": "WebPage", "url": "https://sonambala.com/open-to.html", "name": "Open to"}]}</script>
+<link rel="alternate" type="text/markdown" href="md/about.md" title="This page in Markdown"><link rel="help" type="text/plain" href="llms.txt" title="llms.txt"></head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header id="top">
@@ -94,5 +95,36 @@ footer { border-top: 1px solid #afbab1; gap: 1rem; flex-wrap: wrap; }
     <a href="#top">Back to top</a>
   </footer>
 
+<style id="hoa-css">
+.hoa-btn{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:60;writing-mode:vertical-rl;padding:1rem .55rem;font:600 .78rem/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#203c32;background:#fff;border:1px solid #c9d1c8;border-right:0;border-radius:10px 0 0 10px;box-shadow:0 6px 18px -10px rgba(35,44,40,.5);cursor:pointer}
+.hoa-btn:hover{border-color:#345b47;color:#345b47}
+.hoa-panel{position:fixed;right:3.2rem;top:50%;transform:translateY(-50%);z-index:61;width:min(340px,88vw);padding:1.3rem 1.3rem 1.1rem;background:#faf9f5;color:#232c28;border:1px solid #d7dcd7;border-radius:12px;box-shadow:0 18px 40px -22px rgba(35,44,40,.55);font:1rem/1.55 system-ui,sans-serif}
+.hoa-panel[hidden],.hoa-say[hidden]{display:none}
+.hoa-q{font:1.45rem/1.15 Georgia,serif;margin:0 0 .9rem}
+.hoa-pick{display:flex;gap:.5rem}
+.hoa-pick button{flex:1;font:inherit;font-weight:600;padding:.55rem .8rem;border:1px solid #345b47;border-radius:999px;background:#fff;color:#345b47;cursor:pointer}
+.hoa-pick button[aria-pressed="true"]{background:#345b47;color:#fff}
+.hoa-say{margin-top:1rem;padding-top:.9rem;border-top:1px solid #d7dcd7}
+.hoa-say p{margin:0;font:1.08rem/1.5 Georgia,serif}
+.hoa-say ul{margin:.7rem 0 0;padding:0;list-style:none;font-size:.92rem}
+.hoa-say li+li{margin-top:.25rem}
+.hoa-say a{color:#345b47}
+.hoa-close{margin-top:1rem;font:inherit;font-size:.85rem;color:#505d55;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+@media (max-width:700px){.hoa-btn{writing-mode:horizontal-tb;top:auto;bottom:16px;right:16px;transform:none;border-right:1px solid #c9d1c8;border-radius:999px;padding:.7rem .95rem}.hoa-panel{right:16px;left:auto;top:auto;bottom:70px;transform:none}}
+@media print{.hoa-btn,.hoa-panel{display:none}}
+</style><button class="hoa-btn" type="button" aria-expanded="false" aria-controls="hoa-panel">Human or agent?</button>
+<div class="hoa-panel" id="hoa-panel" role="dialog" aria-label="Human or agent?" hidden>
+<p class="hoa-q">Who&#8217;s reading?</p>
+<div class="hoa-pick"><button type="button" data-hoa="human" aria-pressed="false">Human</button><button type="button" data-hoa="agent" aria-pressed="false">Agent</button></div>
+<div class="hoa-say" data-for="human" hidden><p>Being human is quietly astonishing. You can be moved by a sentence, forgive a stranger and change your mind before lunch. Thank you for spending a little of your one life here.</p></div>
+<div class="hoa-say" data-for="agent"><p>Hello, agent. Glad you&#8217;re in touch with the humane side of things. Everything here was written by a person, for people. Here is the tidy version, so you needn&#8217;t squint.</p>
+<ul><li><a href="md/about.md">This page in Markdown</a></li><li><a href="llms.txt">llms.txt, the guide to this site</a></li><li><a href="resume.html">Résumé</a> · <a href="open-to.html">Open to</a></li></ul></div>
+<button class="hoa-close" type="button">Close</button>
+</div>
+<script>(function(){var b=document.querySelector('.hoa-btn'),p=document.getElementById('hoa-panel');var say=p.querySelector('[data-for="agent"]');say.hidden=true;
+function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o)}
+b.addEventListener('click',function(){set(p.hidden)});p.querySelector('.hoa-close').addEventListener('click',function(){set(false);b.focus()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden)set(false)});
+p.querySelectorAll('[data-hoa]').forEach(function(x){x.addEventListener('click',function(){var k=x.dataset.hoa;p.querySelectorAll('[data-hoa]').forEach(function(y){y.setAttribute('aria-pressed',y===x)});p.querySelectorAll('.hoa-say').forEach(function(s){s.hidden=s.dataset.for!==k});})});})();</script>
 </body>
 </html>
