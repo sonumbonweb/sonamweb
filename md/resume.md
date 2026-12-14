@@ -1,4 +1,4 @@
-# Résumé · Sonam Bala
+# Sonam Bala résumé: brand, product marketing and growth
 
 Source: https://sonambala.com/resume.html
 

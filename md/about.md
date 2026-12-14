@@ -1,4 +1,4 @@
-# About · Sonam Bala
+# About Sonam Bala · Brand and product marketing lead
 
 Source: https://sonambala.com/about.html
 

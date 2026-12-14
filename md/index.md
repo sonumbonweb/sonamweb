@@ -590,7 +590,7 @@ Product launch · 23 November 2026
 
 A single “haan” can decide what happens next on a call. We introduced Syl at Symphony to catch the short replies that speech recognition often misses on a noisy phone line. The launch film lets you hear the difference.
 
-[![](https://sonambala.com/img/d22bfc597600.webp)](https://sonambala.com/video/syl-film.mp4)[Watch the Syl launch on X](https://x.com/bolna_dev/status/2124822135403417650)
+[![](https://sonambala.com/img/d22bfc597600.webp)](https://x.com/bolna_dev/status/2124822135403417650)[Watch the Syl launch on X](https://x.com/bolna_dev/status/2124822135403417650)
 
 ### More launch films
 
@@ -636,7 +636,7 @@ Showcase · August 2026 · Bengaluru
 
 An audio pub quiz to close Basecamp week, run with The Product Folks: rounds built around sound, a warm-up in the office with the scores posted on X, quiz merch, and a recap film of the night.
 
-[![](https://sonambala.com/img/7b9dcf64cea6.webp)](https://sonambala.com/video/soundcheck-recap.mp4)
+[![](https://sonambala.com/img/7b9dcf64cea6.webp)](https://x.com/bolna_dev/status/2088302795149685044)
 
 [Quiz invitation](https://x.com/bolna_dev/status/2080626422046232842) · [Office warm-up](https://x.com/bolna_dev/status/2087142651565117909) · [Watch the recap on X](https://x.com/bolna_dev/status/2088302795149685044)
 
@@ -850,7 +850,7 @@ A board exam tomorrow, and tonight the glasses break. Over one evening in Bengal
 
 > “Chinte maadbedi. Delivery partner-anna naanu hudukthini.”Don’t worry. I’ll find a delivery partner. (The agent, in Kannada)
 
-[![](https://sonambala.com/img/f62bcfe9bc7e.webp)](https://sonambala.com/video/voice-ai-built-for-india.mp4)[Watch the brand film on X](https://x.com/bolna_dev/status/2123771676479610951)
+[![](https://sonambala.com/img/f62bcfe9bc7e.webp)](https://x.com/bolna_dev/status/2123771676479610951)[Watch the brand film on X](https://x.com/bolna_dev/status/2123771676479610951)
 
 ### Communications & press
 
@@ -998,7 +998,7 @@ July 2025 · Brand films and short-form video · [Merlin on Instagram](https://w
 
 7 videos
 
-1. [![](https://sonambala.com/img/a51ba5555f48.webp)](https://sonambala.com/video/dont-be-soham.mp4)
+1. [![](https://sonambala.com/img/a51ba5555f48.webp)](https://www.youtube.com/shorts/k1FbNlM2-0c)
 
    #### Don’t be Soham
 

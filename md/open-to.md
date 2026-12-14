@@ -1,4 +1,4 @@
-# Open to · Sonam Bala
+# Open to product marketing and brand roles · Sonam Bala
 
 Source: https://sonambala.com/open-to.html
 

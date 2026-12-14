@@ -1,8 +1,8 @@
-# Writing · Sonam Bala
+# Writing on brand and product marketing · Sonam Bala
 
 Source: https://sonambala.com/writing.html
 
-Essays, playbooks and teardowns by Sonam Bala on brand, product marketing and voice AI.
+Essays, playbooks and teardowns by Sonam Bala on brand, product marketing, launches and voice AI, with the numbers and sources behind each.
 
 [Skip to content](#main)
 
