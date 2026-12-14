@@ -10,7 +10,7 @@ Résumé of Sonam Bala: brand, product marketing and growth. Roles, dates, and w
 
 Seven years of brand, product marketing and growth, in one page.
 
-Sonam Bala · Bengaluru, India · [mailsonamb@gmail.com](mailto:mailsonamb@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sonam-bala/) · [Open to](https://sonambala.com/open-to.html)
+Sonam Bala · Bengaluru, India · [mailsonamb@gmail.com](mailto:mailsonamb@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sonam-bala/) · [GitHub](https://github.com/sonumbonweb) · [Open to](https://sonambala.com/open-to.html)
 
 I started out with writing copy. Now I build the narratives that make complicated products easy to adopt, and help technology that matters reach the lives it’s meant to touch.
 
