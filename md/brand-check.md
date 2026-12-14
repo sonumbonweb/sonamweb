@@ -28,7 +28,7 @@ Brand check
 
 Open each search, then mark what you saw.
 
-**0** out of 100
+**–** out of 100
 
 0 of 6 marked
 
@@ -38,13 +38,13 @@ Aimed at your weakest signals, in order.
 
 Mark all six to see your verdict and plan.
 
-Rather have your AI do the reading? Copy a prompt for any assistant that can browse the web 
-
-It uses the same six signals and weights, and asks for a link behind every rating. Mark its answers above to get the plan.
-
 Want to talk the plan through?
 
 [Email me about it](#)
+
+Rather have your AI do the reading? Copy a prompt for any assistant that can browse the web 
+
+It uses the same six signals and weights, and asks for a link behind every rating. Mark its answers above to get the plan.
 
 How it works: each signal gets searches built from your company name, site and handles. You judge what they show against a plain rubric, so the score is yours, not a model’s guess. Strong counts in full, fair for 60%, weak for 25%, not found for nothing. Product signals carry most of the weight. Your marks live in the page link, so you can share it or come back to it.
 
