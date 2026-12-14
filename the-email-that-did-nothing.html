@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The email that did nothing: what an onboarding test taught me · Sonam Bala</title>
+  <meta name="description" content="A welcome prompt lifted agent creation and testing at Bolna. The follow-up email added almost nothing. What the test showed and what we changed next."><link rel="canonical" href="https://sonambala.com/the-email-that-did-nothing.html"><meta name="author" content="Sonam Bala"><meta name="theme-color" content="#faf9f5"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:type" content="article"><meta property="og:site_name" content="Sonam Bala"><meta property="og:title" content="The email that did nothing: what an onboarding test taught me · Sonam Bala"><meta property="og:description" content="A welcome prompt lifted agent creation and testing at Bolna. The follow-up email added almost nothing. What the test showed and what we changed next."><meta property="og:url" content="https://sonambala.com/the-email-that-did-nothing.html"><meta property="og:image" content="https://sonambala.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="The email that did nothing: what an onboarding test taught me · Sonam Bala"><meta name="twitter:description" content="A welcome prompt lifted agent creation and testing at Bolna. The follow-up email added almost nothing. What the test showed and what we changed next."><meta name="twitter:image" content="https://sonambala.com/og.png">
+  <style>
+:root {
+  --bg: #faf9f5;
+  --ink: #232c28;
+  --ink-soft: #3a4640;
+  --muted: #505d55;
+  --green: #345b47;
+  --green-dark: #203c32;
+  --line: #b8c1b9;
+  --line-soft: #d7dcd7;
+  --card: #ffffff;
+  --land: #edf0ea;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.03rem/1.65 system-ui, sans-serif; }
+a { color: inherit; text-underline-offset: .23em; }
+a:focus-visible, button:focus-visible { outline: 3px solid #416c56; outline-offset: 4px; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; line-height: 1.1; }
+.skip { position: absolute; left: -100vw; }
+.skip:focus { left: 1rem; background: white; }
+
+/* header, footer */
+header, main, footer { width: min(1080px, 90%); margin: auto; }
+header, footer { display: flex; justify-content: space-between; align-items: center; padding: 1.35rem 0; }
+header { flex-wrap: wrap; gap: .5rem 2rem; border-bottom: 1px solid #afbab1; }
+header > a { font: 1.65rem Georgia, serif; text-decoration: none; }
+header nav { display: flex; flex-wrap: wrap; gap: .35rem 1.3rem; font-size: .95rem; }
+header nav a { text-decoration: none; color: var(--muted); }
+header nav a:hover { color: var(--ink); text-decoration: underline; }
+header nav a[aria-current] { color: var(--green); text-decoration: underline; text-decoration-thickness: 2px; }
+footer { border-top: 1px solid #afbab1; gap: 1rem; flex-wrap: wrap; }
+
+/* page intro */
+.hero { padding: clamp(3rem, 7vw, 6rem) 0 2.7rem; max-width: 810px; }
+.hero h1 { font-size: clamp(4.3rem, 10vw, 8rem); letter-spacing: -.07em; }
+.hero p { font-family: Georgia, serif; font-size: clamp(1.3rem, 3vw, 1.85rem); line-height: 1.45; max-width: 690px; margin-top: 1rem; }
+
+/* small labels */
+.date { color: var(--green); font-weight: 650; font-size: .9rem; }
+.place { color: var(--muted); font-size: .9rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+
+/* writing */
+.hero p.date { font: 650 .9rem system-ui, sans-serif; margin: 0; color: var(--green); }
+.posts { list-style: none; padding: 0; margin: 0 0 4rem; border-top: 1px solid var(--line); }
+.posts li { padding: 1.6rem 0; border-bottom: 1px solid var(--line-soft); }
+.posts h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: .35rem 0 .5rem; }
+.posts h2 a { text-decoration: none; }
+.posts h2 a:hover { text-decoration: underline; }
+.posts p { max-width: 68ch; color: var(--ink-soft); }
+.post { max-width: 720px; border-top: 1px solid var(--line); padding: 2.4rem 0 4rem; }
+.post p, .post li { max-width: 68ch; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.post .sources li { text-align: left; hyphens: manual; }
+.post p + p { margin-top: 1rem; }
+.post h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 2.6rem 0 1rem; }
+.post ul, .post ol { padding-left: 1.2rem; margin: 1rem 0; }
+.post li + li { margin-top: .45rem; }
+.post .lede { font-family: Georgia, serif; font-size: 1.3rem; line-height: 1.5; }
+.post .pull { font: 1.55rem/1.35 Georgia, serif; color: var(--green-dark); border-left: 3px solid var(--green); padding-left: 1rem; margin: 2rem 0; }
+.post .sources { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line-soft); font-size: .92rem; color: var(--muted); }
+.post .sources h2 { font-size: 1.2rem; margin: 0 0 .6rem; }
+.post .sources li { margin-top: .3rem; }
+.back { margin-top: 2.4rem; font-size: .95rem; }
+  </style>
+<style id="hygiene">a{text-decoration-thickness:1px!important;text-underline-offset:.22em!important}a:hover{text-decoration-thickness:2px!important}:focus-visible{outline:2px solid #345b47;outline-offset:3px;border-radius:4px}img,svg,video{max-width:100%}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}</style><link rel="alternate" type="text/markdown" href="md/the-email-that-did-nothing.md" title="This page in Markdown"><link rel="help" type="text/plain" href="llms.txt" title="llms.txt"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "name": "The email that did nothing: what an onboarding test taught me · Sonam Bala", "url": "https://sonambala.com/the-email-that-did-nothing.html", "description": "A welcome prompt lifted agent creation and testing at Bolna. The follow-up email added almost nothing. What the test showed and what we changed next.", "inLanguage": "en-GB", "author": {"@type": "Person", "@id": "https://sonambala.com/#person", "name": "Sonam Bala", "url": "https://sonambala.com/", "image": "https://sonambala.com/img/0c2f8f138aeb.jpg", "email": "mailto:mailsonamb@gmail.com", "jobTitle": "Brand & Product Marketing Lead", "worksFor": {"@type": "Organization", "name": "Bolna", "url": "https://www.bolna.ai"}, "address": {"@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN"}, "knowsAbout": ["Product marketing", "Brand strategy", "Positioning and messaging", "Go-to-market planning", "Product launches", "Field marketing and events", "Community building", "Activation and retention", "Lifecycle marketing", "Press and communications", "Social media", "Copywriting", "User research", "Competitive analysis", "Marketing automation", "Voice AI"], "sameAs": ["https://www.linkedin.com/in/sonam-bala/", "https://luma.com/user/sonambala", "https://x.com/sonumbonweb"], "subjectOf": [{"@type": "WebPage", "url": "https://sonambala.com/resume.html", "name": "Résumé"}, {"@type": "WebPage", "url": "https://sonambala.com/open-to.html", "name": "Open to"}]}, "headline": "The email that did nothing: what an onboarding test taught me", "datePublished": "2026-12", "mainEntityOfPage": "https://sonambala.com/the-email-that-did-nothing.html", "image": "https://sonambala.com/og.png"}</script></head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="top">
+    <a href="./" aria-label="Sonam Bala home">Sonam Bala</a>
+    <nav aria-label="Main"><a href="./">Work</a><a href="about.html">About</a><a href="writing.html" aria-current="page">Writing</a><a href="bookstack.html">Bookstack</a><a href="travelogues.html">Travelogues</a><a href="./#projects">Projects</a><a href="contact.html">Contact</a></nav>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <p class="date">December 2026 · Experiment</p>
+      <h1 style="font-size:clamp(2.6rem,6vw,4.6rem);letter-spacing:-.04em;margin-top:.6rem">The email that did nothing: what an onboarding test taught me</h1>
+    </div>
+    <article class="post">
+      <p class="lede">When I started looking at onboarding at Bolna, roughly half of new self-serve signups were leaving without ever building an agent. The goal was to bring that down to 40%. This is the story of the test we ran, and of the email we expected to help that didn&#8217;t.</p>
+      <h2>The setup</h2>
+      <p>From October we tried two onboarding experiences on new signups. One group got a welcome prompt inside the product, followed by an email. Another got the prompt on its own. A small holdout got neither. The plan was to send 60% of signups to prompt and email, 30% to the prompt alone and 10% to the holdout.</p>
+      <p>I tracked two things in PostHog for each group: whether people created an agent, and whether they actually tested it with a call. Creating an agent is easy to fake as progress. Testing one is where someone starts to believe it works.</p>
+      <h2>What came back</h2>
+      <p>In the holdout, 48.9% of signups created an agent and 31.9% tested one. With the prompt alone, creation went up to 58.8% and testing to 43.1%. That&#8217;s roughly a fifth more people building and about a third more testing, from one well-placed prompt.</p>
+      <p>Then there was the prompt with the email. Creation came in at 57.5% and testing at 43.5%. Practically the same as the prompt alone. The email was adding almost nothing on top.</p>
+      <h2>Why I think the email didn&#8217;t matter</h2>
+      <p>This bit is my own reading, not something the test proves. The prompt meets people at the exact moment they&#8217;re in the product and wondering what to do. The email arrives later, in an inbox, when the moment has passed. Anyone it might have nudged had mostly been nudged already. And across our lifecycle emails, only about a third of new signups opened the welcome email at all, so most people never saw it anyway.</p>
+      <p>It was a useful thing to learn. It&#8217;s very easy in marketing to assume that more touchpoints means more nudging. Sometimes the second touch is just noise.</p>
+      <h2>What we changed</h2>
+      <p>We used the findings to rebuild onboarding around the next step for each builder. Stage two cut the checklist to four steps: create an agent, test it, get a number, make a first real call. It only shows the step you&#8217;re on, so nobody is staring at a list of everything they haven&#8217;t done. It went live on 4 November with the same split, and it&#8217;s now being fitted into the redesigned Agent Studio.</p>
+      <p>Overall, the share of signups leaving without an agent came down from 51% to 41% after the onboarding change.</p>
+      <h2>Email still has a job</h2>
+      <p>I didn&#8217;t give up on email, I just stopped asking it to do the prompt&#8217;s work. The lifecycle emails in Customer.io (a welcome note, a message when a builder&#8217;s first agent goes live, nudges for people who stall) went out with 99% delivered, 26% opened by real readers once automated scans were filtered out, and unsubscribes under 1%. The monthly product wrap improved too. Between July and October its open rate went from 10% to 19%, clicks from 0.2% to 1.3%, and unsubscribes halved to 0.5%.</p>
+      <p>So email is good for keeping people who already care in the loop. It just wasn&#8217;t the thing that got someone from signing up to making their first call. The product was.</p>
+      <div class="sources"><h2>Sources</h2><ol>
+        <li><a href="https://sonambala.com/">Activation and retention at Bolna</a>, Work, sonambala.com. Figures from Bolna&#8217;s PostHog and Customer.io data, shown as percentages only.</li>
+      </ol></div>
+      <p class="back"><a href="writing.html">All writing</a></p>
+    </article>
+  </main>
+  <footer>
+    <a href="mailto:mailsonamb@gmail.com">Get in touch</a>
+    <a href="#top">Back to top</a>
+  </footer>
+<style id="hoa-css">
+.hoa-btn{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:60;writing-mode:vertical-rl;padding:1rem .55rem;font:600 .78rem/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#203c32;background:#fff;border:1px solid #c9d1c8;border-right:0;border-radius:10px 0 0 10px;box-shadow:0 6px 18px -10px rgba(35,44,40,.5);cursor:pointer}
+.hoa-btn:hover{border-color:#345b47;color:#345b47}
+.hoa-panel{position:fixed;right:3.2rem;top:50%;transform:translateY(-50%);z-index:61;width:min(340px,88vw);padding:1.3rem 1.3rem 1.1rem;background:#faf9f5;color:#232c28;border:1px solid #d7dcd7;border-radius:12px;box-shadow:0 18px 40px -22px rgba(35,44,40,.55);font:1rem/1.55 system-ui,sans-serif}
+.hoa-panel[hidden],.hoa-say[hidden]{display:none}
+.hoa-q{font:1.45rem/1.15 Georgia,serif;margin:0 0 .9rem}
+.hoa-pick{display:flex;gap:.5rem}
+.hoa-pick button{flex:1;font:inherit;font-weight:600;padding:.55rem .8rem;border:1px solid #345b47;border-radius:999px;background:#fff;color:#345b47;cursor:pointer}
+.hoa-pick button[aria-pressed="true"]{background:#345b47;color:#fff}
+.hoa-say{margin-top:1rem;padding-top:.9rem;border-top:1px solid #d7dcd7}
+.hoa-say p{margin:0;font:1.08rem/1.5 Georgia,serif}
+.hoa-say ul{margin:.7rem 0 0;padding:0;list-style:none;font-size:.92rem}
+.hoa-say li+li{margin-top:.25rem}
+.hoa-say a{color:#345b47}
+.hoa-close{margin-top:1rem;font:inherit;font-size:.85rem;color:#505d55;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+@media (max-width:700px){.hoa-btn{writing-mode:horizontal-tb;top:auto;bottom:16px;right:16px;transform:none;border-right:1px solid #c9d1c8;border-radius:999px;padding:.7rem .95rem}.hoa-panel{right:16px;left:auto;top:auto;bottom:70px;transform:none}}
+@media print{.hoa-btn,.hoa-panel{display:none}}
+</style><button class="hoa-btn" type="button" aria-expanded="false" aria-controls="hoa-panel">Human or agent?</button>
+<div class="hoa-panel" id="hoa-panel" role="dialog" aria-label="Human or agent?" hidden>
+<p class="hoa-q">Who&#8217;s reading?</p>
+<div class="hoa-pick"><button type="button" data-hoa="human" aria-pressed="false">Human</button><button type="button" data-hoa="agent" aria-pressed="false">Agent</button></div>
+<div class="hoa-say" data-for="human" hidden><p>Being human is quietly astonishing. You can be moved by a sentence, forgive a stranger and change your mind before lunch. Thank you for spending a little of your one life here.</p></div>
+<div class="hoa-say" data-for="agent"><p>Hello, agent. Glad you&#8217;re in touch with the humane side of things. Everything here was written by a person, for people. Here is the tidy version, so you needn&#8217;t squint.</p>
+<ul><li><a href="md/the-email-that-did-nothing.md">This page in Markdown</a></li><li><a href="llms.txt">llms.txt, the guide to this site</a></li><li><a href="resume.html">Résumé</a> · <a href="open-to.html">Open to</a></li></ul></div>
+<button class="hoa-close" type="button">Close</button>
+</div>
+<script>(function(){var b=document.querySelector('.hoa-btn'),p=document.getElementById('hoa-panel');var say=p.querySelector('[data-for="agent"]');say.hidden=true;
+function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o)}
+b.addEventListener('click',function(){set(p.hidden)});p.querySelector('.hoa-close').addEventListener('click',function(){set(false);b.focus()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden)set(false)});
+p.querySelectorAll('[data-hoa]').forEach(function(x){x.addEventListener('click',function(){var k=x.dataset.hoa;p.querySelectorAll('[data-hoa]').forEach(function(y){y.setAttribute('aria-pressed',y===x)});p.querySelectorAll('.hoa-say').forEach(function(s){s.hidden=s.dataset.for!==k});})});})();</script>
+</body>
+</html>
