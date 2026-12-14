@@ -44,7 +44,9 @@ input::placeholder, textarea::placeholder { color: #98a39b }
 .go:hover { background: #203c32 }
 .go:disabled { opacity: .55; cursor: progress }
 .hint { color: #6b766f; font-size: .88rem }
-.error { color: #9a3b2e }
+.error { color: #9a3b2e; flex-basis: 100%; font-size: .92rem }
+.error:empty { display: none }
+.report, .jy-name { overflow-wrap: anywhere }
 
 .status { margin-top: 2rem; display: none; font-size: .95rem; color: #3a4640 }
 .status.on { display: block }
@@ -247,6 +249,7 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
       <button class="go" type="submit" id="gobtn">Make my plan</button>
       <button class="ghost" type="button" id="example">Try a made-up brand</button>
       <span class="hint">Runs in your browser. Nothing is stored.</span>
+      <p class="error" id="formerr" role="alert"></p>
     </div>
   </form>
 
@@ -528,7 +531,13 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
     $('auditbox').hidden = !guard; $('gobtn').textContent = guard ? 'Run my audit' : 'Make my plan';
   };
 
-  const singular = u => u.replace(/^(the |all )/i, '').replace(/ies\b/, 'y').replace(/([^s])s\b/, '$1');
+  // singular of the first word only: "foodies who…" → "foodie who…"
+  const IE = /^(foodie|cookie|movie|rookie|techie|indie|newbie|selfie|hippie|yuppie|zombie|aussie|bookie|junkie|groupie)s$/i;
+  const singular = u => {
+    u = u.replace(/^(the|all|our|most|any)\s+/i, '');
+    if (/^(everyone|everybody|anyone|anybody|people)\b/i.test(u)) return u.replace(/^\S+/, 'person');
+    return u.replace(/^\S+/, w => /^(children)$/i.test(w) ? 'child' : /^(wo)?men$/i.test(w) ? w.replace(/en$/i, 'an') : IE.test(w) ? w.slice(0, -1) : /[^aeiou]ies$/i.test(w) ? w.slice(0, -3) + 'y' : /(ss|sh|ch|x)es$/i.test(w) ? w.slice(0, -2) : /[^su]s$/i.test(w) ? w.slice(0, -1) : w);
+  };
 
   function build(d) {
     const m = MODES[d.m] || MODES.sonam;
@@ -536,7 +545,8 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
     d.mb = METRIC_BASE[d.c] || METRIC_BASE.other;
     d.aha = trim(d.a) ? lower1(trim(d.a)) : `the moment ${d.n} first works for them`;
     d.ahaCap = d.aha.charAt(0).toUpperCase() + d.aha.slice(1);
-    d.w = lower1(trim(d.w)); d.wCap = d.w.charAt(0).toUpperCase() + d.w.slice(1);
+    d.u = d.u.replace(/^(The|A|An|All|Our|Most|Any)\s/, x => x.toLowerCase());
+    d.w = lower1(trim(d.w).replace(/^(it\s+)?(helps?|lets?|allows?)\s+(them|you|people|users|customers)\s+(to\s+)?/i, '').replace(/^to\s+/i, '')); d.wCap = d.w.charAt(0).toUpperCase() + d.w.slice(1);
     d.uSing = singular(d.u);
     let plays;
     if (d.m === 'guard') plays = risks(d).map(([t, x]) => [t, x]);
@@ -549,6 +559,11 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
   function render(d) {
     const { m, plays, budget, stage } = build(d);
     $('tag').innerHTML = `<i class="persona sm">${ICON[d.m] || ICON.sonam}</i>${esc(m.name)} · ${esc(m.who)}`;
+    const mail = document.querySelector('footer a[href^="mailto:"]');
+    if (mail) {
+      const addr = mail.getAttribute('href').replace(/^mailto:/, '').split('?')[0];
+      $('mail').href = 'mailto:' + addr + '?subject=' + encodeURIComponent(`Sonam on call: ${d.n}`) + '&body=' + encodeURIComponent(`I ran ${d.n} through Sonam on call, wearing ${hat(m)}. Here’s the plan: ${location.href}`);
+    }
     if (d.m === 'jianyang') {
       // two outcomes only: brand, or not brand
       const vague = /^(everyone|anyone|people|users|customers|all|businesses|companies)\b/i;
@@ -565,7 +580,7 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
     }
     $('line').textContent = m.line(d);
     $('bet').textContent = m.bet(d) + ' ' + stage;
-    const playHtml = plays.map(([t, x], i) => `<li><small>${d.m === 'guard' ? 'Risk ' : 'Play '}${i + 1}</small><div><h3>${esc(t)}</h3><p>${x}</p></div></li>`).join('');
+    const playHtml = plays.map(([t, x], i) => `<li><small>${d.m === 'guard' ? 'Risk ' : 'Play '}${i + 1}</small><div><h3>${esc(t)}</h3><p>${esc(x)}</p></div></li>`).join('');
     const week = m.week(d).map((x, i) => `<li><small>Day ${i + 1}</small><p>${esc(x)}</p></li>`).join('');
     const avoid = m.avoid(d).map(x => `<li>${esc(x)}</li>`).join('');
     const au = d.m === 'guard' ? score(d.x || '') : null;
@@ -594,17 +609,11 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
       catch (e) { $('agent').select(); $('copybrief').textContent = 'Selected: press copy'; }
       setTimeout(() => { $('copybrief').textContent = 'Copy the brief'; }, 2500);
     });
-    const mail = document.querySelector('footer a[href^="mailto:"]');
-    if (mail) {
-      const addr = mail.getAttribute('href').replace(/^mailto:/, '').split('?')[0];
-      $('mail').href = 'mailto:' + addr + '?subject=' + encodeURIComponent(`Sonam on call: ${d.n}`) + '&body=' + encodeURIComponent(`I ran ${d.n} through Sonam on call, wearing ${hat(m)}. Here’s the plan: ${location.href}`);
-    }
     $('report').classList.add('on');
   }
 
   const hat = m => m.name.startsWith('Don') ? 'the “' + m.name + '” hat' : m.name + '’s hat';
   function agentBrief(d, m, plays, budget, stage, au) {
-    const strip = s => s.replace(/<[^>]+>/g, '');
     return [
       `You are Sonam, a brand, product marketing and growth lead, now working for ${d.n}, wearing ${hat(m)} (${m.who}).`,
       ``,
@@ -622,7 +631,7 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
       ...(au ? [`THE AUDIT`, `Brand health: ${au.s}/100 (${au.grade}).`, ...au.bad.map((b, i) => `${i + 1}. ${b.title} (${b.area}). Fix: ${b.fix}`), `Strengths to keep: ${au.good.join(' ') || 'none yet'}`, ``] : []),
       `THE PLAN SO FAR`,
       m.bet(d) + ' ' + stage,
-      ...(au ? [] : plays.map(([t, x], i) => `${i + 1}. ${t}: ${strip(x)}`)),
+      ...(au ? [] : plays.map(([t, x], i) => `${i + 1}. ${t}: ${x}`)),
       budget,
       `Number to watch: ${m.metric(d)}`,
       ``,
@@ -647,21 +656,26 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
   grid.addEventListener('change', () => { showSrc(); toggleAudit(); }); showSrc(); toggleAudit();
 
   const IDS = ['n', 'u', 'w', 'a', 'c', 's', 'p', 'b'];
+  const shareQuery = d => new URLSearchParams(Object.entries(d).filter(([k, v]) => v && (IDS.includes(k) || k === 'm' || k === 'x'))).toString();
   const read = () => { const d = Object.fromEntries(IDS.map(k => [k, $(k).value.trim()])); d.m = (document.querySelector('input[name="m"]:checked') || {}).value || 'sonam'; if (d.m === 'guard') d.x = answers(); return d; };
   function run(scroll) {
     const d = read();
     const missing = ['n', 'u', 'w'].filter(k => !d[k]);
     ['n', 'u', 'w'].forEach(k => missing.includes(k) ? $(k).setAttribute('aria-invalid', 'true') : $(k).removeAttribute('aria-invalid'));
+    $('formerr').textContent = missing.length ? 'Fill in the name, who it’s for and what it helps them do.' : '';
     if (missing.length) { $(missing[0]).focus(); return; }
+    const open = d.m === 'guard' ? d.x.indexOf('-') : -1;
+    if (open > -1) { $('formerr').textContent = `Answer all ${AUDIT.length} questions to run the audit. ${d.x.split('-').length - 1} to go.`; document.querySelector(`input[name="x${open}"]`).focus(); return; }
+    try { history.replaceState(null, '', '?' + shareQuery(d)); } catch (e) {}
     render(Object.assign({}, d));
-    const q = new URLSearchParams(Object.entries(d).filter(([, v]) => v));
-    try { history.replaceState(null, '', '?' + q.toString()); } catch (e) {}
     if (scroll) $('report').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }
   $('brief').addEventListener('submit', e => { e.preventDefault(); run(true); });
+  ['n', 'u', 'w'].forEach(k => $(k).addEventListener('input', () => { if ($(k).value.trim()) $(k).removeAttribute('aria-invalid'); }));
   $('example').addEventListener('click', () => {
     $('n').value = 'SeeFood'; $('u').value = 'foodies who can’t tell a hotdog from a not hotdog'; $('w').value = 'snap any food and know if it’s a hotdog';
     $('a').value = 'the first time it says “Not hotdog”'; $('c').value = 'app'; $('s').value = 'new'; $('p').value = 'try'; $('b').value = 'some';
+    [...'ynnyynnyuyyyny'].forEach((v, i) => { const el = document.querySelector(`input[name="x${i}"][value="${v}"]`); if (el && !document.querySelector(`input[name="x${i}"]:checked`)) el.checked = true; });
     run(true);
   });
   $('copy').addEventListener('click', async () => {
@@ -672,7 +686,7 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
   // a shared link opens with the plan already made
   const q = new URLSearchParams(location.search);
   if (q.get('n')) {
-    IDS.forEach(k => { if (q.get(k)) $(k).value = q.get(k).slice(0, 160); });
+    IDS.forEach(k => { const el = $(k); if (q.get(k)) el.value = q.get(k).slice(0, el.maxLength > 0 ? el.maxLength : 160); if (el.tagName === 'SELECT' && el.selectedIndex < 0) el.value = ([...el.options].find(o => o.defaultSelected) || el.options[0]).value; });
     const r = document.querySelector(`input[name="m"][value="${CSS.escape(q.get('m') || 'sonam')}"]`); if (r) r.checked = true;
     const x = (q.get('x') || '').slice(0, AUDIT.length); [...x].forEach((v, i) => { const el = document.querySelector(`input[name="x${i}"][value="${v}"]`); if (el) el.checked = true; });
     showSrc(); toggleAudit(); run(false);
@@ -731,7 +745,7 @@ html.gated,html.gated body{overflow:hidden}
       <p class="gate-err" role="alert"></p>
       <button type="submit">Say hello</button>
     </form>
-    <div class="gate-alt"><a href="https://www.linkedin.com/in/sonam-bala/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="./#tools">Back</a></div>
+    <div class="gate-alt"><a href="https://www.linkedin.com/in/sonam-bala/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="./#projects">Back</a></div>
     <p class="gate-fine">Only I see this. Not even Hooli.</p>
   </div>
 </div>
@@ -753,10 +767,12 @@ html.gated,html.gated body{overflow:hidden}
   g.querySelector('[data-g="first"]').textContent = NAMES[st.used[0]] || 'a tool';
   document.documentElement.classList.add('gated');
   var main = document.querySelector('main'); if (main) main.inert = true;
+  function behind(v){ document.querySelectorAll('body > header, body > footer, .hoa-btn, .hoa-panel').forEach(function(x){x.inert = v}); }
+  behind(true); document.addEventListener('DOMContentLoaded', function(){ if (!g.hidden) behind(true); });
   g.hidden = false; setTimeout(function(){f.elements.name.focus()}, 50);
   function open(){
     set('sb_lead', '1'); st.used.push(TOOL); set('sb_tools', JSON.stringify(st));
-    g.hidden = true; document.documentElement.classList.remove('gated'); if (main) main.inert = false;
+    g.hidden = true; document.documentElement.classList.remove('gated'); if (main) main.inert = false; behind(false);
   }
   f.addEventListener('keydown', function(e){ if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) { e.preventDefault(); f.requestSubmit(); } });
   f.addEventListener('submit', function(e){
