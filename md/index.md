@@ -30,12 +30,12 @@ More zero to one, built around people. The tech will keep changing; what lasts i
 
 [Get in touch](mailto:mailsonamb@gmail.com)[Open to](https://sonambala.com/open-to.html)[Résumé](https://sonambala.com/resume.html)
 
-- [My result **3.5×** feature adoption from launches, demos and onboarding, with engagement up 300%](#merlin)
-- [My result **8+** tech startup launches from my own consultancy, with 95% of clients retained](#raw)
-- [My result **+150%** earned media, quarter on quarter, around India’s new drone rules](#drone)
-- [Team result **1,800+** people at Symphony, the voice AI summit I helped build from scratch](#bolna-symphony)
-- [Team result **51% → 41%** signups leaving without an agent, after one onboarding change](#bolna-retention)
-- [Team result **200,000+** followers for an e-commerce brand, grown with a team of five](#monk)
+- [**3.5×** feature adoption from launches, demos and onboarding, with engagement up 300%](#merlin)
+- [**8+** tech startup launches from my own consultancy, with 95% of clients retained](#raw)
+- [**+150%** earned media, quarter on quarter, around India’s new drone rules](#drone)
+- [**1,800+** people at Symphony, the voice AI summit I helped build from scratch](#bolna-symphony)
+- [**51% → 41%** signups leaving without an agent, after one onboarding change](#bolna-retention)
+- [**200,000+** followers for an e-commerce brand, grown with a team of five](#monk)
 
 Dec 2025 – Present
 
