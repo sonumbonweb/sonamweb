@@ -120,6 +120,8 @@ input[aria-invalid="true"]{border-color:#9a3b2e}
 .shape p{font:1.15rem/1.5 Georgia,serif}
 .shape mark{background:#e3ede5;color:#203c32;padding:0 .2rem;border-radius:3px}
 .shape .ph{color:#8a5a2b;background:#fbf3ea;padding:0 .25rem;border-radius:3px;font-size:.95em}
+.thesis .ph{color:#8a5a2b;background:#fbf3ea;border-bottom:2px dashed #d2a77a;padding:0 .25rem;border-radius:3px}
+.fill{font-size:.88rem;color:#8a5a2b;margin-top:.5rem}
 .talk-actions{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
 .also{margin-top:3rem;padding-top:1.4rem;border-top:1px solid #c4ccc4;color:#3a4640}
 @media(max-width:600px){.shape li{grid-template-columns:1fr;gap:.2rem}}
@@ -138,7 +140,7 @@ select{width:100%;font:inherit;color:inherit;background:#fff;border:1px solid #b
 .mode:hover>span{border-color:#345b47}
 .mode input:checked+span{border:2px solid #345b47;background:#eef3ee;padding:calc(1rem - 1px) calc(1.1rem - 1px)}
 .mode input:focus-visible+span{outline:3px solid #416c56;outline-offset:3px}
-@media(min-width:1100px){.mode-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}}.jy{display:grid;justify-items:center;gap:1.8rem;padding:clamp(2rem,6vw,4rem) 1rem;border:1px solid #d7dcd7;border-radius:18px;background:#fff;text-align:center;margin-top:.5rem}.jy-name{font:1.1rem Georgia,serif;color:#505d55;margin:0}.jy-stamp{font:700 clamp(2.4rem,8vw,4.2rem)/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.02em;border:5px solid currentColor;border-radius:14px;padding:.25em .55em;transform:rotate(-6deg) scale(1.5);opacity:0;animation:jyin .35s cubic-bezier(.2,1.6,.4,1) .15s forwards}.jy-yes .jy-stamp{color:#345b47}.jy-no .jy-stamp{color:#c2412d}.jy-why{margin:0;color:#505d55;font-size:.95rem}@keyframes jyin{to{opacity:1;transform:rotate(-6deg) scale(1)}}@media(prefers-reduced-motion:reduce){.jy-stamp{animation:none;opacity:1;transform:rotate(-6deg)}}
+@media(min-width:1100px){.mode-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}}.jy{display:grid;justify-items:center;gap:1.8rem;padding:clamp(2rem,6vw,4rem) 1rem;border:1px solid #d7dcd7;border-radius:18px;background:#fff;text-align:center;margin-top:.5rem}.jy-name{font:1.1rem Georgia,serif;color:#505d55;margin:0}.jy-stamp{font:700 clamp(2.4rem,8vw,4.2rem)/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.02em;border:5px solid currentColor;border-radius:14px;padding:.25em .55em;transform:rotate(-6deg) scale(1.5);opacity:0;animation:jyin .35s cubic-bezier(.2,1.6,.4,1) .15s forwards}.jy-yes .jy-stamp{color:#345b47}.jy-no .jy-stamp{color:#c2412d}.jy-why{margin:0;color:#505d55;font-size:.95rem}.jy-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;max-width:46ch;text-align:left}.jy-list li{padding:.6rem .9rem;border-left:3px solid #c2412d;background:#fdf6f4;border-radius:0 6px 6px 0;line-height:1.45;color:#3a4640}.jy-list b{display:block;color:#232c28}@keyframes jyin{to{opacity:1;transform:rotate(-6deg) scale(1)}}@media(prefers-reduced-motion:reduce){.jy-stamp{animation:none;opacity:1;transform:rotate(-6deg)}}
 .mode-note{font-size:.85rem;color:#6b766f;margin-top:.7rem;max-width:90ch}
 .mode-tag{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:#345b47;font-weight:650;margin-bottom:.6rem}
 #line{max-width:28ch}
@@ -149,6 +151,14 @@ select{width:100%;font:inherit;color:inherit;background:#fff;border:1px solid #b
 .nots{margin:0 0 1.2rem;padding-left:1.2rem;line-height:1.7}
 textarea.agent{min-height:16rem;font:.86rem/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:#fbfbf8;margin-bottom:1rem}
 a.ghost{text-decoration:none;display:inline-block}
+.sharpen{grid-column:1/-1;border-top:1px solid #d7dcd7;border-bottom:1px solid #d7dcd7;padding:.85rem 0}
+.sharpen>summary{cursor:pointer;font-weight:650;font-size:.95rem;list-style:none;display:flex;align-items:baseline;gap:.5rem}
+.sharpen>summary::-webkit-details-marker{display:none}
+.sharpen>summary::before{content:"+";display:inline-grid;place-items:center;width:1.3rem;height:1.3rem;border:1px solid #345b47;border-radius:50%;color:#345b47;font-weight:600;line-height:1;flex:none;align-self:center}
+.sharpen[open]>summary::before{content:"−"}
+.sharpen>summary small{font-weight:400;color:#6b766f}.sharpen .nw{white-space:nowrap}
+.sharpen-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.4rem 2.4rem;margin-top:1.1rem}
+@media(max-width:860px){.sharpen-grid{grid-template-columns:1fr}}
 .audit{grid-column:1/-1;border:0;margin:0;padding:0;min-width:0}
 .audit legend{font-weight:650;font-size:.95rem;margin-bottom:.6rem;padding:0}
 .audit-q{list-style:none;margin:0;padding:0;border-top:1px solid #d7dcd7}
@@ -201,6 +211,9 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
       <label for="a">The moment people get it</label>
       <input id="a" name="a" maxlength="140" placeholder="For example: the first time it says “Not hotdog”">
     </div>
+    <details class="sharpen" id="sharpen">
+      <summary><span class="nw">Sharpen it</span> <small>(optional): kind of brand, stage, what’s hurting, budget</small></summary>
+      <div class="sharpen-grid">
     <div class="field">
       <label for="c">What kind of brand</label>
       <select id="c" name="c">
@@ -209,7 +222,7 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
         <option value="b2b">B2B or SaaS</option>
         <option value="ai">AI or developer tool</option>
         <option value="fin">Fintech or anything that runs on trust</option>
-        <option value="other">Something else</option>
+        <option value="other" selected>Something else</option>
       </select>
     </div>
     <div class="field">
@@ -239,6 +252,8 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
         <option value="funded">Funded, ready to spend</option>
       </select>
     </div>
+      </div>
+    </details>
 
     <fieldset class="audit full" id="auditbox" hidden>
       <legend>The audit</legend>
@@ -256,6 +271,7 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
   <section class="report" id="report" aria-live="polite" tabindex="-1">
     <p class="mode-tag" id="tag"></p>
     <h2 class="thesis" id="line"></h2>
+    <p class="fill" id="fill" hidden>Fill in the highlighted part. It should be true, specific and yours alone.</p>
     <p class="read" id="bet"></p>
     <div id="blocks"></div>
     <div class="talk"><p>Want the real one on it?</p><div class="talk-actions"><button class="ghost" type="button" id="copy">Copy a link to this</button><a class="go" id="mail" href="#">Email me about it</a></div></div>
@@ -273,6 +289,8 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
 
   const CHANNEL = { d2c: 'Instagram Reels and small creators', app: 'short video and your app store page', b2b: 'LinkedIn', ai: 'X, LinkedIn and GitHub', fin: 'LinkedIn and vernacular YouTube', other: 'the one channel your users already live on' };
   const CAT = { d2c: 'D2C or consumer product', app: 'consumer app', b2b: 'B2B or SaaS', ai: 'AI or developer tool', fin: 'fintech or trust-led brand', other: 'other' };
+  // "foodies who can’t tell…" already has a who, so the line joins with and
+  const wantTo = u => /\b(who|that)\b/i.test(u) ? 'and want to' : 'who want to';
   const STAGE = { pre: 'not launched yet', new: 'launched, with early users', grow: 'growing', scale: 'scaling' };
   const PROB = { aware: 'not enough people know it exists', try: 'people sign up or buy once, then drift', same: 'it sounds like everyone else', stall: 'growth has gone flat', launch: 'launching something new' };
   const METRIC_BASE = { d2c: 'repeat orders in 30 days', app: 'day-7 retention', b2b: 'qualified demos booked', ai: 'weekly active builders', fin: 'completed first transactions', other: 'repeat use in 30 days' };
@@ -305,7 +323,7 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
       name: 'David Ogilvy', who: 'The father of modern advertising', best: 'Best for considered buys, sold on facts',
       principle: 'Research first. Then one big idea, told in specifics, with a headline that does the work.',
       beliefs: ['Respect the reader’s intelligence.', 'The headline is most of the ad.', 'Every piece adds to, or spends, the brand’s image.'],
-      line: d => `For ${d.u} who want to ${d.w}: ${d.n}. [The one fact only you can claim.]`,
+      line: d => `For ${d.u} ${wantTo(d.u)} ${d.w}: ${d.n}. [Your one fact no one else can claim.]`,
       bet: d => `Find the big idea in your customers’ own words, then run one campaign around it long enough for ${d.u} to notice. Most brands quit just before it starts working.`,
       first: {
         aware: ['Find the big idea', d => `Interview ten ${d.u} and five people who said no. The idea is in their words, not yours.`],
@@ -374,7 +392,7 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
       name: 'Seth Godin', who: 'The man behind the Purple Cow', best: 'Best for B2B, communities and niche products',
       principle: 'Find the smallest viable audience and be remarkable to them.',
       beliefs: ['People like us do things like this.', 'Marketing is a generous act: helping someone solve a problem.', 'Be the brand people would miss if it disappeared.'],
-      line: d => `${d.n} is for ${d.u} who want to ${d.w}. If that isn’t you, that’s fine.`,
+      line: d => `${d.n} is for ${d.u} ${wantTo(d.u)} ${d.w}. If that isn’t you, that’s fine.`,
       bet: d => `Ignore “everyone”. Find the thousand ${d.u} who would miss ${d.n}, and serve them so well they bring the next thousand.`,
       first: {
         aware: ['The smallest viable audience', d => `Name the thousand ${d.u} who’d miss you. Reach them one at a time, by name.`],
@@ -531,6 +549,14 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
     $('auditbox').hidden = !guard; $('gobtn').textContent = guard ? 'Run my audit' : 'Make my plan';
   };
 
+  // the audience in full once, then its head noun: "foodies who can’t tell…" → "foodies"
+  const shortU = u => {
+    let x = u.replace(/^(the|a|an|all|our|most|any)\s+/i, '');
+    const cut = x.search(/,|\s(who|that|which|whose|with|without|in|on|at|from|for|of|across|around|like|looking|wanting|trying|where|when)\s/i);
+    if (cut > 0) x = x.slice(0, cut);
+    const w = x.trim().split(/\s+/);
+    return (w.length > 4 ? w.slice(0, 4).join(' ') : w.join(' ')) || u;
+  };
   // singular of the first word only: "foodies who…" → "foodie who…"
   const IE = /^(foodie|cookie|movie|rookie|techie|indie|newbie|selfie|hippie|yuppie|zombie|aussie|bookie|junkie|groupie)s$/i;
   const singular = u => {
@@ -539,49 +565,70 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
     return u.replace(/^\S+/, w => /^(children)$/i.test(w) ? 'child' : /^(wo)?men$/i.test(w) ? w.replace(/en$/i, 'an') : IE.test(w) ? w.slice(0, -1) : /[^aeiou]ies$/i.test(w) ? w.slice(0, -3) + 'y' : /(ss|sh|ch|x)es$/i.test(w) ? w.slice(0, -2) : /[^su]s$/i.test(w) ? w.slice(0, -1) : w);
   };
 
+  // the stage adds its own play, and changes the last day of the first week
+  const STAGE_PLAY = {
+    pre: ['Find the first hundred', d => `Before launch, get 100 ${d.u} on a waiting list by name. Show each of them ${d.n} early and write down the words they use for it.`],
+    new: ['Learn why they stayed', d => `Call the ten users who came back most this month. Ask what they’d miss if ${d.n} disappeared, and put their answer on your first screen.`],
+    grow: ['Make the next user cheaper', d => `Find the channel that brought the users who stayed longest. Give it more of your week, and stop one channel that brings people who drift.`],
+    scale: ['Write the brand down', d => `A one-page guide with the promise, the voice and five real examples of yes and no, so every new hire and agency sounds like ${d.n}.`]
+  };
+  const STAGE_DAY = {
+    pre: d => `Set a launch date and list the 20 ${d.u} who hear about it first.`,
+    grow: d => `Pull this month’s sign-ups by channel. Mark the one whose users stayed longest.`,
+    scale: d => `Collect ten things the team published this month. Mark which ones sound like ${d.n}, and why.`
+  };
+
   function build(d) {
     const m = MODES[d.m] || MODES.sonam;
     d.ch = CHANNEL[d.c] || CHANNEL.other;
     d.mb = METRIC_BASE[d.c] || METRIC_BASE.other;
     d.aha = trim(d.a) ? lower1(trim(d.a)) : `the moment ${d.n} first works for them`;
     d.ahaCap = d.aha.charAt(0).toUpperCase() + d.aha.slice(1);
-    d.u = d.u.replace(/^(The|A|An|All|Our|Most|Any)\s/, x => x.toLowerCase());
+    d.uFull = d.u.replace(/^(The|A|An|All|Our|Most|Any)\s/, x => x.toLowerCase());
+    d.u = shortU(d.uFull);
     d.w = lower1(trim(d.w).replace(/^(it\s+)?(helps?|lets?|allows?)\s+(them|you|people|users|customers)\s+(to\s+)?/i, '').replace(/^to\s+/i, '')); d.wCap = d.w.charAt(0).toUpperCase() + d.w.slice(1);
     d.uSing = singular(d.u);
     let plays;
     if (d.m === 'guard') plays = risks(d).map(([t, x]) => [t, x]);
-    else plays = [[m.first[d.p][0], m.first[d.p][1](d)], ...m.plays.map(([t, f]) => [t, f(d)])];
+    else { const sp = STAGE_PLAY[d.s] || STAGE_PLAY.new; plays = [[m.first[d.p][0], m.first[d.p][1](d)], [sp[0], sp[1](d)], ...m.plays.map(([t, f]) => [t, f(d)])]; }
+    const days = m.week(d); if (STAGE_DAY[d.s] && d.m !== 'guard') days[4] = STAGE_DAY[d.s](d);
     const budget = { zero: 'With no budget, everything here costs time, not money. Protect four hours a week for it.', some: 'With some budget, spend only on what the first-week test shows is already working.', funded: 'With budget, the risk is spending before you know what travels. Hold paid back until week three.' }[d.b];
     const stage = { pre: 'Before launch, the job is to find the words and the first hundred people.', new: 'With early users, the job is to learn what made them stay, and say that louder.', grow: 'While growing, the job is to make each new user easier to win than the last.', scale: 'At scale, the job is to keep the brand recognisable as more people speak for it.' }[d.s];
-    return { m, plays, budget, stage };
+    return { m, plays, budget, stage, days };
   }
 
   function render(d) {
-    const { m, plays, budget, stage } = build(d);
+    const { m, plays, budget, stage, days } = build(d);
     $('tag').innerHTML = `<i class="persona sm">${ICON[d.m] || ICON.sonam}</i>${esc(m.name)} · ${esc(m.who)}`;
     const mail = document.querySelector('footer a[href^="mailto:"]');
     if (mail) {
       const addr = mail.getAttribute('href').replace(/^mailto:/, '').split('?')[0];
-      $('mail').href = 'mailto:' + addr + '?subject=' + encodeURIComponent(`Sonam on call: ${d.n}`) + '&body=' + encodeURIComponent(`I ran ${d.n} through Sonam on call, wearing ${hat(m)}. Here’s the plan: ${location.href}`);
+      const firstMove = d.m === 'jianyang' ? '' : d.m === 'guard' ? (au0 => au0.bad.length ? `Worst risk: ${au0.bad[0].title}. ${au0.bad[0].fix}` : `Brand health: ${au0.s}/100.`)(score(d.x || '')) : `First move: ${plays[0][0]}. ${plays[0][1]}`;
+      const body = [`Hi Sonam,`, ``, `I ran ${d.n} through Sonam on call, wearing ${hat(m)}.`, ``, `${d.n} helps ${d.uFull} ${d.w}.`, `Stage: ${STAGE[d.s] || ''}. Biggest problem: ${PROB[d.p] || ''}.`, firstMove, d.m === 'jianyang' ? '' : `Number to watch: ${m.metric(d)}`, ``, `The plan: ${location.href}`, ``, `I’d like your help with:`, ``].filter((x, i, a) => x !== '' || a[i - 1] !== '').join('\n');
+      $('mail').href = 'mailto:' + addr + '?subject=' + encodeURIComponent(`Sonam on call: ${d.n}`) + '&body=' + encodeURIComponent(body);
     }
     if (d.m === 'jianyang') {
       // two outcomes only: brand, or not brand
       const vague = /^(everyone|anyone|people|users|customers|all|businesses|companies)\b/i;
       const why = [];
-      if (vague.test(d.u)) why.push(`“${d.u}” is not a customer.`);
-      if (!d.a) why.push('No moment people get it.');
-      if (/^(a|an|the)\s/i.test(d.w) || d.w.split(/\s+/).length < 3) why.push('That is a noun, not a job.');
-      if (/\b(and|also|plus)\b.*\b(and|also|plus)\b/i.test(d.w)) why.push('Too many ideas.');
+      if (vague.test(d.uFull)) why.push([`“${d.uFull}” is not a customer.`, 'Name one kind of person: a job, a place or a problem.']);
+      if (!d.a) why.push(['No moment people get it.', 'Write the second they say “oh”.']);
+      if (/^(a|an|the)\s/i.test(d.w) || d.w.split(/\s+/).length < 2) why.push(['That is a noun, not a job.', 'Start with a verb. What do they do with it?']);
+      if (/\b(and|also|plus)\b.*\b(and|also|plus)\b/i.test(d.w)) why.push(['Too many ideas.', 'Keep one. Delete the rest.']);
       const ok = !why.length;
-      $('line').textContent = ''; $('bet').textContent = '';
-      $('blocks').innerHTML = `<div class="jy ${ok ? 'jy-yes' : 'jy-no'}"><p class="jy-name">${esc(d.n)}</p><div class="jy-stamp">${ok ? 'Brand' : 'Not brand'}</div>${ok ? '' : `<p class="jy-why">${esc(why[0])}</p>`}</div>`;
+      $('line').textContent = ''; $('bet').textContent = ''; $('fill').hidden = true;
+      $('blocks').innerHTML = `<div class="jy ${ok ? 'jy-yes' : 'jy-no'}"><p class="jy-name">${esc(d.n)}</p><div class="jy-stamp">${ok ? 'Brand' : 'Not brand'}</div>` +
+        (ok ? `<p class="jy-why">One customer. One job. One moment. That is brand.</p>` : `<ul class="jy-list">${why.map(([r, f]) => `<li><b>${esc(r)}</b> ${esc(f)}</li>`).join('')}</ul><p class="jy-why">Fix ${why.length > 1 ? 'these' : 'it'}. Ask again.</p>`) + `</div>`;
       $('report').classList.add('on');
       return;
     }
-    $('line').textContent = m.line(d);
+    const full = Object.assign({}, d, { u: d.uFull });
+    const PH = '[Your one fact no one else can claim.]';
+    $('line').innerHTML = esc(m.line(full)).split(esc(PH)).join(`<span class="ph" title="Fill this in">${esc(PH.slice(1, -1))}</span>`);
+    $('fill').hidden = !$('line').querySelector('.ph');
     $('bet').textContent = m.bet(d) + ' ' + stage;
     const playHtml = plays.map(([t, x], i) => `<li><small>${d.m === 'guard' ? 'Risk ' : 'Play '}${i + 1}</small><div><h3>${esc(t)}</h3><p>${esc(x)}</p></div></li>`).join('');
-    const week = m.week(d).map((x, i) => `<li><small>Day ${i + 1}</small><p>${esc(x)}</p></li>`).join('');
+    const week = days.map((x, i) => `<li><small>Day ${i + 1}</small><p>${esc(x)}</p></li>`).join('');
     const avoid = m.avoid(d).map(x => `<li>${esc(x)}</li>`).join('');
     const au = d.m === 'guard' ? score(d.x || '') : null;
     const brief = agentBrief(d, m, plays, budget, stage, au);
@@ -618,7 +665,7 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
       `You are Sonam, a brand, product marketing and growth lead, now working for ${d.n}, wearing ${hat(m)} (${m.who}).`,
       ``,
       `THE BRAND`,
-      `${d.n} helps ${d.u} ${d.w}.`,
+      `${d.n} helps ${d.uFull} ${d.w}.`,
       `Kind of brand: ${CAT[d.c]}. Stage: ${STAGE[d.s]}. Biggest problem: ${PROB[d.p]}.`,
       `The moment people get it: ${d.aha}.`,
       `Main channel: ${d.ch}.`,
@@ -674,7 +721,7 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
   ['n', 'u', 'w'].forEach(k => $(k).addEventListener('input', () => { if ($(k).value.trim()) $(k).removeAttribute('aria-invalid'); }));
   $('example').addEventListener('click', () => {
     $('n').value = 'SeeFood'; $('u').value = 'foodies who can’t tell a hotdog from a not hotdog'; $('w').value = 'snap any food and know if it’s a hotdog';
-    $('a').value = 'the first time it says “Not hotdog”'; $('c').value = 'app'; $('s').value = 'new'; $('p').value = 'try'; $('b').value = 'some';
+    $('a').value = 'the first time it says “Not hotdog”'; $('sharpen').open = true; $('c').value = 'app'; $('s').value = 'new'; $('p').value = 'try'; $('b').value = 'some';
     [...'ynnyynnyuyyyny'].forEach((v, i) => { const el = document.querySelector(`input[name="x${i}"][value="${v}"]`); if (el && !document.querySelector(`input[name="x${i}"]:checked`)) el.checked = true; });
     run(true);
   });
@@ -689,6 +736,7 @@ header{gap:.5rem 2rem}header nav{gap:.35rem 1.3rem;font-size:.95rem}header nav a
     IDS.forEach(k => { const el = $(k); if (q.get(k)) el.value = q.get(k).slice(0, el.maxLength > 0 ? el.maxLength : 160); if (el.tagName === 'SELECT' && el.selectedIndex < 0) el.value = ([...el.options].find(o => o.defaultSelected) || el.options[0]).value; });
     const r = document.querySelector(`input[name="m"][value="${CSS.escape(q.get('m') || 'sonam')}"]`); if (r) r.checked = true;
     const x = (q.get('x') || '').slice(0, AUDIT.length); [...x].forEach((v, i) => { const el = document.querySelector(`input[name="x${i}"][value="${v}"]`); if (el) el.checked = true; });
+    if (['c', 's', 'p', 'b'].some(k => !$(k).options[$(k).selectedIndex].defaultSelected)) $('sharpen').open = true;
     showSrc(); toggleAudit(); run(false);
   }
 })();
