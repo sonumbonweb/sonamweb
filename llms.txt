@@ -2,6 +2,8 @@
 
 > Sonam Bala is a brand and product marketing lead based in Bengaluru, India, with seven years across brand, product marketing and growth. Currently Brand & Product Marketing Lead at Bolna (voice AI). Open to product marketing, brand and field marketing roles in Bengaluru, Mumbai, Gurgaon, Singapore, Dubai and Europe, available two weeks from an offer.
 
+Areas: product marketing (PMM), brand marketing, positioning and messaging, go-to-market strategy, product launches, product-led growth, lifecycle and growth marketing, developer community and events, B2B SaaS and voice AI.
+
 Every number on this site links to a public source on the Work page. On the résumé, results are labelled "Mine" (owned or driven by Sonam) or "Team" (a team result Sonam was part of).
 
 Every page has a Markdown copy under /md/, linked from its <head>.
