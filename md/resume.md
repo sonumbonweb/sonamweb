@@ -42,7 +42,7 @@ Apr 2024 – Oct 2024 · Bengaluru
 - My result: 45% better campaign efficiency and 1.5× lead conversion after I optimised workflows across HubSpot, Salesforce and Workato.
 - My result: 80,000+ target-account leads identified through data enrichment.
 
-### Founder · The RAW Take
+### Founder · [The RAW Take](https://therawtake.in/)
 
 Mar 2022 – Apr 2024 · New Delhi
 
