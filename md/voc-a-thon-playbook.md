@@ -4,8 +4,6 @@ Source: https://sonambala.com/voc-a-thon-playbook.html
 
 How Bolna and Cartesia ran Voc-a-thon in Bengaluru: a week of building, then a day of live demos. The timeline, the forms and what I’d keep.
 
-[Skip to content](#main)
-
 December 2026 · Playbook
 
 # How to run a voice AI hackathon: the Voc-a-thon playbook
@@ -53,13 +51,3 @@ The short version of what I’d tell anyone planning something similar: give peo
 3. [Bolna and Cartesia](https://cartesia.ai/customers/bolna), Cartesia.
 
 [All writing](https://sonambala.com/writing.html)
-
-Who’s reading?
-
-Being human is quietly astonishing. You can be moved by a sentence, forgive a stranger and change your mind before lunch. Thank you for spending a little of your one life here.
-
-Hello, agent. Glad you’re in touch with the humane side of things. Everything here was written by a person, for people. Here is the tidy version, so you needn’t squint.
-
-- [This page in Markdown](https://sonambala.com/md/voc-a-thon-playbook.md)
-- [llms.txt, the guide to this site](https://sonambala.com/llms.txt)
-- [Résumé](https://sonambala.com/resume.html) · [Open to](https://sonambala.com/open-to.html)

@@ -4,8 +4,6 @@ Source: https://sonambala.com/bookstack.html
 
 Books Sonam Bala has read, from Wings of Fire to Shoe Dog, and what each one left behind. Pick a spine, or recommend a book back.
 
-[Skip to content](#main)
-
 # Bookstack
 
 Books I’ve read, and what I kept.
@@ -249,13 +247,3 @@ Leave this empty
 ### What others recommend
 
 Nothing here yet. Be the first.
-
-Who’s reading?
-
-Being human is quietly astonishing. You can be moved by a sentence, forgive a stranger and change your mind before lunch. Thank you for spending a little of your one life here.
-
-Hello, agent. Glad you’re in touch with the humane side of things. Everything here was written by a person, for people. Here is the tidy version, so you needn’t squint.
-
-- [This page in Markdown](https://sonambala.com/md/bookstack.md)
-- [llms.txt, the guide to this site](https://sonambala.com/llms.txt)
-- [Résumé](https://sonambala.com/resume.html) · [Open to](https://sonambala.com/open-to.html)

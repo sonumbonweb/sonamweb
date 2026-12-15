@@ -4,8 +4,6 @@ Source: https://sonambala.com/
 
 Sonam Bala builds the brands, launches and customer journeys that help people adopt new technology. Brand and product marketing lead at Bolna, Bengaluru.
 
-[Skip to content](#main)
-
 Brand · Product marketing · Growth
 
 # I’ve spent seven years explaining new things to people who didn’t ask.
@@ -1132,13 +1130,3 @@ Something not working in a project? [Report a bug](mailto:mailsonamb@gmail.com?s
 Highlight
 
 ###
-
-Who’s reading?
-
-Being human is quietly astonishing. You can be moved by a sentence, forgive a stranger and change your mind before lunch. Thank you for spending a little of your one life here.
-
-Hello, agent. Glad you’re in touch with the humane side of things. Everything here was written by a person, for people. Here is the tidy version, so you needn’t squint.
-
-- [This page in Markdown](https://sonambala.com/md/index.md)
-- [llms.txt, the guide to this site](https://sonambala.com/llms.txt)
-- [Résumé](https://sonambala.com/resume.html) · [Open to](https://sonambala.com/open-to.html)

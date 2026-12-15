@@ -4,8 +4,6 @@ Source: https://sonambala.com/the-email-that-did-nothing.html
 
 A welcome prompt lifted agent creation and testing at Bolna. The follow-up email added almost nothing. What the test showed and what we changed next.
 
-[Skip to content](#main)
-
 December 2026 · Experiment
 
 # The email that did nothing: what an onboarding test taught me

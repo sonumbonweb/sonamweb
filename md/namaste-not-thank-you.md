@@ -4,8 +4,6 @@ Source: https://sonambala.com/namaste-not-thank-you.html
 
 Calls that closed on namaste kept more callers than calls that closed on thank you. Notes on the peak-end rule and the last seconds of a voice AI call.
 
-[Skip to content](#main)
-
 December 2026 · Essay
 
 # Namaste, not thank you: how a voice agent should end a call
@@ -60,13 +58,3 @@ None of this saves a bad call. The research on customer effort is pretty clear t
 10. Dixon, Freeman and Toman (2010), [Stop trying to delight your customers](https://hbr.org/2010/07/stop-trying-to-delight-your-customers), Harvard Business Review.
 
 [All writing](https://sonambala.com/writing.html)
-
-Who’s reading?
-
-Being human is quietly astonishing. You can be moved by a sentence, forgive a stranger and change your mind before lunch. Thank you for spending a little of your one life here.
-
-Hello, agent. Glad you’re in touch with the humane side of things. Everything here was written by a person, for people. Here is the tidy version, so you needn’t squint.
-
-- [This page in Markdown](https://sonambala.com/md/namaste-not-thank-you.md)
-- [llms.txt, the guide to this site](https://sonambala.com/llms.txt)
-- [Résumé](https://sonambala.com/resume.html) · [Open to](https://sonambala.com/open-to.html)
