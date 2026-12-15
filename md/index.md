@@ -39,7 +39,7 @@ Dec 2025 – Present
 
 Bengaluru, India
 
-## Bolna
+## [Bolna](https://bolna.ai/)
 
 Brand & Product Marketing Lead
 
@@ -972,7 +972,7 @@ Oct 2024 – Sep 2025
 
 Bengaluru, India
 
-## Merlin AI by Foyer
+## [Merlin AI by Foyer](https://getmerlin.in/)
 
 Product Marketing & Brand Associate
 
@@ -1036,7 +1036,7 @@ Apr 2024 – Oct 2024
 
 Bengaluru, India
 
-## CleverTap
+## [CleverTap](https://clevertap.com/)
 
 Marketing Operations Intern
 
@@ -1068,7 +1068,7 @@ Mar 2021 – Feb 2022
 
 New Delhi, India
 
-## Drone Federation of India
+## [Drone Federation of India](https://dronefederation.in/)
 
 Manager, Communications
 
@@ -1089,7 +1089,7 @@ Sep 2019 – Jan 2021
 
 Mumbai, India
 
-## Monk Entertainment
+## [Monk Entertainment](https://monk-e.in/)
 
 Associate Brand Strategist & Copywriter
 
