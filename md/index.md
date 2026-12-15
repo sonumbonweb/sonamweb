@@ -1052,7 +1052,7 @@ Mar 2022 – Apr 2024
 
 New Delhi, India
 
-## The RAW Take
+## [The RAW Take](https://therawtake.in/)
 
 Founder
 
