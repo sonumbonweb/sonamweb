@@ -156,5 +156,5 @@ function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o)}
 b.addEventListener('click',function(){set(p.hidden)});p.querySelector('.hoa-close').addEventListener('click',function(){set(false);b.focus()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden)set(false)});
 p.querySelectorAll('[data-hoa]').forEach(function(x){x.addEventListener('click',function(){var k=x.dataset.hoa;p.querySelectorAll('[data-hoa]').forEach(function(y){y.setAttribute('aria-pressed',y===x)});p.querySelectorAll('.hoa-say').forEach(function(s){s.hidden=s.dataset.for!==k});})});})();</script>
-</body>
+<script defer src="/analytics.js"></script></body>
 </html>
