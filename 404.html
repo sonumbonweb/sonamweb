@@ -102,23 +102,27 @@ setTimeout(function(){o.hidden=false;o.classList.add('glitch');setTimeout(functi
 var bg=document.querySelector('.burger');bg.addEventListener('click',function(){var x=document.body.classList.toggle('menu');bg.setAttribute('aria-expanded',x);bg.textContent=x?'Close':'Menu'});})();
 </script>
 <style id="hoa-css">
-.hoa-btn{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:60;writing-mode:vertical-rl;padding:1rem .55rem;font:600 .78rem/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#203c32;background:#fff;border:1px solid #c9d1c8;border-right:0;border-radius:10px 0 0 10px;box-shadow:0 6px 18px -10px rgba(35,44,40,.5);cursor:pointer}
-.hoa-btn:hover{border-color:#345b47;color:#345b47}
-.hoa-panel{position:fixed;right:3.2rem;top:50%;transform:translateY(-50%);z-index:61;width:min(340px,88vw);padding:1.3rem 1.3rem 1.1rem;background:#faf9f5;color:#232c28;border:1px solid #d7dcd7;border-radius:12px;box-shadow:0 18px 40px -22px rgba(35,44,40,.55);font:1rem/1.55 system-ui,sans-serif}
+.hoa-btn{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:60;writing-mode:vertical-rl;padding:1rem .55rem;font:600 .78rem/1 "Newsreader",Georgia,serif;letter-spacing:.06em;text-transform:uppercase;color:#000000;background:#fff;border:1px solid #dcd8cf;border-right:0;border-radius:10px 0 0 10px;box-shadow:0 6px 18px -10px rgba(21,21,21,.5);cursor:pointer}
+.hoa-btn:hover{border-color:#151515;color:#151515}
+.hoa-panel{position:fixed;right:3.2rem;top:50%;transform:translateY(-50%);z-index:61;width:min(340px,88vw);padding:1.3rem 1.3rem 1.1rem;background:#fbfaf7;color:#151515;border:1px solid #e6e3dc;border-radius:12px;box-shadow:0 18px 40px -22px rgba(21,21,21,.55);font:1rem/1.55 "Newsreader",Georgia,serif}
 .hoa-panel[hidden],.hoa-say[hidden]{display:none}
-.hoa-q{font:1.45rem/1.15 Georgia,serif;margin:0 0 .9rem}
+.hoa-q{font:1.45rem/1.15 "Newsreader",Georgia,serif;margin:0 0 .9rem}
 .hoa-pick{display:flex;gap:.5rem}
-.hoa-pick button{flex:1;font:inherit;font-weight:600;padding:.55rem .8rem;border:1px solid #345b47;border-radius:999px;background:#fff;color:#345b47;cursor:pointer}
-.hoa-pick button[aria-pressed="true"]{background:#345b47;color:#fff}
-.hoa-say{margin-top:1rem;padding-top:.9rem;border-top:1px solid #d7dcd7}
-.hoa-say p{margin:0;font:1.08rem/1.5 Georgia,serif}
+.hoa-pick button{flex:1;font:inherit;font-weight:600;padding:.55rem .8rem;border:1px solid #151515;border-radius:999px;background:#fff;color:#151515;cursor:pointer}
+.hoa-pick button[aria-pressed="true"]{background:#151515;color:#fff}
+.hoa-say{margin-top:1rem;padding-top:.9rem;border-top:1px solid #e6e3dc}
+.hoa-say p{margin:0;font:1.08rem/1.5 "Newsreader",Georgia,serif}
 .hoa-say ul{margin:.7rem 0 0;padding:0;list-style:none;font-size:.92rem}
 .hoa-say li+li{margin-top:.25rem}
-.hoa-say a{color:#345b47}
-.hoa-close{margin-top:1rem;font:inherit;font-size:.85rem;color:#505d55;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
-@media (max-width:700px){.hoa-btn{writing-mode:horizontal-tb;top:auto;bottom:16px;right:16px;transform:none;border-right:1px solid #c9d1c8;border-radius:999px;padding:.7rem .95rem}.hoa-panel{right:16px;left:auto;top:auto;bottom:70px;transform:none}}
+.hoa-say a{color:#151515}
+.hoa-close{margin-top:1rem;font:inherit;font-size:.85rem;color:#6d6d6d;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+@media (max-width:700px){.hoa-btn{writing-mode:horizontal-tb;top:auto;bottom:16px;right:16px;transform:none;border-right:1px solid #dcd8cf;border-radius:999px;padding:.7rem .95rem}.hoa-panel{right:16px;left:auto;top:auto;bottom:70px;transform:none}}
 @media print{.hoa-btn,.hoa-panel{display:none}}
-</style><button class="hoa-btn" type="button" aria-expanded="false" aria-controls="hoa-panel">Human or agent?</button>
+/*desk-hoa*/:root{--red:#d2432c}.hoa-btn{font:400 10.5px/1 "IBM Plex Mono",monospace!important;letter-spacing:.1em!important;color:#151515!important;border-color:#dcd8cf!important;background:#fff!important}
+.hoa-btn:hover{color:var(--red)!important;border-color:var(--red)!important}
+.hoa-panel{background:#fff!important;border-radius:2px!important}
+.hoa-q,.hoa-say p{font-family:"Newsreader",Georgia,serif!important}
+.hoa-pick button{border-radius:2px!important;font-family:"IBM Plex Mono",monospace!important;font-size:.8rem!important;letter-spacing:.06em;text-transform:uppercase}</style><button class="hoa-btn" type="button" aria-expanded="false" aria-controls="hoa-panel">Human or agent?</button>
 <div class="hoa-panel" id="hoa-panel" role="dialog" aria-label="Human or agent?" hidden>
 <p class="hoa-q">Who&#8217;s reading?</p>
 <div class="hoa-pick"><button type="button" data-hoa="human" aria-pressed="false">Human</button><button type="button" data-hoa="agent" aria-pressed="false">Agent</button></div>
