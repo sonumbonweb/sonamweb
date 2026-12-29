@@ -17,7 +17,8 @@ Contact: mailsonamb@gmail.com · https://www.linkedin.com/in/sonam-bala/
 
 ## Work and writing
 
-- [Work](https://sonambala.com/): Sonam Bala builds the brands, launches and customer journeys that help people adopt new technology. Brand and product marketing lead at Bolna, Bengaluru. Markdown: https://sonambala.com/md/index.md
+- [Home](https://sonambala.com/): Sonam Bala builds the brands, launches and customer journeys that help people adopt new technology. Proof of work in numbers, press, brand films, events and projects. Markdown: https://sonambala.com/md/index.md
+- [Work](https://sonambala.com/work.html): Every role, launch, event, film and press piece in Sonam Bala’s work, from Bolna and Merlin AI to The RAW Take, Drone Federation of India and Monk Entertainment. Markdown: https://sonambala.com/md/work.md
 - [About](https://sonambala.com/about.html): About Sonam Bala, brand and product marketing lead in Bengaluru, working where product, people and problems worth solving meet. Markdown: https://sonambala.com/md/about.md
 - [Writing](https://sonambala.com/writing.html): Essays, playbooks and teardowns by Sonam Bala on brand, product marketing, launches and voice AI, with the numbers and sources behind each. Markdown: https://sonambala.com/md/writing.md
 - [The email that did nothing: what an onboarding test taught me](https://sonambala.com/the-email-that-did-nothing.html): A welcome prompt lifted agent creation and testing at Bolna. The follow-up email added almost nothing. What the test showed and what we changed next. Markdown: https://sonambala.com/md/the-email-that-did-nothing.md
