@@ -50,4 +50,10 @@ The short version of what I’d tell anyone planning something similar: give peo
 2. [Events and community at Bolna](https://sonambala.com/), Work, sonambala.com.
 3. [Bolna and Cartesia](https://cartesia.ai/customers/bolna), Cartesia.
 
+## Read next
+
+- [Four launches, four ways to tell them](https://sonambala.com/bolna-launch-teardowns.html)
+- [The email that did nothing](https://sonambala.com/the-email-that-did-nothing.html)
+- [Sonam on call](https://sonambala.com/on-call.html) (free tool, a plan for a product-led brand)
+
 [All writing](https://sonambala.com/writing.html)

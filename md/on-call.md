@@ -66,6 +66,14 @@ Want to know how the web talks about you first? [Run a brand check](https://sona
 
 Sonam *is around*
 
+## Good questions
+
+**What is a product-led brand?** A brand people come to know through using the product, not only through the ads around it. The plan here starts from what your product does and works outwards.
+
+**What do I get?** The first move, the channels and the guardrails, plus a brief you can paste into Claude or ChatGPT so it keeps writing in your brand’s voice.
+
+**Is it free?** Yes. It runs in your browser, and your first tool each day needs no sign-up.
+
 ## Making the world a better place. *Together?*
 
 You’ve had your free  . Say hi and every tool opens up.

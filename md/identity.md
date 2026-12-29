@@ -64,6 +64,14 @@ Need the plan next? [Put me on your brand](https://sonambala.com/on-call.html).
 
 Sonam *is around*
 
+## Good questions
+
+**What does the generator make?** Three brand identity directions, each with the reasoning behind it, a moodboard and mockups.
+
+**Where do the ideas come from?** More than 150 sourced ones: scientific principles, natural phenomena, artists, great works and stories. Each is paired with a second source from another world, so no two brands get the same identity.
+
+**Can I use it as my final identity?** Treat it as a starting point to argue with. Show a designer before you print anything.
+
 ## Making the world a better place. *Together?*
 
 You’ve had your free  . Say hi and every tool opens up.

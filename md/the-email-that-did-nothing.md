@@ -44,4 +44,10 @@ So email is good for keeping people who already care in the loop. It just wasnâ€
 
 1. [Activation and retention at Bolna](https://sonambala.com/), Work, sonambala.com. Figures from Bolnaâ€™s PostHog and Customer.io data, shown as percentages only.
 
+## Read next
+
+- [Namaste, not thank you](https://sonambala.com/namaste-not-thank-you.html)
+- [Four launches, four ways to tell them](https://sonambala.com/bolna-launch-teardowns.html)
+- [Funnel fixer](https://sonambala.com/funnel.html) (free tool, growth plays for your product)
+
 [All writing](writing.html)

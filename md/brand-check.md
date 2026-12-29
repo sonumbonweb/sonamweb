@@ -52,6 +52,14 @@ Know where it leaks after people find you? [Try the funnel fixer](https://sonamb
 
 Sonam *is around*
 
+## Good questions
+
+**What is a brand audit?** A look at how clearly your product is described, by you and by everyone who writes about it. This one checks the signals that matter most for a product-led brand.
+
+**Is it free?** Yes. It runs in your browser, and your first tool each day needs no sign-up.
+
+**Can I come back to my results?** Yes. Your marks live in the page link, so you can bookmark it or share it with your team.
+
 ## Making the world a better place. *Together?*
 
 You’ve had your free  . Say hi and every tool opens up.

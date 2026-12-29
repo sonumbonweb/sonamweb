@@ -34,6 +34,14 @@ Need the plan next? [Put me on your brand](https://sonambala.com/on-call.html).
 
 Sonam *is around*
 
+## Good questions
+
+**What does the funnel fixer do?** It finds the step where your product loses the most people, then suggests growth plays that fit your category and budget.
+
+**Where do the playbooks come from?** Each one is a real brand’s move, linked to its source and picked from your category where one fits.
+
+**Do I need my numbers?** No. Three answers are enough to start. Numbers help it pick the leakiest step.
+
 ## Making the world a better place. *Together?*
 
 You’ve had your free  . Say hi and every tool opens up.

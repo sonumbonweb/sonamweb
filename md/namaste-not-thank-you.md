@@ -57,4 +57,10 @@ None of this saves a bad call. The research on customer effort is pretty clear t
 9. Nass and Brave (2005), Wired for Speech, MIT Press.
 10. Dixon, Freeman and Toman (2010), [Stop trying to delight your customers](https://hbr.org/2010/07/stop-trying-to-delight-your-customers), Harvard Business Review.
 
+## Read next
+
+- [The email that did nothing](https://sonambala.com/the-email-that-did-nothing.html)
+- [Four launches, four ways to tell them](https://sonambala.com/bolna-launch-teardowns.html)
+- [Sonam on call](https://sonambala.com/on-call.html) (free tool, a plan for a product-led brand)
+
 [All writing](https://sonambala.com/writing.html)

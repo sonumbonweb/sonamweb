@@ -50,4 +50,10 @@ If there’s a pattern, it’s that none of these launches started with a featur
 6. [Bolna builds its own speech model to catch what voice AI misses](https://analyticsindiamag.com/ai-startups/bolna-builds-its-own-speech-model-to-catch-what-voice-ai-misses), Analytics India Magazine.
 7. Engagement rates: Bolna’s LinkedIn analytics.
 
+## Read next
+
+- [The Voc-a-thon playbook](https://sonambala.com/voc-a-thon-playbook.html)
+- [Namaste, not thank you](https://sonambala.com/namaste-not-thank-you.html)
+- [Brand check](https://sonambala.com/brand-check.html) (free tool, a free brand audit)
+
 [All writing](https://sonambala.com/writing.html)
