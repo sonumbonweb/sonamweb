@@ -1,0 +1,38 @@
+/* desk.css: the copywriter's desk theme, shared by every page (29 Dec 2026) */
+:root{--red:#d2432c;--paper:#fbfaf7;--rule:#e6e3dc}
+html{-webkit-font-smoothing:antialiased}
+body{background:var(--paper);font-size:1.07rem}
+::selection{background:rgba(210,67,44,.18)}
+h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:300;letter-spacing:-.02em}
+h1{letter-spacing:-.035em}
+b,strong{font-weight:600}
+/* header */
+body>header,header#top{position:sticky;top:0;z-index:40;width:auto!important;max-width:none!important;margin:0!important;padding:16px clamp(18px,4vw,48px)!important;background:rgba(251,250,247,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)!important;border-top:0!important}
+header#top>a svg{height:2rem!important}
+header#top nav{gap:.3rem 24px!important}
+header#top nav a{font:400 11px/1.6 "IBM Plex Mono",monospace!important;letter-spacing:.08em;text-transform:uppercase;color:#6d6d6d!important;text-decoration:none!important;background:linear-gradient(var(--red),var(--red)) left bottom/0 1px no-repeat;transition:background-size .35s cubic-bezier(.2,.7,.1,1),color .2s}
+header#top nav a:hover,header#top nav a[aria-current]{color:#151515!important;background-size:100% 1px}
+/* footer */
+body>footer{border-top:1px solid #151515!important;border-bottom:0!important;font:400 11px/1.6 "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
+body>footer a{text-decoration:none}body>footer a:hover{color:var(--red)}
+/* labels and small print in typewriter */
+.date,.place,.meta,.kicker,.eyebrow,.label,figcaption,small,.tag,.tags,.stamp,time,.post-meta,.byline,th,label,legend,.count,.post-count{font-family:"IBM Plex Mono",monospace!important;letter-spacing:.04em}
+.date{color:var(--red)!important;text-transform:uppercase;font-size:.72rem!important;font-weight:400!important}
+.place{text-transform:uppercase;font-size:.72rem!important}
+/* links in running text */
+main a{text-decoration-color:rgba(210,67,44,.5);text-decoration-thickness:1px}
+main a:hover{color:var(--red);text-decoration-color:var(--red)}
+/* buttons and fields */
+button,input[type=submit],input[type=button],.btn,.button{font-family:"IBM Plex Mono",monospace!important;letter-spacing:.05em}
+input,select,textarea{font-family:"IBM Plex Mono",monospace}
+/* quotes read like pull quotes */
+blockquote{font-family:"Newsreader",Georgia,serif;font-style:italic}
+/* images sit like prints on paper */
+main figure img,main .about img{border-radius:0!important}
+/* human or agent */
+.hoa-btn{font:400 10.5px/1 "IBM Plex Mono",monospace!important;letter-spacing:.1em!important;color:#151515!important;border-color:#dcd8cf!important;background:#fff!important}
+.hoa-btn:hover{color:var(--red)!important;border-color:var(--red)!important}
+.hoa-panel{background:#fff!important;border-radius:2px!important}
+.hoa-q,.hoa-say p{font-family:"Newsreader",Georgia,serif!important}
+.hoa-pick button{border-radius:2px!important;font-family:"IBM Plex Mono",monospace!important;font-size:.8rem!important;letter-spacing:.06em;text-transform:uppercase}
+@media(max-width:700px){header#top nav{gap:.3rem 16px!important}body>header,header#top{position:relative}}
